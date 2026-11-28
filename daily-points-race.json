@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T10:08:29.800Z",
+  "generated_at": "2026-11-28T13:21:12.239Z",
   "window_start": "2026-11-28T00:00:00.000Z",
-  "window_end": "2026-11-28T10:07:45.056Z",
+  "window_end": "2026-11-28T13:20:28.305Z",
   "total_members_checked": 1058,
   "scoring": {
     "rapid": {
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "xuyen1786",
-      "points": 206,
-      "wins": 44,
+      "points": 215,
+      "wins": 47,
       "draws": 8,
-      "games_counted": 80,
+      "games_counted": 85,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/506548327.8c023650.200x200o.3a2266bfe83f.jpg",
       "rapid": {
@@ -53,67 +53,67 @@
         "draws": 1
       },
       "bullet": {
-        "points": 108,
-        "wins": 34,
+        "points": 117,
+        "wins": 37,
         "draws": 6
       },
       "rapid_points": 5,
       "blitz_points": 93,
-      "bullet_points": 108
+      "bullet_points": 117
     },
     {
-      "username": "milesmoraleslimitless2099",
-      "points": 158,
-      "wins": 17,
-      "draws": 3,
-      "games_counted": 35,
+      "username": "adiplays123",
+      "points": 168,
+      "wins": 50,
+      "draws": 4,
+      "games_counted": 96,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/521706867.ebb1e1e0.200x200o.554954744e15.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 21,
+        "wins": 2,
+        "draws": 1
+      },
+      "bullet": {
+        "points": 147,
+        "wins": 48,
+        "draws": 3
+      },
+      "rapid_points": 0,
+      "blitz_points": 21,
+      "bullet_points": 147
+    },
+    {
+      "username": "chrissroodrriggance",
+      "points": 168,
+      "wins": 16,
+      "draws": 0,
+      "games_counted": 31,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "rapid": {
         "points": 75,
         "wins": 5,
         "draws": 0
       },
       "blitz": {
-        "points": 66,
-        "wins": 7,
-        "draws": 1
+        "points": 90,
+        "wins": 10,
+        "draws": 0
       },
       "bullet": {
-        "points": 17,
-        "wins": 5,
-        "draws": 2
-      },
-      "rapid_points": 75,
-      "blitz_points": 66,
-      "bullet_points": 17
-    },
-    {
-      "username": "seswww",
-      "points": 141,
-      "wins": 15,
-      "draws": 0,
-      "games_counted": 33,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
-      "rapid": {
-        "points": 15,
+        "points": 3,
         "wins": 1,
         "draws": 0
       },
-      "blitz": {
-        "points": 126,
-        "wins": 14,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 15,
-      "blitz_points": 126,
-      "bullet_points": 0
+      "rapid_points": 75,
+      "blitz_points": 90,
+      "bullet_points": 3
     }
   ]
 }

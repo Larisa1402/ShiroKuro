@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T16:04:06.176Z",
+  "generated_at": "2026-11-28T19:13:37.268Z",
   "window_start": "2026-11-28T00:00:00.000Z",
-  "window_end": "2026-11-28T16:03:20.501Z",
+  "window_end": "2026-11-28T19:12:48.859Z",
   "total_members_checked": 1057,
   "scoring": {
     "rapid": {
@@ -62,58 +62,58 @@
       "bullet_points": 126
     },
     {
-      "username": "elodietokyo",
-      "points": 195,
+      "username": "milesmoraleslimitless2099",
+      "points": 251,
       "wins": 33,
-      "draws": 0,
-      "games_counted": 62,
+      "draws": 6,
+      "games_counted": 72,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/190914793.a80f157b.200x200o.03355de44e0f.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/521706867.ebb1e1e0.200x200o.554954744e15.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 75,
+        "wins": 5,
         "draws": 0
       },
       "blitz": {
-        "points": 144,
-        "wins": 16,
-        "draws": 0
+        "points": 129,
+        "wins": 14,
+        "draws": 1
       },
       "bullet": {
-        "points": 51,
-        "wins": 17,
-        "draws": 0
+        "points": 47,
+        "wins": 14,
+        "draws": 5
       },
-      "rapid_points": 0,
-      "blitz_points": 144,
-      "bullet_points": 51
+      "rapid_points": 75,
+      "blitz_points": 129,
+      "bullet_points": 47
     },
     {
-      "username": "ryan_13n",
-      "points": 180,
-      "wins": 12,
+      "username": "chrissroodrriggance",
+      "points": 228,
+      "wins": 20,
       "draws": 0,
-      "games_counted": 22,
+      "games_counted": 39,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/370197763.bef1824c.200x200o.1651e0648a47.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "rapid": {
-        "points": 180,
-        "wins": 12,
+        "points": 135,
+        "wins": 9,
         "draws": 0
       },
       "blitz": {
-        "points": 0,
-        "wins": 0,
+        "points": 90,
+        "wins": 10,
         "draws": 0
       },
       "bullet": {
-        "points": 0,
-        "wins": 0,
+        "points": 3,
+        "wins": 1,
         "draws": 0
       },
-      "rapid_points": 180,
-      "blitz_points": 0,
-      "bullet_points": 0
+      "rapid_points": 135,
+      "blitz_points": 90,
+      "bullet_points": 3
     }
   ]
 }

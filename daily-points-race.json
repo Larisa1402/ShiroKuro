@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T13:21:12.239Z",
+  "generated_at": "2026-11-28T16:04:06.176Z",
   "window_start": "2026-11-28T00:00:00.000Z",
-  "window_end": "2026-11-28T13:20:28.305Z",
-  "total_members_checked": 1058,
+  "window_end": "2026-11-28T16:03:20.501Z",
+  "total_members_checked": 1057,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "xuyen1786",
-      "points": 215,
-      "wins": 47,
+      "points": 287,
+      "wins": 57,
       "draws": 8,
-      "games_counted": 85,
+      "games_counted": 98,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/506548327.8c023650.200x200o.3a2266bfe83f.jpg",
       "rapid": {
@@ -48,72 +48,72 @@
         "draws": 1
       },
       "blitz": {
-        "points": 93,
-        "wins": 10,
+        "points": 156,
+        "wins": 17,
         "draws": 1
       },
       "bullet": {
-        "points": 117,
-        "wins": 37,
+        "points": 126,
+        "wins": 40,
         "draws": 6
       },
       "rapid_points": 5,
-      "blitz_points": 93,
-      "bullet_points": 117
+      "blitz_points": 156,
+      "bullet_points": 126
     },
     {
-      "username": "adiplays123",
-      "points": 168,
-      "wins": 50,
-      "draws": 4,
-      "games_counted": 96,
+      "username": "elodietokyo",
+      "points": 195,
+      "wins": 33,
+      "draws": 0,
+      "games_counted": 62,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/190914793.a80f157b.200x200o.03355de44e0f.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 21,
-        "wins": 2,
-        "draws": 1
+        "points": 144,
+        "wins": 16,
+        "draws": 0
       },
       "bullet": {
-        "points": 147,
-        "wins": 48,
-        "draws": 3
+        "points": 51,
+        "wins": 17,
+        "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 21,
-      "bullet_points": 147
+      "blitz_points": 144,
+      "bullet_points": 51
     },
     {
-      "username": "chrissroodrriggance",
-      "points": 168,
-      "wins": 16,
+      "username": "ryan_13n",
+      "points": 180,
+      "wins": 12,
       "draws": 0,
-      "games_counted": 31,
+      "games_counted": 22,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/370197763.bef1824c.200x200o.1651e0648a47.jpg",
       "rapid": {
-        "points": 75,
-        "wins": 5,
+        "points": 180,
+        "wins": 12,
         "draws": 0
       },
       "blitz": {
-        "points": 90,
-        "wins": 10,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "bullet": {
-        "points": 3,
-        "wins": 1,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
-      "rapid_points": 75,
-      "blitz_points": 90,
-      "bullet_points": 3
+      "rapid_points": 180,
+      "blitz_points": 0,
+      "bullet_points": 0
     }
   ]
 }

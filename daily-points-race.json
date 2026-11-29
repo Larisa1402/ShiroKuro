@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T13:22:08.657Z",
+  "generated_at": "2026-11-29T16:02:13.727Z",
   "window_start": "2026-11-29T00:00:00.000Z",
-  "window_end": "2026-11-29T13:21:20.151Z",
-  "total_members_checked": 1058,
+  "window_end": "2026-11-29T16:01:29.034Z",
+  "total_members_checked": 1057,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "seswww",
-      "points": 345,
-      "wins": 35,
-      "draws": 2,
-      "games_counted": 79,
+      "points": 393,
+      "wins": 39,
+      "draws": 6,
+      "games_counted": 94,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
@@ -48,9 +48,9 @@
         "draws": 0
       },
       "blitz": {
-        "points": 285,
-        "wins": 31,
-        "draws": 2
+        "points": 333,
+        "wins": 35,
+        "draws": 6
       },
       "bullet": {
         "points": 0,
@@ -58,20 +58,47 @@
         "draws": 0
       },
       "rapid_points": 60,
-      "blitz_points": 285,
+      "blitz_points": 333,
+      "bullet_points": 0
+    },
+    {
+      "username": "chrissroodrriggance",
+      "points": 312,
+      "wins": 27,
+      "draws": 1,
+      "games_counted": 49,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
+      "rapid": {
+        "points": 165,
+        "wins": 11,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 147,
+        "wins": 16,
+        "draws": 1
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 165,
+      "blitz_points": 147,
       "bullet_points": 0
     },
     {
       "username": "naomi_nakanao",
-      "points": 243,
-      "wins": 26,
+      "points": 273,
+      "wins": 28,
       "draws": 3,
-      "games_counted": 42,
+      "games_counted": 44,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/185757291.77b8fd85.200x200o.2d20fdabcab1.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 30,
+        "wins": 2,
         "draws": 0
       },
       "blitz": {
@@ -84,36 +111,9 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 0,
+      "rapid_points": 30,
       "blitz_points": 243,
       "bullet_points": 0
-    },
-    {
-      "username": "hildea_1",
-      "points": 215,
-      "wins": 71,
-      "draws": 2,
-      "games_counted": 134,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/50464794.7235023d.200x200o.23125c96847f.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 215,
-        "wins": 71,
-        "draws": 2
-      },
-      "rapid_points": 0,
-      "blitz_points": 0,
-      "bullet_points": 215
     }
   ]
 }

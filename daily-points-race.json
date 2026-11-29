@@ -4,10 +4,10 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T22:01:22.487Z",
-  "window_start": "2026-11-28T00:00:00.000Z",
-  "window_end": "2026-11-28T22:00:39.833Z",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:09:08.210Z",
+  "window_start": "2026-11-29T00:00:00.000Z",
+  "window_end": "2026-11-29T10:08:25.554Z",
   "total_members_checked": 1058,
   "scoring": {
     "rapid": {
@@ -35,13 +35,67 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "shadow_forest01",
-      "points": 289,
-      "wins": 92,
-      "draws": 13,
-      "games_counted": 176,
-      "games_skipped_opponent_cap": 12,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
+      "username": "seswww",
+      "points": 282,
+      "wins": 30,
+      "draws": 2,
+      "games_counted": 68,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
+      "rapid": {
+        "points": 15,
+        "wins": 1,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 267,
+        "wins": 29,
+        "draws": 2
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 15,
+      "blitz_points": 267,
+      "bullet_points": 0
+    },
+    {
+      "username": "jemborusiana",
+      "points": 198,
+      "wins": 21,
+      "draws": 3,
+      "games_counted": 41,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/332616875.0cc2da85.200x200o.01c90511f289.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 198,
+        "wins": 21,
+        "draws": 3
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 198,
+      "bullet_points": 0
+    },
+    {
+      "username": "hildea_1",
+      "points": 187,
+      "wins": 62,
+      "draws": 1,
+      "games_counted": 112,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/50464794.7235023d.200x200o.23125c96847f.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
@@ -53,67 +107,13 @@
         "draws": 0
       },
       "bullet": {
-        "points": 289,
-        "wins": 92,
-        "draws": 13
+        "points": 187,
+        "wins": 62,
+        "draws": 1
       },
       "rapid_points": 0,
       "blitz_points": 0,
-      "bullet_points": 289
-    },
-    {
-      "username": "xuyen1786",
-      "points": 287,
-      "wins": 57,
-      "draws": 8,
-      "games_counted": 98,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/506548327.8c023650.200x200o.3a2266bfe83f.jpg",
-      "rapid": {
-        "points": 5,
-        "wins": 0,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 156,
-        "wins": 17,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 126,
-        "wins": 40,
-        "draws": 6
-      },
-      "rapid_points": 5,
-      "blitz_points": 156,
-      "bullet_points": 126
-    },
-    {
-      "username": "milesmoraleslimitless2099",
-      "points": 287,
-      "wins": 37,
-      "draws": 6,
-      "games_counted": 85,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/521706867.ebb1e1e0.200x200o.554954744e15.jpg",
-      "rapid": {
-        "points": 75,
-        "wins": 5,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 165,
-        "wins": 18,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 47,
-        "wins": 14,
-        "draws": 5
-      },
-      "rapid_points": 75,
-      "blitz_points": 165,
-      "bullet_points": 47
+      "bullet_points": 187
     }
   ]
 }

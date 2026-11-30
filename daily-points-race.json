@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T13:42:51.216Z",
+  "generated_at": "2026-11-30T16:23:14.384Z",
   "window_start": "2026-11-30T00:00:00.000Z",
-  "window_end": "2026-11-30T13:42:04.106Z",
-  "total_members_checked": 1056,
+  "window_end": "2026-11-30T16:22:22.248Z",
+  "total_members_checked": 1057,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "hildea_1",
-      "points": 245,
-      "wins": 81,
+      "points": 263,
+      "wins": 87,
       "draws": 2,
-      "games_counted": 158,
+      "games_counted": 178,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/50464794.7235023d.200x200o.23125c96847f.jpg",
       "rapid": {
@@ -53,25 +53,25 @@
         "draws": 0
       },
       "bullet": {
-        "points": 245,
-        "wins": 81,
+        "points": 263,
+        "wins": 87,
         "draws": 2
       },
       "rapid_points": 0,
       "blitz_points": 0,
-      "bullet_points": 245
+      "bullet_points": 263
     },
     {
-      "username": "cinnam0nr0ll42",
-      "points": 185,
-      "wins": 12,
+      "username": "chrissroodrriggance",
+      "points": 245,
+      "wins": 16,
       "draws": 1,
-      "games_counted": 21,
+      "games_counted": 34,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/434921747.c02faffe.200x200o.8ee0ccf2c817.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "rapid": {
-        "points": 185,
-        "wins": 12,
+        "points": 245,
+        "wins": 16,
         "draws": 1
       },
       "blitz": {
@@ -84,36 +84,36 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 185,
+      "rapid_points": 245,
       "blitz_points": 0,
       "bullet_points": 0
     },
     {
-      "username": "queen_metlyn",
-      "points": 181,
-      "wins": 52,
-      "draws": 1,
-      "games_counted": 96,
+      "username": "mattisan2011",
+      "points": 205,
+      "wins": 67,
+      "draws": 4,
+      "games_counted": 104,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/136349220.20d635ca.200x200o.3ee79008c0b4.png",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.3c7568b8.200x200o.edc8c7ce107d.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 36,
-        "wins": 4,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "bullet": {
-        "points": 145,
-        "wins": 48,
-        "draws": 1
+        "points": 205,
+        "wins": 67,
+        "draws": 4
       },
       "rapid_points": 0,
-      "blitz_points": 36,
-      "bullet_points": 145
+      "blitz_points": 0,
+      "bullet_points": 205
     }
   ]
 }

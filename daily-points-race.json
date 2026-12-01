@@ -4,11 +4,11 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T22:22:20.003Z",
-  "window_start": "2026-11-30T00:00:00.000Z",
-  "window_end": "2026-11-30T22:21:38.602Z",
-  "total_members_checked": 1057,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:47:58.985Z",
+  "window_start": "2026-12-01T00:00:00.000Z",
+  "window_end": "2026-12-01T08:47:22.672Z",
+  "total_members_checked": 1058,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,16 +35,16 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "mattisan2011",
-      "points": 310,
-      "wins": 101,
-      "draws": 7,
-      "games_counted": 172,
+      "username": "ihsanshiju",
+      "points": 48,
+      "wins": 4,
+      "draws": 0,
+      "games_counted": 5,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.3c7568b8.200x200o.edc8c7ce107d.jpg",
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 45,
+        "wins": 3,
         "draws": 0
       },
       "blitz": {
@@ -53,26 +53,26 @@
         "draws": 0
       },
       "bullet": {
-        "points": 310,
-        "wins": 101,
-        "draws": 7
+        "points": 3,
+        "wins": 1,
+        "draws": 0
       },
-      "rapid_points": 0,
+      "rapid_points": 45,
       "blitz_points": 0,
-      "bullet_points": 310
+      "bullet_points": 3
     },
     {
       "username": "chrissroodrriggance",
-      "points": 265,
-      "wins": 17,
-      "draws": 2,
-      "games_counted": 36,
+      "points": 45,
+      "wins": 3,
+      "draws": 0,
+      "games_counted": 3,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "rapid": {
-        "points": 265,
-        "wins": 17,
-        "draws": 2
+        "points": 45,
+        "wins": 3,
+        "draws": 0
       },
       "blitz": {
         "points": 0,
@@ -84,21 +84,21 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 265,
+      "rapid_points": 45,
       "blitz_points": 0,
       "bullet_points": 0
     },
     {
-      "username": "hildea_1",
-      "points": 263,
-      "wins": 87,
-      "draws": 2,
-      "games_counted": 178,
+      "username": "raizen-tempest",
+      "points": 45,
+      "wins": 3,
+      "draws": 0,
+      "games_counted": 3,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/50464794.7235023d.200x200o.23125c96847f.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/397492039.4bf85750.200x200o.c6e51b7784f6.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 45,
+        "wins": 3,
         "draws": 0
       },
       "blitz": {
@@ -107,13 +107,13 @@
         "draws": 0
       },
       "bullet": {
-        "points": 263,
-        "wins": 87,
-        "draws": 2
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
-      "rapid_points": 0,
+      "rapid_points": 45,
       "blitz_points": 0,
-      "bullet_points": 263
+      "bullet_points": 0
     }
   ]
 }

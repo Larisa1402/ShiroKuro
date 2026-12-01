@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:26:11.277Z",
+  "generated_at": "2026-12-01T17:06:26.430Z",
   "window_start": "2026-12-01T00:00:00.000Z",
-  "window_end": "2026-12-01T14:25:34.878Z",
+  "window_end": "2026-12-01T17:05:59.891Z",
   "total_members_checked": 1058,
   "scoring": {
     "rapid": {
@@ -63,10 +63,10 @@
     },
     {
       "username": "ahmdsaid111",
-      "points": 144,
-      "wins": 16,
+      "points": 207,
+      "wins": 23,
       "draws": 0,
-      "games_counted": 34,
+      "games_counted": 47,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/29310220.c3b201bf.200x200o.2ec018e1a5cd.gif",
       "rapid": {
@@ -75,8 +75,8 @@
         "draws": 0
       },
       "blitz": {
-        "points": 144,
-        "wins": 16,
+        "points": 207,
+        "wins": 23,
         "draws": 0
       },
       "bullet": {
@@ -85,21 +85,21 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 144,
+      "blitz_points": 207,
       "bullet_points": 0
     },
     {
       "username": "seswww",
-      "points": 143,
-      "wins": 10,
-      "draws": 1,
-      "games_counted": 25,
+      "points": 188,
+      "wins": 12,
+      "draws": 4,
+      "games_counted": 37,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
-        "points": 125,
-        "wins": 8,
-        "draws": 1
+        "points": 170,
+        "wins": 10,
+        "draws": 4
       },
       "blitz": {
         "points": 18,
@@ -111,7 +111,7 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 125,
+      "rapid_points": 170,
       "blitz_points": 18,
       "bullet_points": 0
     }

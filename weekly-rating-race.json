@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-02T02:33:22.232Z",
+  "updatedAt": "2026-12-02T05:26:32.676Z",
   "weekStartedAt": "2026-11-29T00:00:00.000Z",
   "weekEndsAt": "2026-12-06T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
@@ -74,16 +74,31 @@
       "username": "cinnam0nr0ll42",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/434921747.c02faffe.200x200o.8ee0ccf2c817.jpg",
       "profileUrl": "https://www.chess.com/member/cinnam0nr0ll42",
-      "totalChange": 155,
-      "rapidChange": 155,
+      "totalChange": 162,
+      "rapidChange": 162,
       "blitzChange": null,
       "bulletChange": 0,
       "rapidStartRating": 1103,
       "blitzStartRating": null,
       "bulletStartRating": 940,
-      "rapidCurrentRating": 1258,
+      "rapidCurrentRating": 1265,
       "blitzCurrentRating": null,
       "bulletCurrentRating": 940
+    },
+    {
+      "username": "raizen-tempest",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/397492039.4bf85750.200x200o.c6e51b7784f6.jpg",
+      "profileUrl": "https://www.chess.com/member/RAIZEN-TEMPEST",
+      "totalChange": 142,
+      "rapidChange": 74,
+      "blitzChange": 48,
+      "bulletChange": 20,
+      "rapidStartRating": 827,
+      "blitzStartRating": 835,
+      "bulletStartRating": 826,
+      "rapidCurrentRating": 901,
+      "blitzCurrentRating": 883,
+      "bulletCurrentRating": 846
     },
     {
       "username": "rifet1957",
@@ -101,21 +116,6 @@
       "bulletCurrentRating": 749
     },
     {
-      "username": "raizen-tempest",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/397492039.4bf85750.200x200o.c6e51b7784f6.jpg",
-      "profileUrl": "https://www.chess.com/member/RAIZEN-TEMPEST",
-      "totalChange": 126,
-      "rapidChange": 58,
-      "blitzChange": 48,
-      "bulletChange": 20,
-      "rapidStartRating": 827,
-      "blitzStartRating": 835,
-      "bulletStartRating": 826,
-      "rapidCurrentRating": 885,
-      "blitzCurrentRating": 883,
-      "bulletCurrentRating": 846
-    },
-    {
       "username": "chrissroodrriggance",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "profileUrl": "https://www.chess.com/member/chrissroodrriggance",
@@ -131,21 +131,6 @@
       "bulletCurrentRating": 388
     },
     {
-      "username": "queen_metlyn",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/136349220.20d635ca.200x200o.3ee79008c0b4.png",
-      "profileUrl": "https://www.chess.com/member/Queen_Metlyn",
-      "totalChange": 114,
-      "rapidChange": 0,
-      "blitzChange": -25,
-      "bulletChange": 139,
-      "rapidStartRating": 1860,
-      "blitzStartRating": 1650,
-      "bulletStartRating": 1285,
-      "rapidCurrentRating": 1860,
-      "blitzCurrentRating": 1625,
-      "bulletCurrentRating": 1424
-    },
-    {
       "username": "scion_4",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/463730486.66a6ecf0.200x200o.7419370c8b89.png",
       "profileUrl": "https://www.chess.com/member/SCION_4",
@@ -159,6 +144,21 @@
       "rapidCurrentRating": null,
       "blitzCurrentRating": 1523,
       "bulletCurrentRating": 1940
+    },
+    {
+      "username": "queen_metlyn",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/136349220.20d635ca.200x200o.3ee79008c0b4.png",
+      "profileUrl": "https://www.chess.com/member/Queen_Metlyn",
+      "totalChange": 104,
+      "rapidChange": 0,
+      "blitzChange": -25,
+      "bulletChange": 129,
+      "rapidStartRating": 1860,
+      "blitzStartRating": 1650,
+      "bulletStartRating": 1285,
+      "rapidCurrentRating": 1860,
+      "blitzCurrentRating": 1625,
+      "bulletCurrentRating": 1414
     }
   ]
 }

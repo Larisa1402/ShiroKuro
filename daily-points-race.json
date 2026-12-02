@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T14:34:26.829Z",
+  "generated_at": "2026-12-02T17:18:28.551Z",
   "window_start": "2026-12-02T00:00:00.000Z",
-  "window_end": "2026-12-02T14:33:48.060Z",
+  "window_end": "2026-12-02T17:17:52.225Z",
   "total_members_checked": 1061,
   "scoring": {
     "rapid": {
@@ -36,15 +36,15 @@
   "players": [
     {
       "username": "seswww",
-      "points": 326,
-      "wins": 38,
+      "points": 371,
+      "wins": 41,
       "draws": 4,
-      "games_counted": 70,
+      "games_counted": 76,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
-        "points": 260,
-        "wins": 16,
+        "points": 305,
+        "wins": 19,
         "draws": 4
       },
       "blitz": {
@@ -57,43 +57,16 @@
         "wins": 22,
         "draws": 0
       },
-      "rapid_points": 260,
+      "rapid_points": 305,
       "blitz_points": 0,
       "bullet_points": 66
     },
     {
-      "username": "elodietokyo",
-      "points": 211,
-      "wins": 30,
-      "draws": 3,
-      "games_counted": 66,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/190914793.a80f157b.200x200o.03355de44e0f.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 177,
-        "wins": 19,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 34,
-        "wins": 11,
-        "draws": 1
-      },
-      "rapid_points": 0,
-      "blitz_points": 177,
-      "bullet_points": 34
-    },
-    {
       "username": "chrissroodrriggance",
-      "points": 210,
-      "wins": 23,
+      "points": 264,
+      "wins": 29,
       "draws": 1,
-      "games_counted": 38,
+      "games_counted": 52,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "rapid": {
@@ -102,8 +75,8 @@
         "draws": 0
       },
       "blitz": {
-        "points": 210,
-        "wins": 23,
+        "points": 264,
+        "wins": 29,
         "draws": 1
       },
       "bullet": {
@@ -112,7 +85,34 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 210,
+      "blitz_points": 264,
+      "bullet_points": 0
+    },
+    {
+      "username": "rifet1957",
+      "points": 228,
+      "wins": 20,
+      "draws": 4,
+      "games_counted": 45,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
+      "rapid": {
+        "points": 90,
+        "wins": 6,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 138,
+        "wins": 14,
+        "draws": 4
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 90,
+      "blitz_points": 138,
       "bullet_points": 0
     }
   ]

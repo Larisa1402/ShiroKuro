@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T20:17:36.836Z",
+  "generated_at": "2026-12-03T23:08:05.747Z",
   "window_start": "2026-12-03T00:00:00.000Z",
-  "window_end": "2026-12-03T20:16:58.693Z",
-  "total_members_checked": 1064,
+  "window_end": "2026-12-03T22:56:09.724Z",
+  "total_members_checked": 1065,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,16 +36,16 @@
   "players": [
     {
       "username": "seswww",
-      "points": 279,
-      "wins": 35,
-      "draws": 4,
-      "games_counted": 76,
+      "points": 359,
+      "wins": 40,
+      "draws": 5,
+      "games_counted": 84,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
-        "points": 90,
-        "wins": 6,
-        "draws": 0
+        "points": 170,
+        "wins": 11,
+        "draws": 1
       },
       "blitz": {
         "points": 147,
@@ -57,7 +57,7 @@
         "wins": 13,
         "draws": 3
       },
-      "rapid_points": 90,
+      "rapid_points": 170,
       "blitz_points": 147,
       "bullet_points": 42
     },
@@ -89,31 +89,31 @@
       "bullet_points": 271
     },
     {
-      "username": "penguinchocolate",
-      "points": 248,
-      "wins": 46,
+      "username": "rifet1957",
+      "points": 263,
+      "wins": 25,
       "draws": 2,
-      "games_counted": 59,
+      "games_counted": 51,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.a45dea3a.200x200o.fd3a6e2ec047.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 95,
+        "wins": 6,
+        "draws": 1
       },
       "blitz": {
-        "points": 162,
+        "points": 165,
         "wins": 18,
-        "draws": 0
+        "draws": 1
       },
       "bullet": {
-        "points": 86,
-        "wins": 28,
-        "draws": 2
+        "points": 3,
+        "wins": 1,
+        "draws": 0
       },
-      "rapid_points": 0,
-      "blitz_points": 162,
-      "bullet_points": 86
+      "rapid_points": 95,
+      "blitz_points": 165,
+      "bullet_points": 3
     }
   ]
 }

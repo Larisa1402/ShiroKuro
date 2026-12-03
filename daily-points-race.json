@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T11:42:26.634Z",
+  "generated_at": "2026-12-03T14:39:48.421Z",
   "window_start": "2026-12-03T00:00:00.000Z",
-  "window_end": "2026-12-03T11:41:48.339Z",
-  "total_members_checked": 1065,
+  "window_end": "2026-12-03T14:39:02.420Z",
+  "total_members_checked": 1064,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -62,58 +62,58 @@
       "bullet_points": 0
     },
     {
-      "username": "seswww",
-      "points": 162,
+      "username": "iromeoo7",
+      "points": 201,
       "wins": 22,
-      "draws": 4,
-      "games_counted": 51,
+      "draws": 1,
+      "games_counted": 35,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/494833401.26be3ef3.200x200o.e73ab76ee99a.jpg",
       "rapid": {
-        "points": 90,
-        "wins": 6,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 30,
-        "wins": 3,
+        "points": 201,
+        "wins": 22,
         "draws": 1
-      },
-      "bullet": {
-        "points": 42,
-        "wins": 13,
-        "draws": 3
-      },
-      "rapid_points": 90,
-      "blitz_points": 30,
-      "bullet_points": 42
-    },
-    {
-      "username": "awos78z",
-      "points": 159,
-      "wins": 11,
-      "draws": 0,
-      "games_counted": 14,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/504131751.9732c5ed.200x200o.6f16445cdcfa.png",
-      "rapid": {
-        "points": 150,
-        "wins": 10,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 9,
-        "wins": 1,
-        "draws": 0
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 150,
-      "blitz_points": 9,
+      "rapid_points": 0,
+      "blitz_points": 201,
       "bullet_points": 0
+    },
+    {
+      "username": "mattisan2011",
+      "points": 185,
+      "wins": 60,
+      "draws": 5,
+      "games_counted": 104,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.3c7568b8.200x200o.edc8c7ce107d.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 185,
+        "wins": 60,
+        "draws": 5
+      },
+      "rapid_points": 0,
+      "blitz_points": 0,
+      "bullet_points": 185
     }
   ]
 }

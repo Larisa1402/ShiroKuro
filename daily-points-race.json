@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T08:57:27.581Z",
+  "generated_at": "2026-12-03T11:42:26.634Z",
   "window_start": "2026-12-03T00:00:00.000Z",
-  "window_end": "2026-12-03T08:56:51.850Z",
-  "total_members_checked": 1064,
+  "window_end": "2026-12-03T11:41:48.339Z",
+  "total_members_checked": 1065,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -89,31 +89,31 @@
       "bullet_points": 42
     },
     {
-      "username": "mackadat",
-      "points": 117,
-      "wins": 30,
-      "draws": 3,
-      "games_counted": 75,
+      "username": "awos78z",
+      "points": 159,
+      "wins": 11,
+      "draws": 0,
+      "games_counted": 14,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/315346735.a69c3dbe.200x200o.a86576699d00.png",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/504131751.9732c5ed.200x200o.6f16445cdcfa.png",
       "rapid": {
-        "points": 30,
-        "wins": 2,
+        "points": 150,
+        "wins": 10,
         "draws": 0
       },
       "blitz": {
+        "points": 9,
+        "wins": 1,
+        "draws": 0
+      },
+      "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "bullet": {
-        "points": 87,
-        "wins": 28,
-        "draws": 3
-      },
-      "rapid_points": 30,
-      "blitz_points": 0,
-      "bullet_points": 87
+      "rapid_points": 150,
+      "blitz_points": 9,
+      "bullet_points": 0
     }
   ]
 }

@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T07:45:32.693Z",
+  "generated_at": "2026-12-04T10:25:11.740Z",
   "window_start": "2026-12-04T00:00:00.000Z",
-  "window_end": "2026-12-04T07:44:54.893Z",
-  "total_members_checked": 1065,
+  "window_end": "2026-12-04T10:24:37.466Z",
+  "total_members_checked": 1066,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,16 +35,16 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "wcmhimiko",
-      "points": 124,
-      "wins": 41,
-      "draws": 1,
-      "games_counted": 77,
+      "username": "g-baby231",
+      "points": 225,
+      "wins": 15,
+      "draws": 0,
+      "games_counted": 27,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/553596493.92b8ec3b.200x200o.76f61b48fcb8.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/403560839.88fc6f66.200x200o.afead79c37a1.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 225,
+        "wins": 15,
         "draws": 0
       },
       "blitz": {
@@ -53,52 +53,25 @@
         "draws": 0
       },
       "bullet": {
-        "points": 124,
-        "wins": 41,
-        "draws": 1
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
-      "rapid_points": 0,
+      "rapid_points": 225,
       "blitz_points": 0,
-      "bullet_points": 124
-    },
-    {
-      "username": "colinkatoa",
-      "points": 111,
-      "wins": 11,
-      "draws": 4,
-      "games_counted": 17,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/495458459.788c60a5.200x200o.1ff2704f08b4.png",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 111,
-        "wins": 11,
-        "draws": 4
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 111,
       "bullet_points": 0
     },
     {
       "username": "seswww",
-      "points": 108,
-      "wins": 12,
+      "points": 138,
+      "wins": 14,
       "draws": 0,
-      "games_counted": 33,
+      "games_counted": 36,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
-        "points": 60,
-        "wins": 4,
+        "points": 90,
+        "wins": 6,
         "draws": 0
       },
       "blitz": {
@@ -111,9 +84,36 @@
         "wins": 4,
         "draws": 0
       },
-      "rapid_points": 60,
+      "rapid_points": 90,
       "blitz_points": 36,
       "bullet_points": 12
+    },
+    {
+      "username": "xxempatheticxx",
+      "points": 129,
+      "wins": 9,
+      "draws": 0,
+      "games_counted": 16,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/615935642.4d5d113e.200x200o.bcf084eabf16.png",
+      "rapid": {
+        "points": 120,
+        "wins": 8,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 9,
+        "wins": 1,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 120,
+      "blitz_points": 9,
+      "bullet_points": 0
     }
   ]
 }

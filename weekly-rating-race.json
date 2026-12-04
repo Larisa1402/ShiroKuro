@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-04T02:39:28.136Z",
+  "updatedAt": "2026-12-04T04:36:23.387Z",
   "weekStartedAt": "2026-11-29T00:00:00.000Z",
   "weekEndsAt": "2026-12-06T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
@@ -74,14 +74,14 @@
       "username": "cinnam0nr0ll42",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/434921747.c02faffe.200x200o.8ee0ccf2c817.jpg",
       "profileUrl": "https://www.chess.com/member/cinnam0nr0ll42",
-      "totalChange": 166,
-      "rapidChange": 166,
+      "totalChange": 167,
+      "rapidChange": 167,
       "blitzChange": null,
       "bulletChange": 0,
       "rapidStartRating": 1103,
       "blitzStartRating": null,
       "bulletStartRating": 940,
-      "rapidCurrentRating": 1269,
+      "rapidCurrentRating": 1270,
       "blitzCurrentRating": null,
       "bulletCurrentRating": 940
     },
@@ -146,19 +146,19 @@
       "bulletCurrentRating": 846
     },
     {
-      "username": "queen_metlyn",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/136349220.20d635ca.200x200o.3ee79008c0b4.png",
-      "profileUrl": "https://www.chess.com/member/Queen_Metlyn",
-      "totalChange": 120,
+      "username": "iromeoo7",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/494833401.26be3ef3.200x200o.e73ab76ee99a.jpg",
+      "profileUrl": "https://www.chess.com/member/iromeoo7",
+      "totalChange": 118,
       "rapidChange": 0,
-      "blitzChange": -41,
-      "bulletChange": 161,
-      "rapidStartRating": 1860,
-      "blitzStartRating": 1650,
-      "bulletStartRating": 1285,
-      "rapidCurrentRating": 1860,
-      "blitzCurrentRating": 1609,
-      "bulletCurrentRating": 1446
+      "blitzChange": 118,
+      "bulletChange": 0,
+      "rapidStartRating": 666,
+      "blitzStartRating": 1050,
+      "bulletStartRating": 448,
+      "rapidCurrentRating": 666,
+      "blitzCurrentRating": 1168,
+      "bulletCurrentRating": 448
     }
   ]
 }

@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T19:27:58.798Z",
+  "generated_at": "2026-12-04T22:09:19.100Z",
   "window_start": "2026-12-04T00:00:00.000Z",
-  "window_end": "2026-12-04T19:27:22.131Z",
-  "total_members_checked": 1065,
+  "window_end": "2026-12-04T22:08:40.087Z",
+  "total_members_checked": 1066,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "seswww",
-      "points": 344,
-      "wins": 33,
-      "draws": 1,
-      "games_counted": 64,
+      "points": 365,
+      "wins": 35,
+      "draws": 2,
+      "games_counted": 72,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
@@ -48,9 +48,9 @@
         "draws": 1
       },
       "blitz": {
-        "points": 36,
-        "wins": 4,
-        "draws": 0
+        "points": 57,
+        "wins": 6,
+        "draws": 1
       },
       "bullet": {
         "points": 33,
@@ -58,15 +58,42 @@
         "draws": 0
       },
       "rapid_points": 275,
-      "blitz_points": 36,
+      "blitz_points": 57,
       "bullet_points": 33
     },
     {
+      "username": "mattisan2011",
+      "points": 348,
+      "wins": 111,
+      "draws": 15,
+      "games_counted": 214,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.3c7568b8.200x200o.edc8c7ce107d.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 348,
+        "wins": 111,
+        "draws": 15
+      },
+      "rapid_points": 0,
+      "blitz_points": 0,
+      "bullet_points": 348
+    },
+    {
       "username": "rifet1957",
-      "points": 271,
-      "wins": 24,
-      "draws": 5,
-      "games_counted": 62,
+      "points": 319,
+      "wins": 29,
+      "draws": 6,
+      "games_counted": 89,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
       "rapid": {
@@ -75,9 +102,9 @@
         "draws": 2
       },
       "blitz": {
-        "points": 171,
-        "wins": 18,
-        "draws": 3
+        "points": 219,
+        "wins": 23,
+        "draws": 4
       },
       "bullet": {
         "points": 0,
@@ -85,34 +112,7 @@
         "draws": 0
       },
       "rapid_points": 100,
-      "blitz_points": 171,
-      "bullet_points": 0
-    },
-    {
-      "username": "g-baby231",
-      "points": 255,
-      "wins": 17,
-      "draws": 0,
-      "games_counted": 29,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/403560839.88fc6f66.200x200o.afead79c37a1.jpg",
-      "rapid": {
-        "points": 255,
-        "wins": 17,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 255,
-      "blitz_points": 0,
+      "blitz_points": 219,
       "bullet_points": 0
     }
   ]

@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:25:11.740Z",
+  "generated_at": "2026-12-04T13:40:01.492Z",
   "window_start": "2026-12-04T00:00:00.000Z",
-  "window_end": "2026-12-04T10:24:37.466Z",
+  "window_end": "2026-12-04T13:39:21.318Z",
   "total_members_checked": 1066,
   "scoring": {
     "rapid": {
@@ -36,15 +36,15 @@
   "players": [
     {
       "username": "g-baby231",
-      "points": 225,
-      "wins": 15,
+      "points": 255,
+      "wins": 17,
       "draws": 0,
-      "games_counted": 27,
+      "games_counted": 29,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/403560839.88fc6f66.200x200o.afead79c37a1.jpg",
       "rapid": {
-        "points": 225,
-        "wins": 15,
+        "points": 255,
+        "wins": 17,
         "draws": 0
       },
       "blitz": {
@@ -57,49 +57,22 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 225,
+      "rapid_points": 255,
       "blitz_points": 0,
       "bullet_points": 0
     },
     {
-      "username": "seswww",
-      "points": 138,
-      "wins": 14,
-      "draws": 0,
-      "games_counted": 36,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
-      "rapid": {
-        "points": 90,
-        "wins": 6,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 36,
-        "wins": 4,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 12,
-        "wins": 4,
-        "draws": 0
-      },
-      "rapid_points": 90,
-      "blitz_points": 36,
-      "bullet_points": 12
-    },
-    {
       "username": "xxempatheticxx",
-      "points": 129,
-      "wins": 9,
-      "draws": 0,
-      "games_counted": 16,
+      "points": 194,
+      "wins": 13,
+      "draws": 1,
+      "games_counted": 26,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/615935642.4d5d113e.200x200o.bcf084eabf16.png",
       "rapid": {
-        "points": 120,
-        "wins": 8,
-        "draws": 0
+        "points": 185,
+        "wins": 12,
+        "draws": 1
       },
       "blitz": {
         "points": 9,
@@ -111,8 +84,35 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 120,
+      "rapid_points": 185,
       "blitz_points": 9,
+      "bullet_points": 0
+    },
+    {
+      "username": "taiwaneseturtlerepublic",
+      "points": 190,
+      "wins": 12,
+      "draws": 2,
+      "games_counted": 26,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/474956600.e6747697.200x200o.ff9bce528627.jpg",
+      "rapid": {
+        "points": 190,
+        "wins": 12,
+        "draws": 2
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 190,
+      "blitz_points": 0,
       "bullet_points": 0
     }
   ]

@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T19:14:47.847Z",
+  "generated_at": "2026-12-05T22:02:37.667Z",
   "window_start": "2026-12-05T00:00:00.000Z",
-  "window_end": "2026-12-05T19:14:09.459Z",
-  "total_members_checked": 1065,
+  "window_end": "2026-12-05T22:01:59.572Z",
+  "total_members_checked": 1064,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,11 +35,38 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
+      "username": "yo-dawood",
+      "points": 470,
+      "wins": 31,
+      "draws": 1,
+      "games_counted": 46,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/425849081.b0d06b01.200x200o.8d12a1ac0ff2.png",
+      "rapid": {
+        "points": 470,
+        "wins": 31,
+        "draws": 1
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 470,
+      "blitz_points": 0,
+      "bullet_points": 0
+    },
+    {
       "username": "mattisan2011",
-      "points": 399,
-      "wins": 127,
-      "draws": 18,
-      "games_counted": 233,
+      "points": 442,
+      "wins": 141,
+      "draws": 19,
+      "games_counted": 258,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.3c7568b8.200x200o.edc8c7ce107d.jpg",
       "rapid": {
@@ -53,40 +80,13 @@
         "draws": 0
       },
       "bullet": {
-        "points": 399,
-        "wins": 127,
-        "draws": 18
+        "points": 442,
+        "wins": 141,
+        "draws": 19
       },
       "rapid_points": 0,
       "blitz_points": 0,
-      "bullet_points": 399
-    },
-    {
-      "username": "yo-dawood",
-      "points": 365,
-      "wins": 24,
-      "draws": 1,
-      "games_counted": 36,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/425849081.b0d06b01.200x200o.8d12a1ac0ff2.png",
-      "rapid": {
-        "points": 365,
-        "wins": 24,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 365,
-      "blitz_points": 0,
-      "bullet_points": 0
+      "bullet_points": 442
     },
     {
       "username": "simjingxuang",

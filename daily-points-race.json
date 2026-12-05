@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T10:13:52.116Z",
+  "generated_at": "2026-12-05T13:26:49.436Z",
   "window_start": "2026-12-05T00:00:00.000Z",
-  "window_end": "2026-12-05T10:13:16.167Z",
+  "window_end": "2026-12-05T13:26:12.067Z",
   "total_members_checked": 1066,
   "scoring": {
     "rapid": {
@@ -62,6 +62,33 @@
       "bullet_points": 0
     },
     {
+      "username": "catboy6769",
+      "points": 264,
+      "wins": 28,
+      "draws": 4,
+      "games_counted": 49,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/71020926.d75bafb6.200x200o.97c4f9934c38.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 264,
+        "wins": 28,
+        "draws": 4
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 264,
+      "bullet_points": 0
+    },
+    {
       "username": "xuyen1786",
       "points": 258,
       "wins": 86,
@@ -87,33 +114,6 @@
       "rapid_points": 0,
       "blitz_points": 0,
       "bullet_points": 258
-    },
-    {
-      "username": "seswww",
-      "points": 170,
-      "wins": 15,
-      "draws": 3,
-      "games_counted": 29,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
-      "rapid": {
-        "points": 65,
-        "wins": 4,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 105,
-        "wins": 11,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 65,
-      "blitz_points": 105,
-      "bullet_points": 0
     }
   ]
 }

@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T19:14:47.414Z",
+  "generated_at": "2026-12-06T22:04:36.109Z",
   "window_start": "2026-12-06T00:00:00.000Z",
-  "window_end": "2026-12-06T19:14:12.180Z",
+  "window_end": "2026-12-06T22:03:57.101Z",
   "total_members_checked": 1064,
   "scoring": {
     "rapid": {
@@ -89,31 +89,31 @@
       "bullet_points": 0
     },
     {
-      "username": "penguinchocolate",
-      "points": 289,
-      "wins": 45,
-      "draws": 2,
-      "games_counted": 79,
-      "games_skipped_opponent_cap": 28,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.a45dea3a.200x200o.fd3a6e2ec047.jpg",
+      "username": "rifet1957",
+      "points": 297,
+      "wins": 31,
+      "draws": 8,
+      "games_counted": 76,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 228,
-        "wins": 25,
-        "draws": 1
+        "points": 294,
+        "wins": 30,
+        "draws": 8
       },
       "bullet": {
-        "points": 61,
-        "wins": 20,
-        "draws": 1
+        "points": 3,
+        "wins": 1,
+        "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 228,
-      "bullet_points": 61
+      "blitz_points": 294,
+      "bullet_points": 3
     }
   ]
 }

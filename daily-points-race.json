@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T16:03:05.900Z",
+  "generated_at": "2026-12-06T19:14:47.414Z",
   "window_start": "2026-12-06T00:00:00.000Z",
-  "window_end": "2026-12-06T16:02:26.164Z",
-  "total_members_checked": 1062,
+  "window_end": "2026-12-06T19:14:12.180Z",
+  "total_members_checked": 1064,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,30 +36,57 @@
   "players": [
     {
       "username": "shadow_forest01",
-      "points": 297,
-      "wins": 96,
-      "draws": 9,
-      "games_counted": 189,
+      "points": 399,
+      "wins": 123,
+      "draws": 12,
+      "games_counted": 229,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 15,
+        "wins": 1,
         "draws": 0
       },
       "blitz": {
+        "points": 9,
+        "wins": 1,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 375,
+        "wins": 121,
+        "draws": 12
+      },
+      "rapid_points": 15,
+      "blitz_points": 9,
+      "bullet_points": 375
+    },
+    {
+      "username": "awos78z",
+      "points": 314,
+      "wins": 29,
+      "draws": 1,
+      "games_counted": 41,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/504131751.9732c5ed.200x200o.6f16445cdcfa.png",
+      "rapid": {
+        "points": 125,
+        "wins": 8,
+        "draws": 1
+      },
+      "blitz": {
+        "points": 189,
+        "wins": 21,
+        "draws": 0
+      },
+      "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "bullet": {
-        "points": 297,
-        "wins": 96,
-        "draws": 9
-      },
-      "rapid_points": 0,
-      "blitz_points": 0,
-      "bullet_points": 297
+      "rapid_points": 125,
+      "blitz_points": 189,
+      "bullet_points": 0
     },
     {
       "username": "penguinchocolate",
@@ -87,33 +114,6 @@
       "rapid_points": 0,
       "blitz_points": 228,
       "bullet_points": 61
-    },
-    {
-      "username": "jemborusiana",
-      "points": 246,
-      "wins": 27,
-      "draws": 1,
-      "games_counted": 52,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/332616875.0cc2da85.200x200o.01c90511f289.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 246,
-        "wins": 27,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 246,
-      "bullet_points": 0
     }
   ]
 }

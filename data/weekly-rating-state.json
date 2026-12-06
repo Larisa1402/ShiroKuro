@@ -29,7 +29,7 @@
           "games": 2134
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "adriencanplaychess12": {
       "username": "adriencanplaychess12",
@@ -51,7 +51,7 @@
           "games": 152
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "3vanw0ng": {
       "username": "3vanw0ng",
@@ -73,7 +73,7 @@
           "games": 1014
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "akatsukifork": {
       "username": "akatsukifork",
@@ -95,7 +95,7 @@
           "games": 121
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "annikam4": {
       "username": "annikam4",
@@ -123,7 +123,7 @@
           "games": 5153
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "amirferrari77": {
       "username": "amirferrari77",
@@ -151,7 +151,7 @@
           "games": 429
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "blitzyra": {
       "username": "blitzyra",
@@ -179,7 +179,7 @@
           "games": 1634
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bright3nd": {
       "username": "bright3nd",
@@ -190,8 +190,8 @@
       "formats": {
         "rapid": {
           "startRating": 2375,
-          "currentRating": 2375,
-          "change": 0,
+          "currentRating": 2381,
+          "change": 6,
           "games": 1390
         },
         "blitz": {
@@ -207,7 +207,7 @@
           "games": 246
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "a_lone_ace": {
       "username": "a_lone_ace",
@@ -229,7 +229,7 @@
           "games": 540
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chaebonggufan_143": {
       "username": "chaebonggufan_143",
@@ -245,7 +245,7 @@
           "games": 687
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bralwre": {
       "username": "bralwre",
@@ -256,9 +256,9 @@
       "formats": {
         "rapid": {
           "startRating": 805,
-          "currentRating": 805,
-          "change": 0,
-          "games": 235
+          "currentRating": 860,
+          "change": 55,
+          "games": 244
         },
         "blitz": {
           "startRating": 621,
@@ -273,7 +273,7 @@
           "games": 879
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bvanlysb": {
       "username": "bvanlysb",
@@ -289,7 +289,7 @@
           "games": 977
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "caissas_pawn": {
       "username": "caissas_pawn",
@@ -317,7 +317,7 @@
           "games": 455
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "codeincrypt": {
       "username": "codeincrypt",
@@ -333,7 +333,7 @@
           "games": 5654
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "demented_destruction": {
       "username": "demented_destruction",
@@ -361,7 +361,7 @@
           "games": 194
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "definitely_not_gunter": {
       "username": "definitely_not_gunter",
@@ -389,7 +389,7 @@
           "games": 593
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "contento22222222222222222": {
       "username": "contento22222222222222222",
@@ -414,10 +414,10 @@
           "startRating": 1017,
           "currentRating": 1017,
           "change": 0,
-          "games": 4093
+          "games": 4095
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "eloyperezvicoyahoes": {
       "username": "eloyperezvicoyahoes",
@@ -433,7 +433,7 @@
           "games": 3118
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "elodieming": {
       "username": "elodieming",
@@ -455,7 +455,7 @@
           "games": 107
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "el_drago_dustructer": {
       "username": "el_drago_dustructer",
@@ -483,7 +483,7 @@
           "games": 622
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "giga_dummy45": {
       "username": "giga_dummy45",
@@ -511,7 +511,7 @@
           "games": 930
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hangingmixer": {
       "username": "hangingmixer",
@@ -539,7 +539,7 @@
           "games": 1040
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "frostrequiem35": {
       "username": "frostrequiem35",
@@ -561,7 +561,7 @@
           "games": 2607
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "harsh-123-yadav": {
       "username": "harsh-123-yadav",
@@ -589,7 +589,7 @@
           "games": 256
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "harsh5299": {
       "username": "harsh5299",
@@ -600,15 +600,15 @@
       "formats": {
         "rapid": {
           "startRating": 1423,
-          "currentRating": 1423,
-          "change": 0,
-          "games": 1442
+          "currentRating": 1431,
+          "change": 8,
+          "games": 1443
         },
         "blitz": {
           "startRating": 1067,
           "currentRating": 1067,
           "change": 0,
-          "games": 1285
+          "games": 1287
         },
         "bullet": {
           "startRating": 1423,
@@ -617,7 +617,7 @@
           "games": 3281
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hasan_0_1": {
       "username": "hasan_0_1",
@@ -645,7 +645,7 @@
           "games": 580
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hinata_2012-2012": {
       "username": "hinata_2012-2012",
@@ -673,7 +673,7 @@
           "games": 260
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "houtarou_oreki_021": {
       "username": "houtarou_oreki_021",
@@ -695,7 +695,7 @@
           "games": 338
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "julianv201": {
       "username": "julianv201",
@@ -717,7 +717,7 @@
           "games": 216
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hiyoulittle": {
       "username": "hiyoulittle",
@@ -745,7 +745,7 @@
           "games": 855
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "i_think_i_sold_13": {
       "username": "i_think_i_sold_13",
@@ -773,7 +773,7 @@
           "games": 1384
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kinggordejsthestrong": {
       "username": "kinggordejsthestrong",
@@ -789,7 +789,7 @@
           "games": 419
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kennyyixuan": {
       "username": "kennyyixuan",
@@ -806,9 +806,9 @@
         },
         "blitz": {
           "startRating": 914,
-          "currentRating": 914,
-          "change": 0,
-          "games": 452
+          "currentRating": 906,
+          "change": -8,
+          "games": 453
         },
         "bullet": {
           "startRating": 1002,
@@ -817,7 +817,7 @@
           "games": 284
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lesyakap": {
       "username": "lesyakap",
@@ -833,7 +833,7 @@
           "games": 228
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lunarvoidnova": {
       "username": "lunarvoidnova",
@@ -849,7 +849,7 @@
           "games": 250
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kittukt": {
       "username": "kittukt",
@@ -865,7 +865,7 @@
           "games": 416
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mackadat": {
       "username": "mackadat",
@@ -893,7 +893,7 @@
           "games": 4010
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "martythebeast17": {
       "username": "martythebeast17",
@@ -909,7 +909,7 @@
           "games": 241
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mizutowataru": {
       "username": "mizutowataru",
@@ -926,9 +926,9 @@
         },
         "blitz": {
           "startRating": 1124,
-          "currentRating": 1124,
-          "change": 0,
-          "games": 1285
+          "currentRating": 1115,
+          "change": -9,
+          "games": 1289
         },
         "bullet": {
           "startRating": 1020,
@@ -937,7 +937,7 @@
           "games": 263
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "melly503": {
       "username": "melly503",
@@ -965,7 +965,7 @@
           "games": 579
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "neeraj1076": {
       "username": "neeraj1076",
@@ -987,7 +987,7 @@
           "games": 6267
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "moneydhillon": {
       "username": "moneydhillon",
@@ -1015,7 +1015,7 @@
           "games": 1415
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "officiaiblogger": {
       "username": "officiaiblogger",
@@ -1043,7 +1043,7 @@
           "games": 1610
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ollej_ollec": {
       "username": "ollej_ollec",
@@ -1071,7 +1071,7 @@
           "games": 1434
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "on-borad": {
       "username": "on-borad",
@@ -1087,7 +1087,7 @@
           "games": 206
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pichu231341": {
       "username": "pichu231341",
@@ -1103,7 +1103,7 @@
           "games": 231
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "noliferchessplayer": {
       "username": "noliferchessplayer",
@@ -1131,7 +1131,7 @@
           "games": 2915
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "quireii": {
       "username": "quireii",
@@ -1159,7 +1159,7 @@
           "games": 3747
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "roksankastarosta": {
       "username": "roksankastarosta",
@@ -1175,7 +1175,7 @@
           "games": 358
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "penguinchocolate": {
       "username": "penguinchocolate",
@@ -1192,18 +1192,18 @@
         },
         "blitz": {
           "startRating": 2231,
-          "currentRating": 2231,
-          "change": 0,
-          "games": 15774
+          "currentRating": 2245,
+          "change": 14,
+          "games": 15776
         },
         "bullet": {
           "startRating": 2412,
-          "currentRating": 2412,
-          "change": 0,
-          "games": 67343
+          "currentRating": 2355,
+          "change": -57,
+          "games": 67364
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rudrachessic": {
       "username": "rudrachessic",
@@ -1231,7 +1231,7 @@
           "games": 7177
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "scotish1200": {
       "username": "scotish1200",
@@ -1247,7 +1247,7 @@
           "games": 137
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shadow_forest01": {
       "username": "shadow_forest01",
@@ -1275,7 +1275,7 @@
           "games": 18072
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "spiderman_ch355": {
       "username": "spiderman_ch355",
@@ -1291,7 +1291,7 @@
           "games": 135
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tengolf-tpot": {
       "username": "tengolf-tpot",
@@ -1307,7 +1307,7 @@
           "games": 749
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "theessences": {
       "username": "theessences",
@@ -1329,7 +1329,7 @@
           "games": 155
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thebestalltheway": {
       "username": "thebestalltheway",
@@ -1351,7 +1351,7 @@
           "games": 146
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "theghostofsilence": {
       "username": "theghostofsilence",
@@ -1379,7 +1379,7 @@
           "games": 258
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thunderstruckscotch": {
       "username": "thunderstruckscotch",
@@ -1395,7 +1395,7 @@
           "games": 305
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "unknown_entity2010": {
       "username": "unknown_entity2010",
@@ -1411,7 +1411,7 @@
           "games": 156
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "volchitsax": {
       "username": "volchitsax",
@@ -1433,7 +1433,7 @@
           "games": 1502
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "210tony": {
       "username": "210tony",
@@ -1449,7 +1449,7 @@
           "games": 118
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "79mat": {
       "username": "79mat",
@@ -1471,7 +1471,7 @@
           "games": 623
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ai_hoshino_159": {
       "username": "ai_hoshino_159",
@@ -1493,7 +1493,7 @@
           "games": 595
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "adidaskr": {
       "username": "adidaskr",
@@ -1521,7 +1521,7 @@
           "games": 670
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alicemyone": {
       "username": "alicemyone",
@@ -1537,7 +1537,7 @@
           "games": 424
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alikarimi5757": {
       "username": "alikarimi5757",
@@ -1559,7 +1559,7 @@
           "games": 3041
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alisalahalu": {
       "username": "alisalahalu",
@@ -1581,7 +1581,7 @@
           "games": 293
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "anxokarpov": {
       "username": "anxokarpov",
@@ -1609,7 +1609,7 @@
           "games": 211
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "arshiya-shabnam-anusha": {
       "username": "arshiya-shabnam-anusha",
@@ -1625,7 +1625,7 @@
           "games": 407
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "artillry-edd260": {
       "username": "artillry-edd260",
@@ -1647,7 +1647,7 @@
           "games": 291
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "awos78z": {
       "username": "awos78z",
@@ -1658,12 +1658,12 @@
       "formats": {
         "rapid": {
           "startRating": 604,
-          "currentRating": 604,
-          "change": 0,
-          "games": 1010
+          "currentRating": 612,
+          "change": 8,
+          "games": 1011
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bara1st": {
       "username": "bara1st",
@@ -1679,7 +1679,7 @@
           "games": 317
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "berkay": {
       "username": "berkay",
@@ -1707,7 +1707,7 @@
           "games": 880
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "azure_soul": {
       "username": "azure_soul",
@@ -1729,7 +1729,7 @@
           "games": 110
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bignauxxty": {
       "username": "bignauxxty",
@@ -1751,7 +1751,7 @@
           "games": 3933
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "asakuralove": {
       "username": "asakuralove",
@@ -1767,7 +1767,7 @@
           "games": 162
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cgcncn-1": {
       "username": "cgcncn-1",
@@ -1783,7 +1783,7 @@
           "games": 753
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "canidatemaster": {
       "username": "canidatemaster",
@@ -1805,7 +1805,7 @@
           "games": 2678
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "checkmade2015": {
       "username": "checkmade2015",
@@ -1833,7 +1833,7 @@
           "games": 1309
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "counterdepth": {
       "username": "counterdepth",
@@ -1844,18 +1844,18 @@
       "formats": {
         "rapid": {
           "startRating": 1300,
-          "currentRating": 1300,
-          "change": 0,
-          "games": 865
+          "currentRating": 1292,
+          "change": -8,
+          "games": 866
         },
         "blitz": {
           "startRating": 924,
-          "currentRating": 924,
-          "change": 0,
-          "games": 1270
+          "currentRating": 932,
+          "change": 8,
+          "games": 1271
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "checkmateychase": {
       "username": "checkmateychase",
@@ -1883,7 +1883,7 @@
           "games": 1093
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "colinkatoa": {
       "username": "colinkatoa",
@@ -1900,9 +1900,9 @@
         },
         "blitz": {
           "startRating": 513,
-          "currentRating": 513,
-          "change": 0,
-          "games": 1213
+          "currentRating": 552,
+          "change": 39,
+          "games": 1226
         },
         "bullet": {
           "startRating": 433,
@@ -1911,7 +1911,7 @@
           "games": 813
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dandrbig17": {
       "username": "dandrbig17",
@@ -1927,7 +1927,7 @@
           "games": 230
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dadungvipprochess": {
       "username": "dadungvipprochess",
@@ -1949,7 +1949,7 @@
           "games": 582
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "doctor_hero": {
       "username": "doctor_hero",
@@ -1977,7 +1977,7 @@
           "games": 738
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "drearydanku": {
       "username": "drearydanku",
@@ -2005,7 +2005,7 @@
           "games": 620
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dragonicdiceb": {
       "username": "dragonicdiceb",
@@ -2021,7 +2021,7 @@
           "games": 106
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dtjcookie": {
       "username": "dtjcookie",
@@ -2043,7 +2043,7 @@
           "games": 465
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "effthatbishop": {
       "username": "effthatbishop",
@@ -2071,7 +2071,7 @@
           "games": 3827
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "filsl_k": {
       "username": "filsl_k",
@@ -2099,7 +2099,7 @@
           "games": 899
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "g-baby231": {
       "username": "g-baby231",
@@ -2121,7 +2121,7 @@
           "games": 2306
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "griffithem": {
       "username": "griffithem",
@@ -2149,7 +2149,7 @@
           "games": 182
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hasntsoul": {
       "username": "hasntsoul",
@@ -2177,7 +2177,7 @@
           "games": 1041
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "god_chess_zilla": {
       "username": "god_chess_zilla",
@@ -2193,7 +2193,7 @@
           "games": 998
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "frostchessvn": {
       "username": "frostchessvn",
@@ -2221,7 +2221,7 @@
           "games": 7144
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "haveagreattimebud": {
       "username": "haveagreattimebud",
@@ -2249,7 +2249,7 @@
           "games": 266
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hitsmeshaurjyaplsfriendme": {
       "username": "hitsmeshaurjyaplsfriendme",
@@ -2265,7 +2265,7 @@
           "games": 133
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hong-ajun": {
       "username": "hong-ajun",
@@ -2281,7 +2281,7 @@
           "games": 299
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hrehaanpathak": {
       "username": "hrehaanpathak",
@@ -2309,7 +2309,7 @@
           "games": 486
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "icebn": {
       "username": "icebn",
@@ -2320,9 +2320,9 @@
       "formats": {
         "rapid": {
           "startRating": 649,
-          "currentRating": 649,
-          "change": 0,
-          "games": 149
+          "currentRating": 633,
+          "change": -16,
+          "games": 151
         },
         "blitz": {
           "startRating": 628,
@@ -2337,7 +2337,7 @@
           "games": 269
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "iceskatercrystal_snowy": {
       "username": "iceskatercrystal_snowy",
@@ -2359,7 +2359,7 @@
           "games": 123
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "i_m_mako": {
       "username": "i_m_mako",
@@ -2387,7 +2387,7 @@
           "games": 606
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jewel_ablaze": {
       "username": "jewel_ablaze",
@@ -2415,7 +2415,7 @@
           "games": 964
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jeden1717": {
       "username": "jeden1717",
@@ -2426,9 +2426,9 @@
       "formats": {
         "rapid": {
           "startRating": 237,
-          "currentRating": 237,
-          "change": 0,
-          "games": 944
+          "currentRating": 231,
+          "change": -6,
+          "games": 945
         },
         "bullet": {
           "startRating": 171,
@@ -2437,7 +2437,7 @@
           "games": 568
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "joel_mt": {
       "username": "joel_mt",
@@ -2465,7 +2465,7 @@
           "games": 1672
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jinbolqw": {
       "username": "jinbolqw",
@@ -2493,7 +2493,7 @@
           "games": 222
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jstchillinaround": {
       "username": "jstchillinaround",
@@ -2521,7 +2521,7 @@
           "games": 542
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kaze14a": {
       "username": "kaze14a",
@@ -2537,7 +2537,7 @@
           "games": 495
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kachorrin77": {
       "username": "kachorrin77",
@@ -2559,7 +2559,7 @@
           "games": 5748
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "killakaid": {
       "username": "killakaid",
@@ -2581,7 +2581,7 @@
           "games": 1622
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kazuma_rin": {
       "username": "kazuma_rin",
@@ -2609,7 +2609,7 @@
           "games": 1342
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kdi7340": {
       "username": "kdi7340",
@@ -2620,9 +2620,9 @@
       "formats": {
         "rapid": {
           "startRating": 1130,
-          "currentRating": 1130,
-          "change": 0,
-          "games": 1020
+          "currentRating": 1138,
+          "change": 8,
+          "games": 1021
         },
         "blitz": {
           "startRating": 753,
@@ -2637,7 +2637,7 @@
           "games": 329
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lakku_asterion": {
       "username": "lakku_asterion",
@@ -2653,7 +2653,7 @@
           "games": 776
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kxe4": {
       "username": "kxe4",
@@ -2676,12 +2676,12 @@
         },
         "bullet": {
           "startRating": 2105,
-          "currentRating": 2105,
-          "change": 0,
-          "games": 3797
+          "currentRating": 2111,
+          "change": 6,
+          "games": 3802
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lia_wolf": {
       "username": "lia_wolf",
@@ -2703,7 +2703,7 @@
           "games": 144
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lill_strr16": {
       "username": "lill_strr16",
@@ -2719,7 +2719,7 @@
           "games": 302
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lm-akaza": {
       "username": "lm-akaza",
@@ -2735,7 +2735,7 @@
           "games": 206
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lilitduskblossom": {
       "username": "lilitduskblossom",
@@ -2763,7 +2763,7 @@
           "games": 565
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "luffy_mahit": {
       "username": "luffy_mahit",
@@ -2779,7 +2779,7 @@
           "games": 599
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "magnusgoat8": {
       "username": "magnusgoat8",
@@ -2807,7 +2807,7 @@
           "games": 927
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "maso_choso": {
       "username": "maso_choso",
@@ -2823,7 +2823,7 @@
           "games": 308
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "max92130": {
       "username": "max92130",
@@ -2845,7 +2845,7 @@
           "games": 632
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "m1dnight_crimsn": {
       "username": "m1dnight_crimsn",
@@ -2873,7 +2873,7 @@
           "games": 1222
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "minhnhat510": {
       "username": "minhnhat510",
@@ -2901,7 +2901,7 @@
           "games": 454
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mishailu": {
       "username": "mishailu",
@@ -2929,7 +2929,7 @@
           "games": 3506
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "moon_hy": {
       "username": "moon_hy",
@@ -2945,7 +2945,7 @@
           "games": 415
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "morsalin-239": {
       "username": "morsalin-239",
@@ -2973,7 +2973,7 @@
           "games": 11399
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mu7ammadking": {
       "username": "mu7ammadking",
@@ -2995,7 +2995,7 @@
           "games": 749
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "naomi_nakanao": {
       "username": "naomi_nakanao",
@@ -3023,7 +3023,7 @@
           "games": 3067
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nam-sensei": {
       "username": "nam-sensei",
@@ -3045,7 +3045,7 @@
           "games": 109
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "navyblue_warrior_2046": {
       "username": "navyblue_warrior_2046",
@@ -3073,7 +3073,7 @@
           "games": 868
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ninakatt16": {
       "username": "ninakatt16",
@@ -3089,7 +3089,7 @@
           "games": 524
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nihadjabizada": {
       "username": "nihadjabizada",
@@ -3117,7 +3117,7 @@
           "games": 1025
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "oleksiybombela": {
       "username": "oleksiybombela",
@@ -3145,7 +3145,7 @@
           "games": 546
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "paleandstalemate": {
       "username": "paleandstalemate",
@@ -3161,7 +3161,7 @@
           "games": 197
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pandailove": {
       "username": "pandailove",
@@ -3189,7 +3189,7 @@
           "games": 191
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "patitavivi": {
       "username": "patitavivi",
@@ -3217,7 +3217,7 @@
           "games": 9175
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "raptorx-3": {
       "username": "raptorx-3",
@@ -3233,7 +3233,7 @@
           "games": 137
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "red_snapper_fish": {
       "username": "red_snapper_fish",
@@ -3249,7 +3249,7 @@
           "games": 164
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "reinhardan_astrea": {
       "username": "reinhardan_astrea",
@@ -3277,7 +3277,7 @@
           "games": 124
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "saikishorenavya": {
       "username": "saikishorenavya",
@@ -3293,7 +3293,7 @@
           "games": 269
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "queenladyiris": {
       "username": "queenladyiris",
@@ -3321,7 +3321,7 @@
           "games": 365
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rhovar": {
       "username": "rhovar",
@@ -3349,7 +3349,7 @@
           "games": 1178
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "scion_4": {
       "username": "scion_4",
@@ -3366,12 +3366,12 @@
         },
         "bullet": {
           "startRating": 1921,
-          "currentRating": 1921,
-          "change": 0,
-          "games": 6572
+          "currentRating": 1960,
+          "change": 39,
+          "games": 6625
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sciencecat8": {
       "username": "sciencecat8",
@@ -3399,7 +3399,7 @@
           "games": 329
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sekaidee": {
       "username": "sekaidee",
@@ -3427,7 +3427,7 @@
           "games": 1133
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sarah-shady": {
       "username": "sarah-shady",
@@ -3449,7 +3449,7 @@
           "games": 346
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shaulshalvi": {
       "username": "shaulshalvi",
@@ -3465,7 +3465,7 @@
           "games": 1877
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shadmanwasif": {
       "username": "shadmanwasif",
@@ -3493,7 +3493,7 @@
           "games": 119
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shivamagrawal23": {
       "username": "shivamagrawal23",
@@ -3521,7 +3521,7 @@
           "games": 921
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "siddansh1234": {
       "username": "siddansh1234",
@@ -3549,7 +3549,7 @@
           "games": 936
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sley_eb": {
       "username": "sley_eb",
@@ -3571,7 +3571,7 @@
           "games": 103
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "subikshan_from_india": {
       "username": "subikshan_from_india",
@@ -3593,7 +3593,7 @@
           "games": 114
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thepressure1": {
       "username": "thepressure1",
@@ -3615,7 +3615,7 @@
           "games": 3364
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "snaker_57": {
       "username": "snaker_57",
@@ -3643,7 +3643,7 @@
           "games": 18972
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "talented_vasee_18": {
       "username": "talented_vasee_18",
@@ -3665,7 +3665,7 @@
           "games": 716
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "user45312": {
       "username": "user45312",
@@ -3693,7 +3693,7 @@
           "games": 1349
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thtyy": {
       "username": "thtyy",
@@ -3721,7 +3721,7 @@
           "games": 1367
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "wisdomleaf": {
       "username": "wisdomleaf",
@@ -3749,7 +3749,7 @@
           "games": 10951
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yuiohaseespeng": {
       "username": "yuiohaseespeng",
@@ -3765,7 +3765,7 @@
           "games": 135
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "zuziz02": {
       "username": "zuziz02",
@@ -3781,7 +3781,7 @@
           "games": 192
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "zouwu1897": {
       "username": "zouwu1897",
@@ -3809,7 +3809,7 @@
           "games": 2389
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "1234562syf": {
       "username": "1234562syf",
@@ -3825,7 +3825,7 @@
           "games": 260
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "zz_omc-khai-pham-no1_zz": {
       "username": "zz_omc-khai-pham-no1_zz",
@@ -3853,7 +3853,7 @@
           "games": 11688
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "2k9nopro": {
       "username": "2k9nopro",
@@ -3881,7 +3881,7 @@
           "games": 3443
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "412314r": {
       "username": "412314r",
@@ -3903,7 +3903,7 @@
           "games": 224
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "1amamazzing": {
       "username": "1amamazzing",
@@ -3931,7 +3931,7 @@
           "games": 1478
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "503illuminatus": {
       "username": "503illuminatus",
@@ -3959,7 +3959,7 @@
           "games": 656
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "63sb9": {
       "username": "63sb9",
@@ -3987,7 +3987,7 @@
           "games": 1021
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "a-heartless-renegade": {
       "username": "a-heartless-renegade",
@@ -4015,7 +4015,7 @@
           "games": 9396
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "51661uihj": {
       "username": "51661uihj",
@@ -4043,7 +4043,7 @@
           "games": 314
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "999executioner": {
       "username": "999executioner",
@@ -4071,7 +4071,7 @@
           "games": 539
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "a380isbetterthanb747": {
       "username": "a380isbetterthanb747",
@@ -4087,7 +4087,7 @@
           "games": 388
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "abdel0709": {
       "username": "abdel0709",
@@ -4109,7 +4109,7 @@
           "games": 157
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "aaronbaker792": {
       "username": "aaronbaker792",
@@ -4131,7 +4131,7 @@
           "games": 1012
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "abishek-tvs": {
       "username": "abishek-tvs",
@@ -4159,7 +4159,7 @@
           "games": 2217
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "acex15v": {
       "username": "acex15v",
@@ -4181,7 +4181,7 @@
           "games": 521
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "absolute-two-time": {
       "username": "absolute-two-time",
@@ -4209,7 +4209,7 @@
           "games": 489
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "absolutelyaced": {
       "username": "absolutelyaced",
@@ -4231,7 +4231,7 @@
           "games": 173
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "adaxie": {
       "username": "adaxie",
@@ -4247,7 +4247,7 @@
           "games": 279
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "aditya-x9": {
       "username": "aditya-x9",
@@ -4263,7 +4263,7 @@
           "games": 988
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "adiplays123": {
       "username": "adiplays123",
@@ -4291,7 +4291,7 @@
           "games": 17477
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "adileila05": {
       "username": "adileila05",
@@ -4319,7 +4319,7 @@
           "games": 232
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "adeline444": {
       "username": "adeline444",
@@ -4341,7 +4341,7 @@
           "games": 216
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "adwaith_pillai5": {
       "username": "adwaith_pillai5",
@@ -4363,7 +4363,7 @@
           "games": 4688
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "agastyathane": {
       "username": "agastyathane",
@@ -4391,7 +4391,7 @@
           "games": 683
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "agal-saifa": {
       "username": "agal-saifa",
@@ -4419,7 +4419,7 @@
           "games": 2031
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "aguyfromeurope": {
       "username": "aguyfromeurope",
@@ -4447,7 +4447,7 @@
           "games": 638
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ahmdsaid111": {
       "username": "ahmdsaid111",
@@ -4469,7 +4469,7 @@
           "games": 3626
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ahmedx9c": {
       "username": "ahmedx9c",
@@ -4491,7 +4491,7 @@
           "games": 140
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ahyn_404": {
       "username": "ahyn_404",
@@ -4519,7 +4519,7 @@
           "games": 581
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "aishik2014": {
       "username": "aishik2014",
@@ -4547,7 +4547,7 @@
           "games": 1084
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ajori_femboy": {
       "username": "ajori_femboy",
@@ -4569,7 +4569,7 @@
           "games": 1960
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "akaza_u3": {
       "username": "akaza_u3",
@@ -4597,7 +4597,7 @@
           "games": 188
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "aknet17": {
       "username": "aknet17",
@@ -4619,7 +4619,7 @@
           "games": 607
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "akshattt_11": {
       "username": "akshattt_11",
@@ -4647,7 +4647,7 @@
           "games": 2189
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alexander2304": {
       "username": "alexander2304",
@@ -4675,7 +4675,7 @@
           "games": 551
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alice12132": {
       "username": "alice12132",
@@ -4691,7 +4691,7 @@
           "games": 3012
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alone_kirthi": {
       "username": "alone_kirthi",
@@ -4713,7 +4713,7 @@
           "games": 121
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alremouchie": {
       "username": "alremouchie",
@@ -4729,7 +4729,7 @@
           "games": 294
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alina-06": {
       "username": "alina-06",
@@ -4751,7 +4751,7 @@
           "games": 8246
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "alucard6813": {
       "username": "alucard6813",
@@ -4773,7 +4773,7 @@
           "games": 2720
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "amethyst-mist": {
       "username": "amethyst-mist",
@@ -4789,7 +4789,7 @@
           "games": 1028
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "amelia_rer": {
       "username": "amelia_rer",
@@ -4817,7 +4817,7 @@
           "games": 429
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "amir-saada": {
       "username": "amir-saada",
@@ -4845,7 +4845,7 @@
           "games": 359
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "amgsmilebear": {
       "username": "amgsmilebear",
@@ -4873,7 +4873,7 @@
           "games": 163
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "anandhcl123_njoy": {
       "username": "anandhcl123_njoy",
@@ -4901,7 +4901,7 @@
           "games": 4989
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "amongies": {
       "username": "amongies",
@@ -4929,7 +4929,7 @@
           "games": 1567
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "amx_abh": {
       "username": "amx_abh",
@@ -4945,7 +4945,7 @@
           "games": 112
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "angel-kirthu": {
       "username": "angel-kirthu",
@@ -4961,7 +4961,7 @@
           "games": 125
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "angel_of_the_morning": {
       "username": "angel_of_the_morning",
@@ -4977,7 +4977,7 @@
           "games": 233
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "annabanana0521": {
       "username": "annabanana0521",
@@ -4993,7 +4993,7 @@
           "games": 523
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ankit_6174": {
       "username": "ankit_6174",
@@ -5021,7 +5021,7 @@
           "games": 500
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "annisainnaraalya": {
       "username": "annisainnaraalya",
@@ -5037,7 +5037,7 @@
           "games": 147
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "anko_n": {
       "username": "anko_n",
@@ -5059,7 +5059,7 @@
           "games": 588
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "anphuc0402": {
       "username": "anphuc0402",
@@ -5081,7 +5081,7 @@
           "games": 398
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ansh1417o": {
       "username": "ansh1417o",
@@ -5103,7 +5103,7 @@
           "games": 228
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ansh_120013": {
       "username": "ansh_120013",
@@ -5131,7 +5131,7 @@
           "games": 1892
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "anuadhnan": {
       "username": "anuadhnan",
@@ -5159,7 +5159,7 @@
           "games": 1963
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "antoinesaint-just": {
       "username": "antoinesaint-just",
@@ -5181,7 +5181,7 @@
           "games": 394
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "anubhabotakuanime": {
       "username": "anubhabotakuanime",
@@ -5197,7 +5197,7 @@
           "games": 312
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "apexism_1": {
       "username": "apexism_1",
@@ -5213,7 +5213,7 @@
           "games": 200
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ap_yappsss": {
       "username": "ap_yappsss",
@@ -5241,7 +5241,7 @@
           "games": 362
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ardechh": {
       "username": "ardechh",
@@ -5263,7 +5263,7 @@
           "games": 314
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ariaghorbani2025": {
       "username": "ariaghorbani2025",
@@ -5285,7 +5285,7 @@
           "games": 258
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "arin-on-chessboard": {
       "username": "arin-on-chessboard",
@@ -5313,7 +5313,7 @@
           "games": 259
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "arshiya-shabnam": {
       "username": "arshiya-shabnam",
@@ -5335,7 +5335,7 @@
           "games": 153
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "aronole": {
       "username": "aronole",
@@ -5363,7 +5363,7 @@
           "games": 2765
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "asidddddd": {
       "username": "asidddddd",
@@ -5385,7 +5385,7 @@
           "games": 468
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "athenamiya": {
       "username": "athenamiya",
@@ -5407,7 +5407,7 @@
           "games": 797
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "as_rafique": {
       "username": "as_rafique",
@@ -5429,7 +5429,7 @@
           "games": 4023
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "astrangerayoflight": {
       "username": "astrangerayoflight",
@@ -5445,7 +5445,7 @@
           "games": 1388
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "athikate": {
       "username": "athikate",
@@ -5473,7 +5473,7 @@
           "games": 735
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "atm622": {
       "username": "atm622",
@@ -5501,7 +5501,7 @@
           "games": 49311
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "audacityyz": {
       "username": "audacityyz",
@@ -5529,7 +5529,7 @@
           "games": 1266
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "avokadro": {
       "username": "avokadro",
@@ -5551,7 +5551,7 @@
           "games": 1086
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ayanokojikiyotaka0008": {
       "username": "ayanokojikiyotaka0008",
@@ -5567,7 +5567,7 @@
           "games": 104
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ayanokoji_49": {
       "username": "ayanokoji_49",
@@ -5595,7 +5595,7 @@
           "games": 210
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ayanokoji_yagmi_7": {
       "username": "ayanokoji_yagmi_7",
@@ -5623,7 +5623,7 @@
           "games": 456
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "aya_ala": {
       "username": "aya_ala",
@@ -5651,7 +5651,7 @@
           "games": 439
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ayus_2024": {
       "username": "ayus_2024",
@@ -5679,7 +5679,7 @@
           "games": 105
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bahora-rahmon": {
       "username": "bahora-rahmon",
@@ -5707,7 +5707,7 @@
           "games": 18706
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bait_1129": {
       "username": "bait_1129",
@@ -5729,7 +5729,7 @@
           "games": 110
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "badplayer_67": {
       "username": "badplayer_67",
@@ -5746,9 +5746,9 @@
         },
         "blitz": {
           "startRating": 615,
-          "currentRating": 615,
-          "change": 0,
-          "games": 360
+          "currentRating": 645,
+          "change": 30,
+          "games": 367
         },
         "bullet": {
           "startRating": 640,
@@ -5757,7 +5757,7 @@
           "games": 170
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "b4bixxy": {
       "username": "b4bixxy",
@@ -5779,7 +5779,7 @@
           "games": 327
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "barax-barraka": {
       "username": "barax-barraka",
@@ -5801,7 +5801,7 @@
           "games": 800
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bananakriya": {
       "username": "bananakriya",
@@ -5817,7 +5817,7 @@
           "games": 363
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bakugo-n2": {
       "username": "bakugo-n2",
@@ -5833,7 +5833,7 @@
           "games": 545
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "barcafan03": {
       "username": "barcafan03",
@@ -5861,7 +5861,7 @@
           "games": 276
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bcis-banana": {
       "username": "bcis-banana",
@@ -5889,7 +5889,7 @@
           "games": 300
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "below_celsius": {
       "username": "below_celsius",
@@ -5911,7 +5911,7 @@
           "games": 324
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "better_than_m8_in_one": {
       "username": "better_than_m8_in_one",
@@ -5927,7 +5927,7 @@
           "games": 1030
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "beck-incheck": {
       "username": "beck-incheck",
@@ -5955,7 +5955,7 @@
           "games": 1529
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "barsan_538": {
       "username": "barsan_538",
@@ -5983,7 +5983,7 @@
           "games": 772
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bhavya_sharma01": {
       "username": "bhavya_sharma01",
@@ -6011,7 +6011,7 @@
           "games": 1649
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bird_witty": {
       "username": "bird_witty",
@@ -6022,9 +6022,9 @@
       "formats": {
         "rapid": {
           "startRating": 1063,
-          "currentRating": 1063,
-          "change": 0,
-          "games": 1450
+          "currentRating": 1056,
+          "change": -7,
+          "games": 1451
         },
         "blitz": {
           "startRating": 362,
@@ -6034,12 +6034,12 @@
         },
         "bullet": {
           "startRating": 470,
-          "currentRating": 470,
-          "change": 0,
-          "games": 507
+          "currentRating": 453,
+          "change": -17,
+          "games": 509
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bigshark2k12": {
       "username": "bigshark2k12",
@@ -6067,7 +6067,7 @@
           "games": 637
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bluefrosthunter": {
       "username": "bluefrosthunter",
@@ -6089,7 +6089,7 @@
           "games": 113
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bobby123789": {
       "username": "bobby123789",
@@ -6117,7 +6117,7 @@
           "games": 313
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "blue_fairy001": {
       "username": "blue_fairy001",
@@ -6139,7 +6139,7 @@
           "games": 2288
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "blunderingtactic23": {
       "username": "blunderingtactic23",
@@ -6167,7 +6167,7 @@
           "games": 1056
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bobojonchessuzb": {
       "username": "bobojonchessuzb",
@@ -6195,7 +6195,7 @@
           "games": 2576
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "boqing556": {
       "username": "boqing556",
@@ -6223,7 +6223,7 @@
           "games": 1205
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "burak_1727": {
       "username": "burak_1727",
@@ -6251,7 +6251,7 @@
           "games": 168
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "bughousechesscoach": {
       "username": "bughousechesscoach",
@@ -6279,7 +6279,7 @@
           "games": 4002
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cacahuette67": {
       "username": "cacahuette67",
@@ -6307,7 +6307,7 @@
           "games": 171
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "c0lumbinas_f0x": {
       "username": "c0lumbinas_f0x",
@@ -6329,7 +6329,7 @@
           "games": 118
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "calfrodite": {
       "username": "calfrodite",
@@ -6357,7 +6357,7 @@
           "games": 328
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "carlos2k25": {
       "username": "carlos2k25",
@@ -6373,7 +6373,7 @@
           "games": 183
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "captain_slayer_raider": {
       "username": "captain_slayer_raider",
@@ -6389,7 +6389,7 @@
           "games": 150
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "castle4victory": {
       "username": "castle4victory",
@@ -6417,7 +6417,7 @@
           "games": 687
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "catboy6769": {
       "username": "catboy6769",
@@ -6445,7 +6445,7 @@
           "games": 3047
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cat_mated": {
       "username": "cat_mated",
@@ -6467,7 +6467,7 @@
           "games": 129
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "celvagio": {
       "username": "celvagio",
@@ -6483,7 +6483,7 @@
           "games": 1366
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "champ_2008omm": {
       "username": "champ_2008omm",
@@ -6511,7 +6511,7 @@
           "games": 24130
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "certified_menace": {
       "username": "certified_menace",
@@ -6539,7 +6539,7 @@
           "games": 474
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "checkmateyahoy": {
       "username": "checkmateyahoy",
@@ -6567,7 +6567,7 @@
           "games": 6391
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chessgod-x": {
       "username": "chessgod-x",
@@ -6595,7 +6595,7 @@
           "games": 382
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chenz225": {
       "username": "chenz225",
@@ -6611,7 +6611,7 @@
           "games": 1158
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chan_297": {
       "username": "chan_297",
@@ -6639,7 +6639,7 @@
           "games": 1675
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chesslive_official": {
       "username": "chesslive_official",
@@ -6655,7 +6655,7 @@
           "games": 1380
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chessobsessed_67": {
       "username": "chessobsessed_67",
@@ -6671,7 +6671,7 @@
           "games": 264
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chesstp12": {
       "username": "chesstp12",
@@ -6693,7 +6693,7 @@
           "games": 457
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chessplayer444b": {
       "username": "chessplayer444b",
@@ -6721,7 +6721,7 @@
           "games": 1155
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chick3ns_ar3_cut3": {
       "username": "chick3ns_ar3_cut3",
@@ -6743,7 +6743,7 @@
           "games": 115
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chienthang7": {
       "username": "chienthang7",
@@ -6765,7 +6765,7 @@
           "games": 286
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chiruuuuu_6": {
       "username": "chiruuuuu_6",
@@ -6787,7 +6787,7 @@
           "games": 291
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chesswithscarygamestoos": {
       "username": "chesswithscarygamestoos",
@@ -6810,12 +6810,12 @@
         },
         "bullet": {
           "startRating": 434,
-          "currentRating": 434,
-          "change": 0,
-          "games": 394
+          "currentRating": 464,
+          "change": 30,
+          "games": 402
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chrissroodrriggance": {
       "username": "chrissroodrriggance",
@@ -6843,7 +6843,7 @@
           "games": 466
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ciasuzan": {
       "username": "ciasuzan",
@@ -6859,7 +6859,7 @@
           "games": 1907
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "chrysostomos1111": {
       "username": "chrysostomos1111",
@@ -6881,7 +6881,7 @@
           "games": 277
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cm_dangkhoa": {
       "username": "cm_dangkhoa",
@@ -6897,7 +6897,7 @@
           "games": 173
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cinnam0nr0ll42": {
       "username": "cinnam0nr0ll42",
@@ -6908,9 +6908,9 @@
       "formats": {
         "rapid": {
           "startRating": 1327,
-          "currentRating": 1327,
-          "change": 0,
-          "games": 2735
+          "currentRating": 1319,
+          "change": -8,
+          "games": 2736
         },
         "bullet": {
           "startRating": 940,
@@ -6919,7 +6919,7 @@
           "games": 609
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "coldblooded_gm": {
       "username": "coldblooded_gm",
@@ -6947,7 +6947,7 @@
           "games": 642
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "coachfmbgabor": {
       "username": "coachfmbgabor",
@@ -6969,7 +6969,7 @@
           "games": 989
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "crazy-e8": {
       "username": "crazy-e8",
@@ -6997,7 +6997,7 @@
           "games": 2322
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "crowndancer": {
       "username": "crowndancer",
@@ -7025,7 +7025,7 @@
           "games": 161
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cstx_drgn_018": {
       "username": "cstx_drgn_018",
@@ -7041,7 +7041,7 @@
           "games": 259
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "creativeguy1234": {
       "username": "creativeguy1234",
@@ -7063,7 +7063,7 @@
           "games": 841
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cuongquoc2016": {
       "username": "cuongquoc2016",
@@ -7091,7 +7091,7 @@
           "games": 424
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cutie4777": {
       "username": "cutie4777",
@@ -7107,7 +7107,7 @@
           "games": 287
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "curiousm0205": {
       "username": "curiousm0205",
@@ -7123,7 +7123,7 @@
           "games": 116
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "daddysaidxo": {
       "username": "daddysaidxo",
@@ -7145,7 +7145,7 @@
           "games": 2369
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dalerramgarhia": {
       "username": "dalerramgarhia",
@@ -7161,7 +7161,7 @@
           "games": 1127
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "c_a_l_e_b_c": {
       "username": "c_a_l_e_b_c",
@@ -7189,7 +7189,7 @@
           "games": 1565
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "daikichi_emp": {
       "username": "daikichi_emp",
@@ -7211,7 +7211,7 @@
           "games": 123
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "damionjs": {
       "username": "damionjs",
@@ -7227,7 +7227,7 @@
           "games": 327
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "darkqueensmate": {
       "username": "darkqueensmate",
@@ -7243,7 +7243,7 @@
           "games": 223
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "cutewithoutthe-e": {
       "username": "cutewithoutthe-e",
@@ -7271,7 +7271,7 @@
           "games": 279
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "darkside1414": {
       "username": "darkside1414",
@@ -7299,7 +7299,7 @@
           "games": 3386
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dark_mist99": {
       "username": "dark_mist99",
@@ -7315,7 +7315,7 @@
           "games": 489
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "davidwham": {
       "username": "davidwham",
@@ -7337,7 +7337,7 @@
           "games": 300
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dawnfmby": {
       "username": "dawnfmby",
@@ -7353,7 +7353,7 @@
           "games": 2468
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dbk151223": {
       "username": "dbk151223",
@@ -7375,7 +7375,7 @@
           "games": 125
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "deadliest_kil1er": {
       "username": "deadliest_kil1er",
@@ -7403,7 +7403,7 @@
           "games": 363
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "debargha_15": {
       "username": "debargha_15",
@@ -7431,7 +7431,7 @@
           "games": 1161
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "demon_prodigy_2019": {
       "username": "demon_prodigy_2019",
@@ -7459,7 +7459,7 @@
           "games": 421
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dedicated_champion": {
       "username": "dedicated_champion",
@@ -7487,7 +7487,7 @@
           "games": 1157
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "denavo666": {
       "username": "denavo666",
@@ -7509,7 +7509,7 @@
           "games": 390
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "destroyerpratyush": {
       "username": "destroyerpratyush",
@@ -7537,7 +7537,7 @@
           "games": 454
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "detective_wolf95": {
       "username": "detective_wolf95",
@@ -7565,7 +7565,7 @@
           "games": 5108
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dew_it_69": {
       "username": "dew_it_69",
@@ -7581,7 +7581,7 @@
           "games": 856
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "die_lawnn": {
       "username": "die_lawnn",
@@ -7609,7 +7609,7 @@
           "games": 1500
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dilip_setty_17": {
       "username": "dilip_setty_17",
@@ -7625,7 +7625,7 @@
           "games": 3110
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "doctorshazdeh": {
       "username": "doctorshazdeh",
@@ -7647,7 +7647,7 @@
           "games": 8517
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "divel-is-back": {
       "username": "divel-is-back",
@@ -7675,7 +7675,7 @@
           "games": 871
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dodo-hee_78": {
       "username": "dodo-hee_78",
@@ -7691,7 +7691,7 @@
           "games": 110
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "don77777778": {
       "username": "don77777778",
@@ -7713,7 +7713,7 @@
           "games": 635
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dontmindmrimjustagirl": {
       "username": "dontmindmrimjustagirl",
@@ -7741,7 +7741,7 @@
           "games": 682
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "drochkaonline": {
       "username": "drochkaonline",
@@ -7769,7 +7769,7 @@
           "games": 498
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "dretal": {
       "username": "dretal",
@@ -7797,7 +7797,7 @@
           "games": 6482
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ducumom": {
       "username": "ducumom",
@@ -7825,7 +7825,7 @@
           "games": 3864
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "d_saaransh": {
       "username": "d_saaransh",
@@ -7853,7 +7853,7 @@
           "games": 238
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "eclipse-ryn": {
       "username": "eclipse-ryn",
@@ -7881,7 +7881,7 @@
           "games": 1281
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "edmond_szeged": {
       "username": "edmond_szeged",
@@ -7909,7 +7909,7 @@
           "games": 383
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "eclipse-boy": {
       "username": "eclipse-boy",
@@ -7931,7 +7931,7 @@
           "games": 1035
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "eidcoder28": {
       "username": "eidcoder28",
@@ -7959,7 +7959,7 @@
           "games": 431
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ekaterinachessofficial": {
       "username": "ekaterinachessofficial",
@@ -7987,7 +7987,7 @@
           "games": 488
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "elikiwizz": {
       "username": "elikiwizz",
@@ -8015,7 +8015,7 @@
           "games": 2531
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "elodietokyo": {
       "username": "elodietokyo",
@@ -8043,7 +8043,7 @@
           "games": 24709
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "embesm60cutee": {
       "username": "embesm60cutee",
@@ -8059,7 +8059,7 @@
           "games": 739
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "emilka_the_ros": {
       "username": "emilka_the_ros",
@@ -8081,7 +8081,7 @@
           "games": 121
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "elmathijs": {
       "username": "elmathijs",
@@ -8109,7 +8109,7 @@
           "games": 168
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "emilycutevn": {
       "username": "emilycutevn",
@@ -8125,7 +8125,7 @@
           "games": 336
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "endless360": {
       "username": "endless360",
@@ -8153,7 +8153,7 @@
           "games": 2634
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "esha-mondal_23": {
       "username": "esha-mondal_23",
@@ -8175,7 +8175,7 @@
           "games": 104
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "europe_ukraine": {
       "username": "europe_ukraine",
@@ -8203,7 +8203,7 @@
           "games": 1653
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "faber919": {
       "username": "faber919",
@@ -8219,7 +8219,7 @@
           "games": 466
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "falora-27": {
       "username": "falora-27",
@@ -8241,7 +8241,7 @@
           "games": 658
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "felitsiia_ok": {
       "username": "felitsiia_ok",
@@ -8257,7 +8257,7 @@
           "games": 108
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "et6102": {
       "username": "et6102",
@@ -8273,7 +8273,7 @@
           "games": 420
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "fgfgfgfgfgffgfgfgfgfgfgfg": {
       "username": "fgfgfgfgfgffgfgfgfgfgfgfg",
@@ -8301,7 +8301,7 @@
           "games": 981
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "fishcontentperson": {
       "username": "fishcontentperson",
@@ -8323,7 +8323,7 @@
           "games": 206
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "finn-i7": {
       "username": "finn-i7",
@@ -8345,7 +8345,7 @@
           "games": 293
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "firestormzzz43": {
       "username": "firestormzzz43",
@@ -8361,7 +8361,7 @@
           "games": 159
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "flyxkean-drangon": {
       "username": "flyxkean-drangon",
@@ -8383,7 +8383,7 @@
           "games": 175
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "freesiacrescent": {
       "username": "freesiacrescent",
@@ -8411,7 +8411,7 @@
           "games": 145
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "franziska-fr": {
       "username": "franziska-fr",
@@ -8433,7 +8433,7 @@
           "games": 157
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "friendoflyolyk": {
       "username": "friendoflyolyk",
@@ -8455,7 +8455,7 @@
           "games": 1861
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "friendoftheboard": {
       "username": "friendoftheboard",
@@ -8483,7 +8483,7 @@
           "games": 1308
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gaby_bts": {
       "username": "gaby_bts",
@@ -8511,7 +8511,7 @@
           "games": 1309
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gavrielozzie": {
       "username": "gavrielozzie",
@@ -8539,7 +8539,7 @@
           "games": 695
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "general-x98": {
       "username": "general-x98",
@@ -8561,7 +8561,7 @@
           "games": 209
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "geniusmon": {
       "username": "geniusmon",
@@ -8589,7 +8589,7 @@
           "games": 9552
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ghost-svm": {
       "username": "ghost-svm",
@@ -8605,7 +8605,7 @@
           "games": 144
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gleb_karpovich2017": {
       "username": "gleb_karpovich2017",
@@ -8633,7 +8633,7 @@
           "games": 534
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gmavan2013": {
       "username": "gmavan2013",
@@ -8655,7 +8655,7 @@
           "games": 778
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gm-erlking_khoa": {
       "username": "gm-erlking_khoa",
@@ -8677,7 +8677,7 @@
           "games": 113
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gmsandey": {
       "username": "gmsandey",
@@ -8699,7 +8699,7 @@
           "games": 331
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gobigred-ne": {
       "username": "gobigred-ne",
@@ -8727,7 +8727,7 @@
           "games": 480
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "god_of_storms1": {
       "username": "god_of_storms1",
@@ -8749,7 +8749,7 @@
           "games": 208
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "gonzaleto": {
       "username": "gonzaleto",
@@ -8771,7 +8771,7 @@
           "games": 449
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "goodyaman": {
       "username": "goodyaman",
@@ -8799,7 +8799,7 @@
           "games": 236
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "goodgamers92": {
       "username": "goodgamers92",
@@ -8821,7 +8821,7 @@
           "games": 149
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "g_abreu": {
       "username": "g_abreu",
@@ -8849,7 +8849,7 @@
           "games": 2422
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "great_icosahedron-vn": {
       "username": "great_icosahedron-vn",
@@ -8865,7 +8865,7 @@
           "games": 566
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "h1r0bryne": {
       "username": "h1r0bryne",
@@ -8881,7 +8881,7 @@
           "games": 223
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "groselhamuskito": {
       "username": "groselhamuskito",
@@ -8903,7 +8903,7 @@
           "games": 1255
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hardik-2827": {
       "username": "hardik-2827",
@@ -8931,7 +8931,7 @@
           "games": 807
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "harsha_27_08": {
       "username": "harsha_27_08",
@@ -8953,7 +8953,7 @@
           "games": 1531
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hayirsiz-evlat": {
       "username": "hayirsiz-evlat",
@@ -8981,7 +8981,7 @@
           "games": 510
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hamiltonchess78": {
       "username": "hamiltonchess78",
@@ -9009,7 +9009,7 @@
           "games": 465
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hienltp": {
       "username": "hienltp",
@@ -9037,7 +9037,7 @@
           "games": 1036
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "herpkidology12": {
       "username": "herpkidology12",
@@ -9053,7 +9053,7 @@
           "games": 294
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hello0everyone": {
       "username": "hello0everyone",
@@ -9075,7 +9075,7 @@
           "games": 280
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hightechgamerbeenie": {
       "username": "hightechgamerbeenie",
@@ -9097,7 +9097,7 @@
           "games": 196
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hihablackholes": {
       "username": "hihablackholes",
@@ -9113,7 +9113,7 @@
           "games": 248
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hildea_1": {
       "username": "hildea_1",
@@ -9141,7 +9141,7 @@
           "games": 2171
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hikaridreamer": {
       "username": "hikaridreamer",
@@ -9163,7 +9163,7 @@
           "games": 150
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hihiali": {
       "username": "hihiali",
@@ -9191,7 +9191,7 @@
           "games": 1164
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "himan_og_0731": {
       "username": "himan_og_0731",
@@ -9219,7 +9219,7 @@
           "games": 2026
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hiroshi_vn123": {
       "username": "hiroshi_vn123",
@@ -9235,7 +9235,7 @@
           "games": 103
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hornsdealer": {
       "username": "hornsdealer",
@@ -9263,7 +9263,7 @@
           "games": 582
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hungioinhat": {
       "username": "hungioinhat",
@@ -9291,7 +9291,7 @@
           "games": 461
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "huyentramm_1102": {
       "username": "huyentramm_1102",
@@ -9313,7 +9313,7 @@
           "games": 529
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "husainnakara": {
       "username": "husainnakara",
@@ -9341,7 +9341,7 @@
           "games": 2305
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "huynh-nhat-lam": {
       "username": "huynh-nhat-lam",
@@ -9357,7 +9357,7 @@
           "games": 355
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "hya_eeh": {
       "username": "hya_eeh",
@@ -9373,7 +9373,7 @@
           "games": 190
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "iamnoobishboy": {
       "username": "iamnoobishboy",
@@ -9395,7 +9395,7 @@
           "games": 334
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "i-am-thinker": {
       "username": "i-am-thinker",
@@ -9423,7 +9423,7 @@
           "games": 2847
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "iam_that_monster": {
       "username": "iam_that_monster",
@@ -9445,7 +9445,7 @@
           "games": 113
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ich079": {
       "username": "ich079",
@@ -9473,7 +9473,7 @@
           "games": 523
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ilikegojoandluffy": {
       "username": "ilikegojoandluffy",
@@ -9489,7 +9489,7 @@
           "games": 248
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ihsanshiju": {
       "username": "ihsanshiju",
@@ -9517,7 +9517,7 @@
           "games": 435
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ich_mag_zuege_1": {
       "username": "ich_mag_zuege_1",
@@ -9545,7 +9545,7 @@
           "games": 607
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "imababy_123": {
       "username": "imababy_123",
@@ -9561,7 +9561,7 @@
           "games": 117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "immortalacexd": {
       "username": "immortalacexd",
@@ -9577,7 +9577,7 @@
           "games": 112
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ilo": {
       "username": "ilo",
@@ -9605,7 +9605,7 @@
           "games": 4895
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "inderr00": {
       "username": "inderr00",
@@ -9633,7 +9633,7 @@
           "games": 3294
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "imroz_official": {
       "username": "imroz_official",
@@ -9655,7 +9655,7 @@
           "games": 728
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "inezchan": {
       "username": "inezchan",
@@ -9671,7 +9671,7 @@
           "games": 111
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "iromeoo7": {
       "username": "iromeoo7",
@@ -9699,7 +9699,7 @@
           "games": 262
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "infinite_space_2013": {
       "username": "infinite_space_2013",
@@ -9727,7 +9727,7 @@
           "games": 555
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ispakatern": {
       "username": "ispakatern",
@@ -9749,7 +9749,7 @@
           "games": 835
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ishivuu": {
       "username": "ishivuu",
@@ -9777,7 +9777,7 @@
           "games": 2505
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "itzzz-jayaxlilac": {
       "username": "itzzz-jayaxlilac",
@@ -9793,7 +9793,7 @@
           "games": 138
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ivanumax": {
       "username": "ivanumax",
@@ -9815,7 +9815,7 @@
           "games": 2004
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "i_likechezz": {
       "username": "i_likechezz",
@@ -9832,12 +9832,12 @@
         },
         "bullet": {
           "startRating": 822,
-          "currentRating": 822,
-          "change": 0,
-          "games": 1026
+          "currentRating": 871,
+          "change": 49,
+          "games": 1045
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jacel70": {
       "username": "jacel70",
@@ -9865,7 +9865,7 @@
           "games": 1211
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jacfmy": {
       "username": "jacfmy",
@@ -9887,7 +9887,7 @@
           "games": 137
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jackkkkkkkkkk2016": {
       "username": "jackkkkkkkkkk2016",
@@ -9915,7 +9915,7 @@
           "games": 436
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jeieiwj1j91": {
       "username": "jeieiwj1j91",
@@ -9931,7 +9931,7 @@
           "games": 470
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "javokhir_spirit": {
       "username": "javokhir_spirit",
@@ -9959,7 +9959,7 @@
           "games": 932
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "janu0911": {
       "username": "janu0911",
@@ -9975,7 +9975,7 @@
           "games": 105
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jemborusiana": {
       "username": "jemborusiana",
@@ -10003,7 +10003,7 @@
           "games": 8598
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jiyanshicecream": {
       "username": "jiyanshicecream",
@@ -10019,7 +10019,7 @@
           "games": 2774
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jesse0006": {
       "username": "jesse0006",
@@ -10047,7 +10047,7 @@
           "games": 1222
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "joaog2004": {
       "username": "joaog2004",
@@ -10075,7 +10075,7 @@
           "games": 6462
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "josepmise": {
       "username": "josepmise",
@@ -10103,7 +10103,7 @@
           "games": 5554
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "justabhi_17": {
       "username": "justabhi_17",
@@ -10119,7 +10119,7 @@
           "games": 137
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "jessicaslidale": {
       "username": "jessicaslidale",
@@ -10147,7 +10147,7 @@
           "games": 7718
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "just_for_vibes": {
       "username": "just_for_vibes",
@@ -10163,7 +10163,7 @@
           "games": 100
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kaguya15": {
       "username": "kaguya15",
@@ -10191,7 +10191,7 @@
           "games": 229
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kaistendforf": {
       "username": "kaistendforf",
@@ -10219,7 +10219,7 @@
           "games": 2816
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "karandasari": {
       "username": "karandasari",
@@ -10247,7 +10247,7 @@
           "games": 1715
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kaorukowagurilovenghia": {
       "username": "kaorukowagurilovenghia",
@@ -10275,7 +10275,7 @@
           "games": 512
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kahviyaa": {
       "username": "kahviyaa",
@@ -10291,7 +10291,7 @@
           "games": 214
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "karla": {
       "username": "karla",
@@ -10319,7 +10319,7 @@
           "games": 762
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kate68k": {
       "username": "kate68k",
@@ -10335,7 +10335,7 @@
           "games": 121
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "khang_2014": {
       "username": "khang_2014",
@@ -10363,7 +10363,7 @@
           "games": 1478
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kikyo_kushida_20": {
       "username": "kikyo_kushida_20",
@@ -10379,7 +10379,7 @@
           "games": 117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kingdeath_68851": {
       "username": "kingdeath_68851",
@@ -10407,7 +10407,7 @@
           "games": 582
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "knight0queen": {
       "username": "knight0queen",
@@ -10423,7 +10423,7 @@
           "games": 200
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ki_nclong_simono81": {
       "username": "ki_nclong_simono81",
@@ -10445,7 +10445,7 @@
           "games": 2557
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kingmehbob28": {
       "username": "kingmehbob28",
@@ -10467,7 +10467,7 @@
           "games": 1029
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "krishaang12": {
       "username": "krishaang12",
@@ -10483,7 +10483,7 @@
           "games": 203
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kti94": {
       "username": "kti94",
@@ -10505,7 +10505,7 @@
           "games": 252
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kuramaball": {
       "username": "kuramaball",
@@ -10533,7 +10533,7 @@
           "games": 222
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kundu-deep": {
       "username": "kundu-deep",
@@ -10549,7 +10549,7 @@
           "games": 107
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "k_eyler": {
       "username": "k_eyler",
@@ -10577,7 +10577,7 @@
           "games": 861
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "l-01001100": {
       "username": "l-01001100",
@@ -10593,7 +10593,7 @@
           "games": 165
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lacroes": {
       "username": "lacroes",
@@ -10616,12 +10616,12 @@
         },
         "bullet": {
           "startRating": 1085,
-          "currentRating": 1085,
-          "change": 0,
-          "games": 1246
+          "currentRating": 1102,
+          "change": 17,
+          "games": 1269
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "laiba-tahir": {
       "username": "laiba-tahir",
@@ -10649,7 +10649,7 @@
           "games": 143
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "kz_03h7": {
       "username": "kz_03h7",
@@ -10665,7 +10665,7 @@
           "games": 289
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lakshayt_007": {
       "username": "lakshayt_007",
@@ -10687,7 +10687,7 @@
           "games": 552
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lawlietlr": {
       "username": "lawlietlr",
@@ -10709,7 +10709,7 @@
           "games": 122
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lauradaniela019": {
       "username": "lauradaniela019",
@@ -10725,7 +10725,7 @@
           "games": 1178
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "last-luigi": {
       "username": "last-luigi",
@@ -10747,7 +10747,7 @@
           "games": 340
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "legenderypranav": {
       "username": "legenderypranav",
@@ -10769,7 +10769,7 @@
           "games": 493
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "leiabryant": {
       "username": "leiabryant",
@@ -10797,7 +10797,7 @@
           "games": 106
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "leifire0730": {
       "username": "leifire0730",
@@ -10813,7 +10813,7 @@
           "games": 1199
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "leozzt": {
       "username": "leozzt",
@@ -10835,7 +10835,7 @@
           "games": 196
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "leminhduclam": {
       "username": "leminhduclam",
@@ -10851,7 +10851,7 @@
           "games": 747
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lexiyaps": {
       "username": "lexiyaps",
@@ -10879,7 +10879,7 @@
           "games": 5196
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "licon_chess": {
       "username": "licon_chess",
@@ -10907,7 +10907,7 @@
           "games": 2302
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lilmiechess": {
       "username": "lilmiechess",
@@ -10935,7 +10935,7 @@
           "games": 1083
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "linhngocnguyen": {
       "username": "linhngocnguyen",
@@ -10957,7 +10957,7 @@
           "games": 162
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lily-lovegood-sn": {
       "username": "lily-lovegood-sn",
@@ -10973,7 +10973,7 @@
           "games": 126
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "littledarrenn": {
       "username": "littledarrenn",
@@ -11001,7 +11001,7 @@
           "games": 365
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "littlefriendlykittygirl": {
       "username": "littlefriendlykittygirl",
@@ -11029,7 +11029,7 @@
           "games": 217
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "liu_shouxue": {
       "username": "liu_shouxue",
@@ -11045,7 +11045,7 @@
           "games": 117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lizzy1215": {
       "username": "lizzy1215",
@@ -11073,7 +11073,7 @@
           "games": 1829
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lobstahlol": {
       "username": "lobstahlol",
@@ -11101,7 +11101,7 @@
           "games": 590
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lonelybozo": {
       "username": "lonelybozo",
@@ -11123,7 +11123,7 @@
           "games": 256
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lot-in": {
       "username": "lot-in",
@@ -11151,7 +11151,7 @@
           "games": 383
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "logisticsteammembertexas": {
       "username": "logisticsteammembertexas",
@@ -11179,7 +11179,7 @@
           "games": 326
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "loydgarmadontron": {
       "username": "loydgarmadontron",
@@ -11201,7 +11201,7 @@
           "games": 396
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "luis_sfg": {
       "username": "luis_sfg",
@@ -11229,7 +11229,7 @@
           "games": 524
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lukaskoffman": {
       "username": "lukaskoffman",
@@ -11257,7 +11257,7 @@
           "games": 111
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lucky_chess_xd": {
       "username": "lucky_chess_xd",
@@ -11285,7 +11285,7 @@
           "games": 1684
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lunar-clawz": {
       "username": "lunar-clawz",
@@ -11301,7 +11301,7 @@
           "games": 183
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lunar_cutie": {
       "username": "lunar_cutie",
@@ -11317,7 +11317,7 @@
           "games": 260
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lunatic9-11": {
       "username": "lunatic9-11",
@@ -11339,7 +11339,7 @@
           "games": 109
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "luvlyqueen": {
       "username": "luvlyqueen",
@@ -11355,7 +11355,7 @@
           "games": 535
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lz_313challenger": {
       "username": "lz_313challenger",
@@ -11371,7 +11371,7 @@
           "games": 377
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "lunar_killer10": {
       "username": "lunar_killer10",
@@ -11387,7 +11387,7 @@
           "games": 389
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "l_i_v_e_r_p_o_l_fan": {
       "username": "l_i_v_e_r_p_o_l_fan",
@@ -11415,7 +11415,7 @@
           "games": 5472
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "m4k12z": {
       "username": "m4k12z",
@@ -11431,7 +11431,7 @@
           "games": 223
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "machovalente": {
       "username": "machovalente",
@@ -11459,7 +11459,7 @@
           "games": 117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "m4ng4sl4yer": {
       "username": "m4ng4sl4yer",
@@ -11487,7 +11487,7 @@
           "games": 1130
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "manthan29m": {
       "username": "manthan29m",
@@ -11498,15 +11498,15 @@
       "formats": {
         "rapid": {
           "startRating": 931,
-          "currentRating": 931,
-          "change": 0,
-          "games": 1238
+          "currentRating": 911,
+          "change": -20,
+          "games": 1239
         },
         "blitz": {
           "startRating": 900,
-          "currentRating": 900,
-          "change": 0,
-          "games": 259
+          "currentRating": 908,
+          "change": 8,
+          "games": 260
         },
         "bullet": {
           "startRating": 1222,
@@ -11515,7 +11515,7 @@
           "games": 5034
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "madrigal_santiago": {
       "username": "madrigal_santiago",
@@ -11543,7 +11543,7 @@
           "games": 114
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "manohargns": {
       "username": "manohargns",
@@ -11559,7 +11559,7 @@
           "games": 2008
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mandibulbe": {
       "username": "mandibulbe",
@@ -11587,7 +11587,7 @@
           "games": 10602
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mariabelosevic": {
       "username": "mariabelosevic",
@@ -11603,7 +11603,7 @@
           "games": 145
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mariaemiliek": {
       "username": "mariaemiliek",
@@ -11619,7 +11619,7 @@
           "games": 790
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "maryam_cutie7": {
       "username": "maryam_cutie7",
@@ -11635,7 +11635,7 @@
           "games": 121
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mas4chika_kuze": {
       "username": "mas4chika_kuze",
@@ -11657,7 +11657,7 @@
           "games": 260
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "martin689908": {
       "username": "martin689908",
@@ -11685,7 +11685,7 @@
           "games": 10062
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mattisan2011": {
       "username": "mattisan2011",
@@ -11713,7 +11713,7 @@
           "games": 14670
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "master_superking": {
       "username": "master_superking",
@@ -11741,7 +11741,7 @@
           "games": 661
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mathrunner7": {
       "username": "mathrunner7",
@@ -11769,7 +11769,7 @@
           "games": 1559
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ma_uyen": {
       "username": "ma_uyen",
@@ -11791,7 +11791,7 @@
           "games": 4262
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "meliodas_urvenztya": {
       "username": "meliodas_urvenztya",
@@ -11807,7 +11807,7 @@
           "games": 364
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "meepishultra": {
       "username": "meepishultra",
@@ -11823,7 +11823,7 @@
           "games": 183
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mcbito": {
       "username": "mcbito",
@@ -11851,7 +11851,7 @@
           "games": 5460
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mendozaangel2013": {
       "username": "mendozaangel2013",
@@ -11879,7 +11879,7 @@
           "games": 141
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "michaei-kaiser10bm": {
       "username": "michaei-kaiser10bm",
@@ -11895,7 +11895,7 @@
           "games": 167
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mgamer45": {
       "username": "mgamer45",
@@ -11923,7 +11923,7 @@
           "games": 1114
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mesteriviktor": {
       "username": "mesteriviktor",
@@ -11951,7 +11951,7 @@
           "games": 491
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "michess67a": {
       "username": "michess67a",
@@ -11973,7 +11973,7 @@
           "games": 213
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mikey_kun_01": {
       "username": "mikey_kun_01",
@@ -11989,7 +11989,7 @@
           "games": 421
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mickywikii": {
       "username": "mickywikii",
@@ -12017,7 +12017,7 @@
           "games": 277
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "milarnisj": {
       "username": "milarnisj",
@@ -12039,7 +12039,7 @@
           "games": 116
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "milesmoraleslimitless2099": {
       "username": "milesmoraleslimitless2099",
@@ -12067,7 +12067,7 @@
           "games": 994
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "milindprasad01": {
       "username": "milindprasad01",
@@ -12095,7 +12095,7 @@
           "games": 768
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mimelo21": {
       "username": "mimelo21",
@@ -12123,7 +12123,7 @@
           "games": 492
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "minhkhiempks2": {
       "username": "minhkhiempks2",
@@ -12145,7 +12145,7 @@
           "games": 123
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "misterjj1681": {
       "username": "misterjj1681",
@@ -12173,7 +12173,7 @@
           "games": 2602
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "misted_hana": {
       "username": "misted_hana",
@@ -12201,7 +12201,7 @@
           "games": 1093
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "minh_456": {
       "username": "minh_456",
@@ -12229,7 +12229,7 @@
           "games": 679
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mixetang": {
       "username": "mixetang",
@@ -12257,7 +12257,7 @@
           "games": 341
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "moon_light181": {
       "username": "moon_light181",
@@ -12273,7 +12273,7 @@
           "games": 959
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "monica_g0": {
       "username": "monica_g0",
@@ -12290,9 +12290,9 @@
         },
         "blitz": {
           "startRating": 1338,
-          "currentRating": 1338,
-          "change": 0,
-          "games": 3831
+          "currentRating": 1324,
+          "change": -14,
+          "games": 3833
         },
         "bullet": {
           "startRating": 1243,
@@ -12301,7 +12301,7 @@
           "games": 1036
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mortemmayhem": {
       "username": "mortemmayhem",
@@ -12329,7 +12329,7 @@
           "games": 298
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mptriple5havard": {
       "username": "mptriple5havard",
@@ -12345,7 +12345,7 @@
           "games": 123
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mrchrisisthebest": {
       "username": "mrchrisisthebest",
@@ -12373,7 +12373,7 @@
           "games": 604
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mrmisclick1403": {
       "username": "mrmisclick1403",
@@ -12395,7 +12395,7 @@
           "games": 362
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "moxiem99": {
       "username": "moxiem99",
@@ -12406,9 +12406,9 @@
       "formats": {
         "rapid": {
           "startRating": 1865,
-          "currentRating": 1865,
-          "change": 0,
-          "games": 1426
+          "currentRating": 1846,
+          "change": -19,
+          "games": 1431
         },
         "blitz": {
           "startRating": 1502,
@@ -12418,12 +12418,12 @@
         },
         "bullet": {
           "startRating": 1702,
-          "currentRating": 1702,
-          "change": 0,
-          "games": 2962
+          "currentRating": 1789,
+          "change": 87,
+          "games": 2980
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mrpbossss": {
       "username": "mrpbossss",
@@ -12439,7 +12439,7 @@
           "games": 295
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "myat-soe-han": {
       "username": "myat-soe-han",
@@ -12455,7 +12455,7 @@
           "games": 664
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mu8860": {
       "username": "mu8860",
@@ -12483,7 +12483,7 @@
           "games": 693
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mustaqeemog": {
       "username": "mustaqeemog",
@@ -12505,7 +12505,7 @@
           "games": 1796
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "myself_deadofwrite": {
       "username": "myself_deadofwrite",
@@ -12521,7 +12521,7 @@
           "games": 509
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "myself_dodge": {
       "username": "myself_dodge",
@@ -12549,7 +12549,7 @@
           "games": 560
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "mystogen9": {
       "username": "mystogen9",
@@ -12565,7 +12565,7 @@
           "games": 365
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "m_yiran": {
       "username": "m_yiran",
@@ -12587,7 +12587,7 @@
           "games": 260
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nakaisagod": {
       "username": "nakaisagod",
@@ -12603,7 +12603,7 @@
           "games": 268
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nalanarumugam": {
       "username": "nalanarumugam",
@@ -12631,7 +12631,7 @@
           "games": 564
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "natan_33": {
       "username": "natan_33",
@@ -12653,7 +12653,7 @@
           "games": 621
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nastyshulyak": {
       "username": "nastyshulyak",
@@ -12681,7 +12681,7 @@
           "games": 1956
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "natashacutie": {
       "username": "natashacutie",
@@ -12697,7 +12697,7 @@
           "games": 681
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "name-xd": {
       "username": "name-xd",
@@ -12725,7 +12725,7 @@
           "games": 735
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "narutoccachessking": {
       "username": "narutoccachessking",
@@ -12741,7 +12741,7 @@
           "games": 607
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nerdy_void_carrot": {
       "username": "nerdy_void_carrot",
@@ -12769,7 +12769,7 @@
           "games": 1403
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "newglowingcliff": {
       "username": "newglowingcliff",
@@ -12785,7 +12785,7 @@
           "games": 339
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nguyenduyhaiduong": {
       "username": "nguyenduyhaiduong",
@@ -12807,7 +12807,7 @@
           "games": 257
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nhtminhophng": {
       "username": "nhtminhophng",
@@ -12835,7 +12835,7 @@
           "games": 776
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nguyenhuynhgiaphuc": {
       "username": "nguyenhuynhgiaphuc",
@@ -12863,7 +12863,7 @@
           "games": 1356
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nightfall_002": {
       "username": "nightfall_002",
@@ -12885,7 +12885,7 @@
           "games": 187
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "noise_hijack": {
       "username": "noise_hijack",
@@ -12901,7 +12901,7 @@
           "games": 721
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nikkikuromi": {
       "username": "nikkikuromi",
@@ -12917,7 +12917,7 @@
           "games": 744
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "notnerdyn3rd": {
       "username": "notnerdyn3rd",
@@ -12945,7 +12945,7 @@
           "games": 3291
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "nyraa_sinha": {
       "username": "nyraa_sinha",
@@ -12967,7 +12967,7 @@
           "games": 361
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "notvaradgm": {
       "username": "notvaradgm",
@@ -12989,7 +12989,7 @@
           "games": 104
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "occ-c": {
       "username": "occ-c",
@@ -13005,7 +13005,7 @@
           "games": 217
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "omm1600u": {
       "username": "omm1600u",
@@ -13021,7 +13021,7 @@
           "games": 103
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "operationfesh": {
       "username": "operationfesh",
@@ -13043,7 +13043,7 @@
           "games": 589
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "oscambit2000": {
       "username": "oscambit2000",
@@ -13071,7 +13071,7 @@
           "games": 1280
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ouroborus64": {
       "username": "ouroborus64",
@@ -13099,7 +13099,7 @@
           "games": 128
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "orangecat914": {
       "username": "orangecat914",
@@ -13127,7 +13127,7 @@
           "games": 821
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "owen_gch": {
       "username": "owen_gch",
@@ -13149,7 +13149,7 @@
           "games": 932
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "oussama1738": {
       "username": "oussama1738",
@@ -13165,7 +13165,7 @@
           "games": 580
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "p1_2_3": {
       "username": "p1_2_3",
@@ -13193,7 +13193,7 @@
           "games": 657
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pafolius": {
       "username": "pafolius",
@@ -13209,7 +13209,7 @@
           "games": 2072
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pandachess20": {
       "username": "pandachess20",
@@ -13237,7 +13237,7 @@
           "games": 232
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pallav2310": {
       "username": "pallav2310",
@@ -13265,7 +13265,7 @@
           "games": 582
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "panda_crystal": {
       "username": "panda_crystal",
@@ -13293,7 +13293,7 @@
           "games": 161
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pawnstar0616": {
       "username": "pawnstar0616",
@@ -13321,7 +13321,7 @@
           "games": 1702
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pawntoqueenstar": {
       "username": "pawntoqueenstar",
@@ -13349,7 +13349,7 @@
           "games": 2249
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "phuoc-new-play": {
       "username": "phuoc-new-play",
@@ -13365,7 +13365,7 @@
           "games": 710
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "phuongtra1": {
       "username": "phuongtra1",
@@ -13381,7 +13381,7 @@
           "games": 804
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "phanquocbao2016": {
       "username": "phanquocbao2016",
@@ -13409,7 +13409,7 @@
           "games": 451
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "phantomence": {
       "username": "phantomence",
@@ -13437,7 +13437,7 @@
           "games": 3762
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pianoskater": {
       "username": "pianoskater",
@@ -13465,7 +13465,7 @@
           "games": 1833
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pikachess2007": {
       "username": "pikachess2007",
@@ -13487,7 +13487,7 @@
           "games": 436
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "piyalievan12345678910": {
       "username": "piyalievan12345678910",
@@ -13515,7 +13515,7 @@
           "games": 190
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pie_de_limon": {
       "username": "pie_de_limon",
@@ -13537,7 +13537,7 @@
           "games": 640
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "prabajith7": {
       "username": "prabajith7",
@@ -13553,7 +13553,7 @@
           "games": 192
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pranay5d": {
       "username": "pranay5d",
@@ -13569,7 +13569,7 @@
           "games": 465
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "proaru": {
       "username": "proaru",
@@ -13597,7 +13597,7 @@
           "games": 123
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "probably0fflinee": {
       "username": "probably0fflinee",
@@ -13613,7 +13613,7 @@
           "games": 233
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "projectionsorcery": {
       "username": "projectionsorcery",
@@ -13629,7 +13629,7 @@
           "games": 115
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "p_discipline": {
       "username": "p_discipline",
@@ -13651,7 +13651,7 @@
           "games": 1225
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "pt228-1804": {
       "username": "pt228-1804",
@@ -13679,7 +13679,7 @@
           "games": 1119
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "purebl4z3": {
       "username": "purebl4z3",
@@ -13707,7 +13707,7 @@
           "games": 264
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "qube22": {
       "username": "qube22",
@@ -13723,7 +13723,7 @@
           "games": 2339
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "queen_metlyn": {
       "username": "queen_metlyn",
@@ -13751,7 +13751,7 @@
           "games": 12550
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "qtpie2018": {
       "username": "qtpie2018",
@@ -13779,7 +13779,7 @@
           "games": 399
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "r0m4r1c": {
       "username": "r0m4r1c",
@@ -13807,7 +13807,7 @@
           "games": 1011
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rabxls": {
       "username": "rabxls",
@@ -13835,7 +13835,7 @@
           "games": 1757
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rabi007007": {
       "username": "rabi007007",
@@ -13851,7 +13851,7 @@
           "games": 6033
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rahul_g123": {
       "username": "rahul_g123",
@@ -13879,7 +13879,7 @@
           "games": 3518
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "raheloo1": {
       "username": "raheloo1",
@@ -13907,7 +13907,7 @@
           "games": 102
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "raidenwan": {
       "username": "raidenwan",
@@ -13923,7 +13923,7 @@
           "games": 394
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "raijinstrikes": {
       "username": "raijinstrikes",
@@ -13939,7 +13939,7 @@
           "games": 1119
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "raizen-tempest": {
       "username": "raizen-tempest",
@@ -13967,7 +13967,7 @@
           "games": 375
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rajveerkhuntiagudu": {
       "username": "rajveerkhuntiagudu",
@@ -13995,7 +13995,7 @@
           "games": 1242
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "reallybaked": {
       "username": "reallybaked",
@@ -14011,7 +14011,7 @@
           "games": 375
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rayyan-ag": {
       "username": "rayyan-ag",
@@ -14033,7 +14033,7 @@
           "games": 3878
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "red_haired_pirates": {
       "username": "red_haired_pirates",
@@ -14061,7 +14061,7 @@
           "games": 1429
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "regonemtudja16": {
       "username": "regonemtudja16",
@@ -14077,7 +14077,7 @@
           "games": 849
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rei-like-u": {
       "username": "rei-like-u",
@@ -14099,7 +14099,7 @@
           "games": 829
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ravi64chess": {
       "username": "ravi64chess",
@@ -14127,7 +14127,7 @@
           "games": 4886
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rejoice_05": {
       "username": "rejoice_05",
@@ -14155,7 +14155,7 @@
           "games": 2097
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rezechain": {
       "username": "rezechain",
@@ -14177,7 +14177,7 @@
           "games": 253
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rhymes-with-grug-og": {
       "username": "rhymes-with-grug-og",
@@ -14193,7 +14193,7 @@
           "games": 218
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ridhima_25": {
       "username": "ridhima_25",
@@ -14209,7 +14209,7 @@
           "games": 143
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "richardwarmaster": {
       "username": "richardwarmaster",
@@ -14225,7 +14225,7 @@
           "games": 189
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rey_minifireul": {
       "username": "rey_minifireul",
@@ -14247,7 +14247,7 @@
           "games": 1939
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "riptechnoblade30june2022": {
       "username": "riptechnoblade30june2022",
@@ -14263,7 +14263,7 @@
           "games": 751
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rip_emperer_minhduc2k12tr": {
       "username": "rip_emperer_minhduc2k12tr",
@@ -14279,7 +14279,7 @@
           "games": 119
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "romisanz": {
       "username": "romisanz",
@@ -14301,7 +14301,7 @@
           "games": 108
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "roheemo_h": {
       "username": "roheemo_h",
@@ -14323,7 +14323,7 @@
           "games": 226
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "risky_insaan": {
       "username": "risky_insaan",
@@ -14351,7 +14351,7 @@
           "games": 1101
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rifet1957": {
       "username": "rifet1957",
@@ -14379,7 +14379,7 @@
           "games": 389
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rooneyphu8": {
       "username": "rooneyphu8",
@@ -14407,7 +14407,7 @@
           "games": 514
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ruan_x_yu": {
       "username": "ruan_x_yu",
@@ -14423,7 +14423,7 @@
           "games": 152
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ruii-lopez": {
       "username": "ruii-lopez",
@@ -14439,7 +14439,7 @@
           "games": 172
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rudrasharma2017": {
       "username": "rudrasharma2017",
@@ -14467,7 +14467,7 @@
           "games": 218
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rooklift0": {
       "username": "rooklift0",
@@ -14495,7 +14495,7 @@
           "games": 371
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ryan196041erz": {
       "username": "ryan196041erz",
@@ -14523,7 +14523,7 @@
           "games": 190
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "rustcase": {
       "username": "rustcase",
@@ -14539,7 +14539,7 @@
           "games": 298
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ryan_13n": {
       "username": "ryan_13n",
@@ -14550,9 +14550,9 @@
       "formats": {
         "rapid": {
           "startRating": 1164,
-          "currentRating": 1164,
-          "change": 0,
-          "games": 2445
+          "currentRating": 1155,
+          "change": -9,
+          "games": 2446
         },
         "blitz": {
           "startRating": 804,
@@ -14567,7 +14567,7 @@
           "games": 1880
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ryoikitenkei": {
       "username": "ryoikitenkei",
@@ -14595,7 +14595,7 @@
           "games": 4182
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sak_xhi": {
       "username": "sak_xhi",
@@ -14611,7 +14611,7 @@
           "games": 227
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "samrat-nafees": {
       "username": "samrat-nafees",
@@ -14627,7 +14627,7 @@
           "games": 1272
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "samuelchess321": {
       "username": "samuelchess321",
@@ -14638,9 +14638,9 @@
       "formats": {
         "rapid": {
           "startRating": 2036,
-          "currentRating": 2036,
-          "change": 0,
-          "games": 2290
+          "currentRating": 2028,
+          "change": -8,
+          "games": 2291
         },
         "blitz": {
           "startRating": 1775,
@@ -14655,7 +14655,7 @@
           "games": 563
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sanyalchess1996": {
       "username": "sanyalchess1996",
@@ -14672,18 +14672,18 @@
         },
         "blitz": {
           "startRating": 2671,
-          "currentRating": 2671,
-          "change": 0,
-          "games": 5203
+          "currentRating": 2672,
+          "change": 1,
+          "games": 5208
         },
         "bullet": {
           "startRating": 2670,
-          "currentRating": 2670,
-          "change": 0,
-          "games": 4226
+          "currentRating": 2672,
+          "change": 2,
+          "games": 4240
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sarovar_goat": {
       "username": "sarovar_goat",
@@ -14711,7 +14711,7 @@
           "games": 2569
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sasha_serbia": {
       "username": "sasha_serbia",
@@ -14733,7 +14733,7 @@
           "games": 2098
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sarahsinner": {
       "username": "sarahsinner",
@@ -14755,7 +14755,7 @@
           "games": 465
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sasi13081983": {
       "username": "sasi13081983",
@@ -14771,7 +14771,7 @@
           "games": 1113
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "selvanayagi2468": {
       "username": "selvanayagi2468",
@@ -14787,7 +14787,7 @@
           "games": 684
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sekhar_03": {
       "username": "sekhar_03",
@@ -14803,7 +14803,7 @@
           "games": 637
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "selvanayagi_13062014": {
       "username": "selvanayagi_13062014",
@@ -14825,7 +14825,7 @@
           "games": 109
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sendhan_hannibal": {
       "username": "sendhan_hannibal",
@@ -14841,7 +14841,7 @@
           "games": 2433
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "seozyxenn": {
       "username": "seozyxenn",
@@ -14869,7 +14869,7 @@
           "games": 1105
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "seven-getup": {
       "username": "seven-getup",
@@ -14891,7 +14891,7 @@
           "games": 112
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shadowgrl33": {
       "username": "shadowgrl33",
@@ -14907,7 +14907,7 @@
           "games": 125
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shadowmooncat": {
       "username": "shadowmooncat",
@@ -14929,7 +14929,7 @@
           "games": 216
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "seswww": {
       "username": "seswww",
@@ -14946,9 +14946,9 @@
         },
         "blitz": {
           "startRating": 621,
-          "currentRating": 621,
-          "change": 0,
-          "games": 24756
+          "currentRating": 592,
+          "change": -29,
+          "games": 24761
         },
         "bullet": {
           "startRating": 558,
@@ -14957,7 +14957,7 @@
           "games": 12177
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shahi_x": {
       "username": "shahi_x",
@@ -14979,7 +14979,7 @@
           "games": 444
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shaka005": {
       "username": "shaka005",
@@ -14995,7 +14995,7 @@
           "games": 488
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shamina_8": {
       "username": "shamina_8",
@@ -15023,7 +15023,7 @@
           "games": 811
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shasu1209": {
       "username": "shasu1209",
@@ -15039,7 +15039,7 @@
           "games": 163
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shasua1": {
       "username": "shasua1",
@@ -15055,7 +15055,7 @@
           "games": 368
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shammatthew": {
       "username": "shammatthew",
@@ -15066,9 +15066,9 @@
       "formats": {
         "rapid": {
           "startRating": 503,
-          "currentRating": 503,
-          "change": 0,
-          "games": 263
+          "currentRating": 511,
+          "change": 8,
+          "games": 264
         },
         "blitz": {
           "startRating": 335,
@@ -15077,7 +15077,7 @@
           "games": 131
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shaswanth6767": {
       "username": "shaswanth6767",
@@ -15093,7 +15093,7 @@
           "games": 134
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shiba-husky": {
       "username": "shiba-husky",
@@ -15115,7 +15115,7 @@
           "games": 180
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shikamaru0513": {
       "username": "shikamaru0513",
@@ -15143,7 +15143,7 @@
           "games": 221
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shevinperer": {
       "username": "shevinperer",
@@ -15171,7 +15171,7 @@
           "games": 1898
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "shiyuxx9999": {
       "username": "shiyuxx9999",
@@ -15199,7 +15199,7 @@
           "games": 477
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "silentkiller650": {
       "username": "silentkiller650",
@@ -15227,7 +15227,7 @@
           "games": 1274
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sh_coolguy": {
       "username": "sh_coolguy",
@@ -15243,7 +15243,7 @@
           "games": 240
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "siberianmayhem": {
       "username": "siberianmayhem",
@@ -15259,7 +15259,7 @@
           "games": 764
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "simp1234563": {
       "username": "simp1234563",
@@ -15270,9 +15270,9 @@
       "formats": {
         "rapid": {
           "startRating": 706,
-          "currentRating": 706,
-          "change": 0,
-          "games": 322
+          "currentRating": 723,
+          "change": 17,
+          "games": 328
         },
         "blitz": {
           "startRating": 395,
@@ -15287,7 +15287,7 @@
           "games": 249
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "skanda_bharadwaj": {
       "username": "skanda_bharadwaj",
@@ -15309,7 +15309,7 @@
           "games": 118
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "silent-sniper": {
       "username": "silent-sniper",
@@ -15337,7 +15337,7 @@
           "games": 1752
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "simjingxuang": {
       "username": "simjingxuang",
@@ -15365,7 +15365,7 @@
           "games": 1189
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "skibaqara": {
       "username": "skibaqara",
@@ -15393,7 +15393,7 @@
           "games": 24126
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "skhanyisopersivaal": {
       "username": "skhanyisopersivaal",
@@ -15415,7 +15415,7 @@
           "games": 208
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "skibidiboy676767": {
       "username": "skibidiboy676767",
@@ -15426,9 +15426,9 @@
       "formats": {
         "rapid": {
           "startRating": 828,
-          "currentRating": 828,
-          "change": 0,
-          "games": 672
+          "currentRating": 820,
+          "change": -8,
+          "games": 674
         },
         "blitz": {
           "startRating": 551,
@@ -15437,7 +15437,7 @@
           "games": 107
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "smalltowngirlinabigcity": {
       "username": "smalltowngirlinabigcity",
@@ -15453,7 +15453,7 @@
           "games": 523
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "smg_legend": {
       "username": "smg_legend",
@@ -15475,7 +15475,7 @@
           "games": 1193
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "smol_kitty213": {
       "username": "smol_kitty213",
@@ -15491,7 +15491,7 @@
           "games": 1381
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "snehal_here": {
       "username": "snehal_here",
@@ -15519,7 +15519,7 @@
           "games": 6545
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "softyplayer": {
       "username": "softyplayer",
@@ -15535,7 +15535,7 @@
           "games": 1748
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sofiavu0402": {
       "username": "sofiavu0402",
@@ -15551,7 +15551,7 @@
           "games": 342
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sourav6596": {
       "username": "sourav6596",
@@ -15579,7 +15579,7 @@
           "games": 457
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sphinx_14": {
       "username": "sphinx_14",
@@ -15595,7 +15595,7 @@
           "games": 746
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "srsfin": {
       "username": "srsfin",
@@ -15617,7 +15617,7 @@
           "games": 835
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "steinsgames": {
       "username": "steinsgames",
@@ -15645,7 +15645,7 @@
           "games": 1616
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "stardians_37": {
       "username": "stardians_37",
@@ -15673,7 +15673,7 @@
           "games": 431
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sumedha_6613": {
       "username": "sumedha_6613",
@@ -15695,7 +15695,7 @@
           "games": 222
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "stoopidfaust": {
       "username": "stoopidfaust",
@@ -15723,7 +15723,7 @@
           "games": 406
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "survivorofghostland2008": {
       "username": "survivorofghostland2008",
@@ -15751,7 +15751,7 @@
           "games": 909
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "s_a_h_ii_l": {
       "username": "s_a_h_ii_l",
@@ -15767,7 +15767,7 @@
           "games": 469
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "taiwaneseturtlerepublic": {
       "username": "taiwaneseturtlerepublic",
@@ -15783,7 +15783,7 @@
           "games": 2633
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tanya-zx": {
       "username": "tanya-zx",
@@ -15805,7 +15805,7 @@
           "games": 177
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "sv_delhi": {
       "username": "sv_delhi",
@@ -15821,7 +15821,7 @@
           "games": 708
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "taosifreza_07": {
       "username": "taosifreza_07",
@@ -15849,7 +15849,7 @@
           "games": 135
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "teacher123_2007": {
       "username": "teacher123_2007",
@@ -15877,7 +15877,7 @@
           "games": 3310
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tensionsurface": {
       "username": "tensionsurface",
@@ -15905,7 +15905,7 @@
           "games": 941
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thaiqueen18": {
       "username": "thaiqueen18",
@@ -15921,7 +15921,7 @@
           "games": 100
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thanhhadt123": {
       "username": "thanhhadt123",
@@ -15937,7 +15937,7 @@
           "games": 621
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ted2cat": {
       "username": "ted2cat",
@@ -15965,7 +15965,7 @@
           "games": 851
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thatoneguynoir": {
       "username": "thatoneguynoir",
@@ -15993,7 +15993,7 @@
           "games": 106
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "theakshatpro": {
       "username": "theakshatpro",
@@ -16015,7 +16015,7 @@
           "games": 117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thegoldenspearton": {
       "username": "thegoldenspearton",
@@ -16031,7 +16031,7 @@
           "games": 286
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thecosmicfella": {
       "username": "thecosmicfella",
@@ -16059,7 +16059,7 @@
           "games": 453
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thehoodieking": {
       "username": "thehoodieking",
@@ -16075,7 +16075,7 @@
           "games": 100
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "theimmortal0_0": {
       "username": "theimmortal0_0",
@@ -16103,7 +16103,7 @@
           "games": 123
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thesimcololiyoutube": {
       "username": "thesimcololiyoutube",
@@ -16119,7 +16119,7 @@
           "games": 2175
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "theroncase": {
       "username": "theroncase",
@@ -16135,7 +16135,7 @@
           "games": 121
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "theofficialunofficialdird": {
       "username": "theofficialunofficialdird",
@@ -16163,7 +16163,7 @@
           "games": 281
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "themagpies1": {
       "username": "themagpies1",
@@ -16191,7 +16191,7 @@
           "games": 105
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "the_beckbencher": {
       "username": "the_beckbencher",
@@ -16207,7 +16207,7 @@
           "games": 604
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thewhitekungfupanda": {
       "username": "thewhitekungfupanda",
@@ -16223,7 +16223,7 @@
           "games": 112
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "the_prototype1006": {
       "username": "the_prototype1006",
@@ -16239,7 +16239,7 @@
           "games": 266
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "the_genesis1": {
       "username": "the_genesis1",
@@ -16267,7 +16267,7 @@
           "games": 1987
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thich-di-ngua": {
       "username": "thich-di-ngua",
@@ -16283,7 +16283,7 @@
           "games": 312
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "the_storm_555": {
       "username": "the_storm_555",
@@ -16305,7 +16305,7 @@
           "games": 172
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thieubaomancity": {
       "username": "thieubaomancity",
@@ -16333,7 +16333,7 @@
           "games": 2674
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thief066": {
       "username": "thief066",
@@ -16361,7 +16361,7 @@
           "games": 247
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thuderdragon": {
       "username": "thuderdragon",
@@ -16377,7 +16377,7 @@
           "games": 278
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "thptvominhduc_stt449": {
       "username": "thptvominhduc_stt449",
@@ -16405,7 +16405,7 @@
           "games": 325
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tienvuchess": {
       "username": "tienvuchess",
@@ -16433,7 +16433,7 @@
           "games": 440
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tilted_im": {
       "username": "tilted_im",
@@ -16461,7 +16461,7 @@
           "games": 4229
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tonyrendon37": {
       "username": "tonyrendon37",
@@ -16489,7 +16489,7 @@
           "games": 29807
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "toiason": {
       "username": "toiason",
@@ -16517,7 +16517,7 @@
           "games": 100
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "todomatsu09": {
       "username": "todomatsu09",
@@ -16545,7 +16545,7 @@
           "games": 844
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "totally_badatthis": {
       "username": "totally_badatthis",
@@ -16573,7 +16573,7 @@
           "games": 1594
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tophalfofgojo": {
       "username": "tophalfofgojo",
@@ -16589,7 +16589,7 @@
           "games": 284
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "travellerrr5": {
       "username": "travellerrr5",
@@ -16617,7 +16617,7 @@
           "games": 1003
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "transkaidence0226": {
       "username": "transkaidence0226",
@@ -16645,7 +16645,7 @@
           "games": 238
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "trikien2015": {
       "username": "trikien2015",
@@ -16667,7 +16667,7 @@
           "games": 480
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tristanp4256": {
       "username": "tristanp4256",
@@ -16695,7 +16695,7 @@
           "games": 283
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tuli98": {
       "username": "tuli98",
@@ -16723,7 +16723,7 @@
           "games": 555
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "trimitziosp7": {
       "username": "trimitziosp7",
@@ -16746,12 +16746,12 @@
         },
         "bullet": {
           "startRating": 3002,
-          "currentRating": 3002,
-          "change": 0,
-          "games": 52794
+          "currentRating": 3008,
+          "change": 6,
+          "games": 52795
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ultim4tel1fef0rm": {
       "username": "ultim4tel1fef0rm",
@@ -16767,7 +16767,7 @@
           "games": 814
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "tuviiaxd": {
       "username": "tuviiaxd",
@@ -16795,7 +16795,7 @@
           "games": 1699
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ultimatid_10": {
       "username": "ultimatid_10",
@@ -16817,7 +16817,7 @@
           "games": 1336
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "umamah-f": {
       "username": "umamah-f",
@@ -16845,7 +16845,7 @@
           "games": 105
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "urlocalbrokeguitarist": {
       "username": "urlocalbrokeguitarist",
@@ -16861,7 +16861,7 @@
           "games": 117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "umamahh_khan": {
       "username": "umamahh_khan",
@@ -16877,7 +16877,7 @@
           "games": 222
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ur_fav_alex": {
       "username": "ur_fav_alex",
@@ -16893,7 +16893,7 @@
           "games": 154
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "unlimitedlearning": {
       "username": "unlimitedlearning",
@@ -16921,7 +16921,7 @@
           "games": 340
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "userchec-k-mate": {
       "username": "userchec-k-mate",
@@ -16943,7 +16943,7 @@
           "games": 540
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "us3r_321": {
       "username": "us3r_321",
@@ -16971,7 +16971,7 @@
           "games": 422
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "ussa_smurf": {
       "username": "ussa_smurf",
@@ -16993,7 +16993,7 @@
           "games": 766
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "uzproger": {
       "username": "uzproger",
@@ -17015,7 +17015,7 @@
           "games": 615
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vannievere": {
       "username": "vannievere",
@@ -17043,7 +17043,7 @@
           "games": 274
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "valyssium": {
       "username": "valyssium",
@@ -17059,7 +17059,7 @@
           "games": 1014
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vastfiesta": {
       "username": "vastfiesta",
@@ -17087,7 +17087,7 @@
           "games": 2334
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vani_mocha1": {
       "username": "vani_mocha1",
@@ -17109,7 +17109,7 @@
           "games": 917
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vasu3arun": {
       "username": "vasu3arun",
@@ -17137,7 +17137,7 @@
           "games": 292
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "veesu": {
       "username": "veesu",
@@ -17159,7 +17159,7 @@
           "games": 1647
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "victorn1234567": {
       "username": "victorn1234567",
@@ -17181,7 +17181,7 @@
           "games": 807
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vexxo_xd": {
       "username": "vexxo_xd",
@@ -17209,7 +17209,7 @@
           "games": 123
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vel0city_chess": {
       "username": "vel0city_chess",
@@ -17231,7 +17231,7 @@
           "games": 2497
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vn_moonandstar": {
       "username": "vn_moonandstar",
@@ -17247,7 +17247,7 @@
           "games": 219
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vn_renji": {
       "username": "vn_renji",
@@ -17275,7 +17275,7 @@
           "games": 933
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vihaan2k17": {
       "username": "vihaan2k17",
@@ -17291,7 +17291,7 @@
           "games": 283
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vn_trongdiem": {
       "username": "vn_trongdiem",
@@ -17308,12 +17308,12 @@
         },
         "bullet": {
           "startRating": 1168,
-          "currentRating": 1168,
-          "change": 0,
-          "games": 273
+          "currentRating": 1177,
+          "change": 9,
+          "games": 274
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vikirao": {
       "username": "vikirao",
@@ -17341,7 +17341,7 @@
           "games": 1117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vodyanitsachess": {
       "username": "vodyanitsachess",
@@ -17369,7 +17369,7 @@
           "games": 1156
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "vvanadio": {
       "username": "vvanadio",
@@ -17385,7 +17385,7 @@
           "games": 2557
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "wcmhimiko": {
       "username": "wcmhimiko",
@@ -17408,12 +17408,12 @@
         },
         "bullet": {
           "startRating": 1945,
-          "currentRating": 1945,
-          "change": 0,
-          "games": 2879
+          "currentRating": 1961,
+          "change": 16,
+          "games": 2900
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "websemantic": {
       "username": "websemantic",
@@ -17429,7 +17429,7 @@
           "games": 559
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "waheeb78": {
       "username": "waheeb78",
@@ -17451,7 +17451,7 @@
           "games": 330
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "wehttam-yelesl": {
       "username": "wehttam-yelesl",
@@ -17479,7 +17479,7 @@
           "games": 1906
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "whysoserious_101hehe2": {
       "username": "whysoserious_101hehe2",
@@ -17507,7 +17507,7 @@
           "games": 200
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "wincy_37": {
       "username": "wincy_37",
@@ -17523,7 +17523,7 @@
           "games": 154
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "wrmsethanl": {
       "username": "wrmsethanl",
@@ -17551,7 +17551,7 @@
           "games": 171
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xandra_03": {
       "username": "xandra_03",
@@ -17579,7 +17579,7 @@
           "games": 108
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "wtf_is_tht": {
       "username": "wtf_is_tht",
@@ -17595,7 +17595,7 @@
           "games": 301
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "witty-themaster": {
       "username": "witty-themaster",
@@ -17623,7 +17623,7 @@
           "games": 271
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xenos1314": {
       "username": "xenos1314",
@@ -17651,7 +17651,7 @@
           "games": 445
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xuyen1786": {
       "username": "xuyen1786",
@@ -17668,18 +17668,18 @@
         },
         "blitz": {
           "startRating": 1874,
-          "currentRating": 1874,
-          "change": 0,
-          "games": 1429
+          "currentRating": 1877,
+          "change": 3,
+          "games": 1435
         },
         "bullet": {
           "startRating": 1952,
-          "currentRating": 1952,
-          "change": 0,
-          "games": 8220
+          "currentRating": 1965,
+          "change": 13,
+          "games": 8241
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xxelproxx2nd": {
       "username": "xxelproxx2nd",
@@ -17701,7 +17701,7 @@
           "games": 2525
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xxconexionxx": {
       "username": "xxconexionxx",
@@ -17723,7 +17723,7 @@
           "games": 1041
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xxrosieuwuxx": {
       "username": "xxrosieuwuxx",
@@ -17739,7 +17739,7 @@
           "games": 805
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xxripzeroxx": {
       "username": "xxripzeroxx",
@@ -17761,7 +17761,7 @@
           "games": 104
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xavier9369": {
       "username": "xavier9369",
@@ -17789,7 +17789,7 @@
           "games": 2084
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xx_forgotten-boy_xx": {
       "username": "xx_forgotten-boy_xx",
@@ -17811,7 +17811,7 @@
           "games": 126
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xx_yk_toary_xx": {
       "username": "xx_yk_toary_xx",
@@ -17827,7 +17827,7 @@
           "games": 124
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "xx_solarity_xx": {
       "username": "xx_solarity_xx",
@@ -17855,7 +17855,7 @@
           "games": 244
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yamori06": {
       "username": "yamori06",
@@ -17877,7 +17877,7 @@
           "games": 448
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yagizoezkan": {
       "username": "yagizoezkan",
@@ -17899,7 +17899,7 @@
           "games": 348
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yifeihu2012": {
       "username": "yifeihu2012",
@@ -17927,7 +17927,7 @@
           "games": 340
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yeshwanth1402": {
       "username": "yeshwanth1402",
@@ -17955,7 +17955,7 @@
           "games": 6403
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yashwantgound": {
       "username": "yashwantgound",
@@ -17983,7 +17983,7 @@
           "games": 219
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yizarrh": {
       "username": "yizarrh",
@@ -18011,7 +18011,7 @@
           "games": 213
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yo-dawood": {
       "username": "yo-dawood",
@@ -18039,7 +18039,7 @@
           "games": 4320
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yoderbium": {
       "username": "yoderbium",
@@ -18061,7 +18061,7 @@
           "games": 319
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yousuf_me": {
       "username": "yousuf_me",
@@ -18089,7 +18089,7 @@
           "games": 504
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yuliansalmeron": {
       "username": "yuliansalmeron",
@@ -18117,7 +18117,7 @@
           "games": 1297
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yuriplus": {
       "username": "yuriplus",
@@ -18133,7 +18133,7 @@
           "games": 117
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "yuji_itadori_jk": {
       "username": "yuji_itadori_jk",
@@ -18149,7 +18149,7 @@
           "games": 321
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "zimmu77yy": {
       "username": "zimmu77yy",
@@ -18165,7 +18165,7 @@
           "games": 548
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "zyxeny": {
       "username": "zyxeny",
@@ -18188,12 +18188,12 @@
         },
         "bullet": {
           "startRating": 1547,
-          "currentRating": 1547,
-          "change": 0,
-          "games": 1470
+          "currentRating": 1538,
+          "change": -9,
+          "games": 1473
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     },
     "zxcvqwerty17": {
       "username": "zxcvqwerty17",
@@ -18209,8 +18209,8 @@
           "games": 757
         }
       },
-      "lastCheckedAt": "2026-12-06T01:32:16.436Z"
+      "lastCheckedAt": "2026-12-06T04:16:55.269Z"
     }
   },
-  "updatedAt": "2026-12-06T01:32:16.436Z"
+  "updatedAt": "2026-12-06T04:16:55.269Z"
 }

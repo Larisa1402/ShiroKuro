@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:42:59.998Z",
+  "generated_at": "2026-12-07T16:27:03.011Z",
   "window_start": "2026-12-07T00:00:00.000Z",
-  "window_end": "2026-12-07T13:42:20.092Z",
-  "total_members_checked": 1064,
+  "window_end": "2026-12-07T16:26:23.881Z",
+  "total_members_checked": 1065,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -63,10 +63,10 @@
     },
     {
       "username": "chrissroodrriggance",
-      "points": 223,
-      "wins": 17,
+      "points": 250,
+      "wins": 20,
       "draws": 4,
-      "games_counted": 31,
+      "games_counted": 36,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "rapid": {
@@ -75,8 +75,8 @@
         "draws": 2
       },
       "blitz": {
-        "points": 78,
-        "wins": 8,
+        "points": 105,
+        "wins": 11,
         "draws": 2
       },
       "bullet": {
@@ -85,20 +85,20 @@
         "draws": 0
       },
       "rapid_points": 145,
-      "blitz_points": 78,
+      "blitz_points": 105,
       "bullet_points": 0
     },
     {
       "username": "mattisan2011",
-      "points": 180,
-      "wins": 49,
+      "points": 240,
+      "wins": 53,
       "draws": 5,
-      "games_counted": 106,
+      "games_counted": 112,
       "games_skipped_opponent_cap": 13,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.3c7568b8.200x200o.edc8c7ce107d.jpg",
       "rapid": {
-        "points": 35,
-        "wins": 2,
+        "points": 95,
+        "wins": 6,
         "draws": 1
       },
       "blitz": {
@@ -111,7 +111,7 @@
         "wins": 47,
         "draws": 4
       },
-      "rapid_points": 35,
+      "rapid_points": 95,
       "blitz_points": 0,
       "bullet_points": 145
     }

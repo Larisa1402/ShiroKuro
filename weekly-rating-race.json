@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-07T01:38:44.506Z",
+  "updatedAt": "2026-12-07T04:35:38.064Z",
   "weekStartedAt": "2026-12-06T00:00:00.000Z",
   "weekEndsAt": "2026-12-13T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 1053,
-  "failedMembers": 11,
+  "checkedMembers": 1054,
+  "failedMembers": 10,
   "eligibleMembers": 789,
   "players": [
     {
@@ -15,15 +15,15 @@
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/251642921.87480ae9.200x200o.d6663a0f0590.png",
       "profileUrl": "https://www.chess.com/member/MoxieM99",
       "totalChange": 136,
-      "rapidChange": -22,
-      "blitzChange": 36,
-      "bulletChange": 122,
+      "rapidChange": -24,
+      "blitzChange": 45,
+      "bulletChange": 115,
       "rapidStartRating": 1865,
       "blitzStartRating": 1502,
       "bulletStartRating": 1702,
-      "rapidCurrentRating": 1843,
-      "blitzCurrentRating": 1538,
-      "bulletCurrentRating": 1824
+      "rapidCurrentRating": 1841,
+      "blitzCurrentRating": 1547,
+      "bulletCurrentRating": 1817
     },
     {
       "username": "bird_witty",
@@ -146,19 +146,19 @@
       "bulletCurrentRating": 2025
     },
     {
-      "username": "badplayer_67",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/500286247.2091f8d2.200x200o.d8d9f2b635e6.png",
-      "profileUrl": "https://www.chess.com/member/Badplayer_67",
-      "totalChange": 59,
+      "username": "colinkatoa",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/495458459.788c60a5.200x200o.1ff2704f08b4.png",
+      "profileUrl": "https://www.chess.com/member/ColinKatoa",
+      "totalChange": 65,
       "rapidChange": 0,
-      "blitzChange": 59,
+      "blitzChange": 65,
       "bulletChange": 0,
-      "rapidStartRating": 1101,
-      "blitzStartRating": 615,
-      "bulletStartRating": 640,
-      "rapidCurrentRating": 1101,
-      "blitzCurrentRating": 674,
-      "bulletCurrentRating": 640
+      "rapidStartRating": 402,
+      "blitzStartRating": 513,
+      "bulletStartRating": 433,
+      "rapidCurrentRating": 402,
+      "blitzCurrentRating": 578,
+      "bulletCurrentRating": 433
     }
   ]
 }

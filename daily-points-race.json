@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:57:17.509Z",
+  "generated_at": "2026-12-07T10:39:26.323Z",
   "window_start": "2026-12-07T00:00:00.000Z",
-  "window_end": "2026-12-07T07:56:39.172Z",
+  "window_end": "2026-12-07T10:38:46.103Z",
   "total_members_checked": 1064,
   "scoring": {
     "rapid": {
@@ -35,6 +35,60 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
+      "username": "geniusmon",
+      "points": 202,
+      "wins": 17,
+      "draws": 3,
+      "games_counted": 26,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/152744557.496cf28a.200x200o.68445271d823.jpeg",
+      "rapid": {
+        "points": 100,
+        "wins": 6,
+        "draws": 2
+      },
+      "blitz": {
+        "points": 102,
+        "wins": 11,
+        "draws": 1
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 100,
+      "blitz_points": 102,
+      "bullet_points": 0
+    },
+    {
+      "username": "harsh5299",
+      "points": 148,
+      "wins": 25,
+      "draws": 1,
+      "games_counted": 44,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 108,
+        "wins": 12,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 40,
+        "wins": 13,
+        "draws": 1
+      },
+      "rapid_points": 0,
+      "blitz_points": 108,
+      "bullet_points": 40
+    },
+    {
       "username": "karandasari",
       "points": 144,
       "wins": 16,
@@ -60,60 +114,6 @@
       "rapid_points": 0,
       "blitz_points": 144,
       "bullet_points": 0
-    },
-    {
-      "username": "moxiem99",
-      "points": 123,
-      "wins": 13,
-      "draws": 2,
-      "games_counted": 22,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/251642921.87480ae9.200x200o.d6663a0f0590.png",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 123,
-        "wins": 13,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 123,
-      "bullet_points": 0
-    },
-    {
-      "username": "harsh5299",
-      "points": 109,
-      "wins": 20,
-      "draws": 1,
-      "games_counted": 36,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 72,
-        "wins": 8,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 37,
-        "wins": 12,
-        "draws": 1
-      },
-      "rapid_points": 0,
-      "blitz_points": 72,
-      "bullet_points": 37
     }
   ]
 }

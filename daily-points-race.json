@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T19:45:29.496Z",
+  "generated_at": "2026-12-07T22:21:55.967Z",
   "window_start": "2026-12-07T00:00:00.000Z",
-  "window_end": "2026-12-07T19:44:52.156Z",
-  "total_members_checked": 1065,
+  "window_end": "2026-12-07T22:21:17.386Z",
+  "total_members_checked": 1064,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "rifet1957",
-      "points": 351,
-      "wins": 38,
+      "points": 396,
+      "wins": 43,
       "draws": 3,
-      "games_counted": 79,
+      "games_counted": 88,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
       "rapid": {
@@ -48,8 +48,8 @@
         "draws": 0
       },
       "blitz": {
-        "points": 351,
-        "wins": 38,
+        "points": 396,
+        "wins": 43,
         "draws": 3
       },
       "bullet": {
@@ -58,15 +58,15 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 351,
+      "blitz_points": 396,
       "bullet_points": 0
     },
     {
       "username": "shadow_forest01",
-      "points": 324,
-      "wins": 41,
+      "points": 348,
+      "wins": 49,
       "draws": 5,
-      "games_counted": 81,
+      "games_counted": 92,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
       "rapid": {
@@ -80,13 +80,13 @@
         "draws": 5
       },
       "bullet": {
-        "points": 30,
-        "wins": 10,
+        "points": 54,
+        "wins": 18,
         "draws": 0
       },
       "rapid_points": 0,
       "blitz_points": 294,
-      "bullet_points": 30
+      "bullet_points": 54
     },
     {
       "username": "mattisan2011",

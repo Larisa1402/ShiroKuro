@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T16:26:53.172Z",
+  "generated_at": "2026-12-08T19:23:12.865Z",
   "window_start": "2026-12-08T00:00:00.000Z",
-  "window_end": "2026-12-08T16:26:13.285Z",
+  "window_end": "2026-12-08T19:22:34.671Z",
   "total_members_checked": 1066,
   "scoring": {
     "rapid": {
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "rifet1957",
-      "points": 338,
-      "wins": 25,
-      "draws": 5,
-      "games_counted": 48,
+      "points": 443,
+      "wins": 36,
+      "draws": 7,
+      "games_counted": 74,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
       "rapid": {
@@ -48,9 +48,9 @@
         "draws": 4
       },
       "blitz": {
-        "points": 75,
-        "wins": 8,
-        "draws": 1
+        "points": 180,
+        "wins": 19,
+        "draws": 3
       },
       "bullet": {
         "points": 3,
@@ -58,48 +58,21 @@
         "draws": 0
       },
       "rapid_points": 260,
-      "blitz_points": 75,
+      "blitz_points": 180,
       "bullet_points": 3
     },
     {
-      "username": "hildea_1",
-      "points": 197,
-      "wins": 65,
-      "draws": 2,
-      "games_counted": 111,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/50464794.7235023d.200x200o.23125c96847f.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 197,
-        "wins": 65,
-        "draws": 2
-      },
-      "rapid_points": 0,
-      "blitz_points": 0,
-      "bullet_points": 197
-    },
-    {
       "username": "shadow_forest01",
-      "points": 196,
-      "wins": 50,
-      "draws": 18,
-      "games_counted": 116,
+      "points": 261,
+      "wins": 54,
+      "draws": 19,
+      "games_counted": 127,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
       "rapid": {
-        "points": 35,
-        "wins": 2,
-        "draws": 1
+        "points": 100,
+        "wins": 6,
+        "draws": 2
       },
       "blitz": {
         "points": 0,
@@ -111,9 +84,36 @@
         "wins": 48,
         "draws": 17
       },
-      "rapid_points": 35,
+      "rapid_points": 100,
       "blitz_points": 0,
       "bullet_points": 161
+    },
+    {
+      "username": "yo-dawood",
+      "points": 230,
+      "wins": 21,
+      "draws": 1,
+      "games_counted": 43,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/425849081.b0d06b01.200x200o.8d12a1ac0ff2.png",
+      "rapid": {
+        "points": 125,
+        "wins": 8,
+        "draws": 1
+      },
+      "blitz": {
+        "points": 99,
+        "wins": 11,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 6,
+        "wins": 2,
+        "draws": 0
+      },
+      "rapid_points": 125,
+      "blitz_points": 99,
+      "bullet_points": 6
     }
   ]
 }

@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:02:55.734Z",
+  "generated_at": "2026-12-09T16:58:19.639Z",
   "window_start": "2026-12-09T00:00:00.000Z",
-  "window_end": "2026-12-09T14:02:16.051Z",
+  "window_end": "2026-12-09T16:57:50.782Z",
   "total_members_checked": 1067,
   "scoring": {
     "rapid": {
@@ -35,38 +35,65 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "zz_omc-khai-pham-no1_zz",
-      "points": 205,
-      "wins": 29,
-      "draws": 2,
-      "games_counted": 54,
+      "username": "shadow_forest01",
+      "points": 268,
+      "wins": 26,
+      "draws": 4,
+      "games_counted": 49,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 115,
+        "wins": 7,
+        "draws": 2
       },
       "blitz": {
-        "points": 174,
-        "wins": 19,
-        "draws": 1
+        "points": 141,
+        "wins": 15,
+        "draws": 2
       },
       "bullet": {
-        "points": 31,
-        "wins": 10,
+        "points": 12,
+        "wins": 4,
+        "draws": 0
+      },
+      "rapid_points": 115,
+      "blitz_points": 141,
+      "bullet_points": 12
+    },
+    {
+      "username": "rifet1957",
+      "points": 242,
+      "wins": 21,
+      "draws": 3,
+      "games_counted": 40,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
+      "rapid": {
+        "points": 125,
+        "wins": 8,
         "draws": 1
       },
-      "rapid_points": 0,
-      "blitz_points": 174,
-      "bullet_points": 31
+      "blitz": {
+        "points": 114,
+        "wins": 12,
+        "draws": 2
+      },
+      "bullet": {
+        "points": 3,
+        "wins": 1,
+        "draws": 0
+      },
+      "rapid_points": 125,
+      "blitz_points": 114,
+      "bullet_points": 3
     },
     {
       "username": "anandhcl123_njoy",
-      "points": 201,
-      "wins": 22,
-      "draws": 1,
-      "games_counted": 49,
+      "points": 240,
+      "wins": 26,
+      "draws": 2,
+      "games_counted": 56,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/5298467.0a3e46bc.200x200o.00f4239f372e.jpg",
       "rapid": {
@@ -75,35 +102,8 @@
         "draws": 0
       },
       "blitz": {
-        "points": 201,
-        "wins": 22,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 201,
-      "bullet_points": 0
-    },
-    {
-      "username": "rifet1957",
-      "points": 197,
-      "wins": 16,
-      "draws": 3,
-      "games_counted": 31,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
-      "rapid": {
-        "points": 110,
-        "wins": 7,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 87,
-        "wins": 9,
+        "points": 240,
+        "wins": 26,
         "draws": 2
       },
       "bullet": {
@@ -111,8 +111,8 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 110,
-      "blitz_points": 87,
+      "rapid_points": 0,
+      "blitz_points": 240,
       "bullet_points": 0
     }
   ]

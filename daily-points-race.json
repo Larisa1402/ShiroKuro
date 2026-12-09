@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T11:02:39.144Z",
+  "generated_at": "2026-12-09T14:02:55.734Z",
   "window_start": "2026-12-09T00:00:00.000Z",
-  "window_end": "2026-12-09T11:02:00.797Z",
+  "window_end": "2026-12-09T14:02:16.051Z",
   "total_members_checked": 1067,
   "scoring": {
     "rapid": {
@@ -89,31 +89,31 @@
       "bullet_points": 0
     },
     {
-      "username": "seswww",
-      "points": 166,
-      "wins": 19,
+      "username": "rifet1957",
+      "points": 197,
+      "wins": 16,
       "draws": 3,
-      "games_counted": 46,
+      "games_counted": 31,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
       "rapid": {
+        "points": 110,
+        "wins": 7,
+        "draws": 1
+      },
+      "blitz": {
+        "points": 87,
+        "wins": 9,
+        "draws": 2
+      },
+      "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "blitz": {
-        "points": 159,
-        "wins": 17,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 7,
-        "wins": 2,
-        "draws": 1
-      },
-      "rapid_points": 0,
-      "blitz_points": 159,
-      "bullet_points": 7
+      "rapid_points": 110,
+      "blitz_points": 87,
+      "bullet_points": 0
     }
   ]
 }

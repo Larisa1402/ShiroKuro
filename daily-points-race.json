@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T08:24:34.982Z",
+  "generated_at": "2026-12-10T10:58:09.280Z",
   "window_start": "2026-12-10T00:00:00.000Z",
-  "window_end": "2026-12-10T08:23:54.794Z",
+  "window_end": "2026-12-10T10:57:32.184Z",
   "total_members_checked": 1066,
   "scoring": {
     "rapid": {
@@ -36,16 +36,16 @@
   "players": [
     {
       "username": "seswww",
-      "points": 180,
-      "wins": 12,
-      "draws": 0,
-      "games_counted": 18,
+      "points": 320,
+      "wins": 21,
+      "draws": 1,
+      "games_counted": 33,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
-        "points": 180,
-        "wins": 12,
-        "draws": 0
+        "points": 320,
+        "wins": 21,
+        "draws": 1
       },
       "blitz": {
         "points": 0,
@@ -57,7 +57,7 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 180,
+      "rapid_points": 320,
       "blitz_points": 0,
       "bullet_points": 0
     },
@@ -89,21 +89,21 @@
       "bullet_points": 0
     },
     {
-      "username": "d_majid",
-      "points": 120,
-      "wins": 8,
+      "username": "rifet1957",
+      "points": 129,
+      "wins": 9,
       "draws": 0,
-      "games_counted": 14,
+      "games_counted": 21,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/605072788.053cf235.200x200o.64bf4d73682e.png",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
       "rapid": {
         "points": 120,
         "wins": 8,
         "draws": 0
       },
       "blitz": {
-        "points": 0,
-        "wins": 0,
+        "points": 9,
+        "wins": 1,
         "draws": 0
       },
       "bullet": {
@@ -112,7 +112,7 @@
         "draws": 0
       },
       "rapid_points": 120,
-      "blitz_points": 0,
+      "blitz_points": 9,
       "bullet_points": 0
     }
   ]

@@ -4,11 +4,11 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T22:28:48.020Z",
-  "window_start": "2026-12-09T00:00:00.000Z",
-  "window_end": "2026-12-09T22:28:06.601Z",
-  "total_members_checked": 1067,
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:24:34.982Z",
+  "window_start": "2026-12-10T00:00:00.000Z",
+  "window_end": "2026-12-10T08:23:54.794Z",
+  "total_members_checked": 1066,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,70 +35,16 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "shadow_forest01",
-      "points": 356,
-      "wins": 54,
-      "draws": 8,
-      "games_counted": 118,
-      "games_skipped_opponent_cap": 3,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
-      "rapid": {
-        "points": 115,
-        "wins": 7,
-        "draws": 2
-      },
-      "blitz": {
-        "points": 141,
-        "wins": 15,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 100,
-        "wins": 32,
-        "draws": 4
-      },
-      "rapid_points": 115,
-      "blitz_points": 141,
-      "bullet_points": 100
-    },
-    {
-      "username": "rifet1957",
-      "points": 354,
-      "wins": 29,
-      "draws": 5,
-      "games_counted": 60,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
-      "rapid": {
-        "points": 210,
-        "wins": 13,
-        "draws": 3
-      },
-      "blitz": {
-        "points": 141,
-        "wins": 15,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 3,
-        "wins": 1,
-        "draws": 0
-      },
-      "rapid_points": 210,
-      "blitz_points": 141,
-      "bullet_points": 3
-    },
-    {
-      "username": "manohargns",
-      "points": 315,
-      "wins": 21,
+      "username": "seswww",
+      "points": 180,
+      "wins": 12,
       "draws": 0,
-      "games_counted": 31,
+      "games_counted": 18,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/192764939.eca1b140.200x200o.369861d5314c.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
-        "points": 315,
-        "wins": 21,
+        "points": 180,
+        "wins": 12,
         "draws": 0
       },
       "blitz": {
@@ -111,7 +57,61 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 315,
+      "rapid_points": 180,
+      "blitz_points": 0,
+      "bullet_points": 0
+    },
+    {
+      "username": "noliferchessplayer",
+      "points": 162,
+      "wins": 15,
+      "draws": 5,
+      "games_counted": 38,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/327814609.a26768f9.200x200o.0f96e8418646.jpg",
+      "rapid": {
+        "points": 30,
+        "wins": 2,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 132,
+        "wins": 13,
+        "draws": 5
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 30,
+      "blitz_points": 132,
+      "bullet_points": 0
+    },
+    {
+      "username": "d_majid",
+      "points": 120,
+      "wins": 8,
+      "draws": 0,
+      "games_counted": 14,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/605072788.053cf235.200x200o.64bf4d73682e.png",
+      "rapid": {
+        "points": 120,
+        "wins": 8,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 120,
       "blitz_points": 0,
       "bullet_points": 0
     }

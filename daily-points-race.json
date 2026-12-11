@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T16:50:58.894Z",
+  "generated_at": "2026-12-11T19:45:16.272Z",
   "window_start": "2026-12-11T00:00:00.000Z",
-  "window_end": "2026-12-11T16:50:20.332Z",
-  "total_members_checked": 1064,
+  "window_end": "2026-12-11T19:44:37.283Z",
+  "total_members_checked": 1062,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,15 +36,15 @@
   "players": [
     {
       "username": "sekaidee",
-      "points": 315,
-      "wins": 77,
+      "points": 390,
+      "wins": 82,
       "draws": 16,
-      "games_counted": 144,
+      "games_counted": 153,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/301934091.e38e10ff.200x200o.67be7829be85.jpg",
       "rapid": {
-        "points": 85,
-        "wins": 5,
+        "points": 160,
+        "wins": 10,
         "draws": 2
       },
       "blitz": {
@@ -57,9 +57,36 @@
         "wins": 72,
         "draws": 14
       },
-      "rapid_points": 85,
+      "rapid_points": 160,
       "blitz_points": 0,
       "bullet_points": 230
+    },
+    {
+      "username": "seswww",
+      "points": 323,
+      "wins": 28,
+      "draws": 3,
+      "games_counted": 51,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
+      "rapid": {
+        "points": 170,
+        "wins": 11,
+        "draws": 1
+      },
+      "blitz": {
+        "points": 150,
+        "wins": 16,
+        "draws": 2
+      },
+      "bullet": {
+        "points": 3,
+        "wins": 1,
+        "draws": 0
+      },
+      "rapid_points": 170,
+      "blitz_points": 150,
+      "bullet_points": 3
     },
     {
       "username": "anandhcl123_njoy",
@@ -87,33 +114,6 @@
       "rapid_points": 0,
       "blitz_points": 297,
       "bullet_points": 0
-    },
-    {
-      "username": "seswww",
-      "points": 278,
-      "wins": 23,
-      "draws": 3,
-      "games_counted": 43,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
-      "rapid": {
-        "points": 170,
-        "wins": 11,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 105,
-        "wins": 11,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 3,
-        "wins": 1,
-        "draws": 0
-      },
-      "rapid_points": 170,
-      "blitz_points": 105,
-      "bullet_points": 3
     }
   ]
 }

@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:59:56.615Z",
+  "generated_at": "2026-12-11T16:50:58.894Z",
   "window_start": "2026-12-11T00:00:00.000Z",
-  "window_end": "2026-12-11T13:59:18.267Z",
-  "total_members_checked": 1065,
+  "window_end": "2026-12-11T16:50:20.332Z",
+  "total_members_checked": 1064,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,11 +35,65 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
+      "username": "sekaidee",
+      "points": 315,
+      "wins": 77,
+      "draws": 16,
+      "games_counted": 144,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/301934091.e38e10ff.200x200o.67be7829be85.jpg",
+      "rapid": {
+        "points": 85,
+        "wins": 5,
+        "draws": 2
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 230,
+        "wins": 72,
+        "draws": 14
+      },
+      "rapid_points": 85,
+      "blitz_points": 0,
+      "bullet_points": 230
+    },
+    {
+      "username": "anandhcl123_njoy",
+      "points": 297,
+      "wins": 32,
+      "draws": 3,
+      "games_counted": 65,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/5298467.0a3e46bc.200x200o.00f4239f372e.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 297,
+        "wins": 32,
+        "draws": 3
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 297,
+      "bullet_points": 0
+    },
+    {
       "username": "seswww",
       "points": 278,
       "wins": 23,
       "draws": 3,
-      "games_counted": 42,
+      "games_counted": 43,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
@@ -60,60 +114,6 @@
       "rapid_points": 170,
       "blitz_points": 105,
       "bullet_points": 3
-    },
-    {
-      "username": "sekaidee",
-      "points": 250,
-      "wins": 73,
-      "draws": 15,
-      "games_counted": 137,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/301934091.e38e10ff.200x200o.67be7829be85.jpg",
-      "rapid": {
-        "points": 20,
-        "wins": 1,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 230,
-        "wins": 72,
-        "draws": 14
-      },
-      "rapid_points": 20,
-      "blitz_points": 0,
-      "bullet_points": 230
-    },
-    {
-      "username": "anandhcl123_njoy",
-      "points": 243,
-      "wins": 26,
-      "draws": 3,
-      "games_counted": 54,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/5298467.0a3e46bc.200x200o.00f4239f372e.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 243,
-        "wins": 26,
-        "draws": 3
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 243,
-      "bullet_points": 0
     }
   ]
 }

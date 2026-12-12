@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T16:26:23.364Z",
+  "generated_at": "2026-12-12T19:33:55.024Z",
   "window_start": "2026-12-12T00:00:00.000Z",
-  "window_end": "2026-12-12T16:25:43.906Z",
-  "total_members_checked": 1062,
+  "window_end": "2026-12-12T19:33:14.810Z",
+  "total_members_checked": 1061,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,11 +36,11 @@
   "players": [
     {
       "username": "pikachess2007",
-      "points": 506,
-      "wins": 109,
-      "draws": 7,
-      "games_counted": 143,
-      "games_skipped_opponent_cap": 18,
+      "points": 609,
+      "wins": 134,
+      "draws": 11,
+      "games_counted": 188,
+      "games_skipped_opponent_cap": 22,
       "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
       "rapid": {
         "points": 0,
@@ -48,35 +48,35 @@
         "draws": 0
       },
       "blitz": {
-        "points": 258,
-        "wins": 28,
+        "points": 294,
+        "wins": 32,
         "draws": 2
       },
       "bullet": {
-        "points": 248,
-        "wins": 81,
-        "draws": 5
+        "points": 315,
+        "wins": 102,
+        "draws": 9
       },
       "rapid_points": 0,
-      "blitz_points": 258,
-      "bullet_points": 248
+      "blitz_points": 294,
+      "bullet_points": 315
     },
     {
       "username": "rifet1957",
-      "points": 333,
-      "wins": 35,
+      "points": 432,
+      "wins": 46,
       "draws": 6,
-      "games_counted": 85,
+      "games_counted": 101,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.c1a2b427.200x200o.ed848929663a.png",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 333,
-        "wins": 35,
+        "points": 432,
+        "wins": 46,
         "draws": 6
       },
       "bullet": {
@@ -85,35 +85,35 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 333,
+      "blitz_points": 432,
       "bullet_points": 0
     },
     {
-      "username": "geniusmon",
-      "points": 261,
-      "wins": 28,
-      "draws": 3,
-      "games_counted": 55,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/152744557.496cf28a.200x200o.68445271d823.jpeg",
+      "username": "adiplays123",
+      "points": 286,
+      "wins": 48,
+      "draws": 10,
+      "games_counted": 103,
+      "games_skipped_opponent_cap": 8,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 261,
-        "wins": 28,
+        "points": 198,
+        "wins": 21,
         "draws": 3
       },
       "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 88,
+        "wins": 27,
+        "draws": 7
       },
       "rapid_points": 0,
-      "blitz_points": 261,
-      "bullet_points": 0
+      "blitz_points": 198,
+      "bullet_points": 88
     }
   ]
 }

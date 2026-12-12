@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T07:58:00.549Z",
+  "generated_at": "2026-12-12T10:36:33.058Z",
   "window_start": "2026-12-12T00:00:00.000Z",
-  "window_end": "2026-12-12T07:57:23.386Z",
+  "window_end": "2026-12-12T10:35:53.247Z",
   "total_members_checked": 1062,
   "scoring": {
     "rapid": {
@@ -35,38 +35,11 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "anandhcl123_njoy",
-      "points": 180,
-      "wins": 20,
-      "draws": 0,
-      "games_counted": 33,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/5298467.0a3e46bc.200x200o.00f4239f372e.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 180,
-        "wins": 20,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 180,
-      "bullet_points": 0
-    },
-    {
       "username": "pikachess2007",
-      "points": 174,
-      "wins": 19,
-      "draws": 1,
-      "games_counted": 23,
+      "points": 361,
+      "wins": 71,
+      "draws": 2,
+      "games_counted": 82,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
       "rapid": {
@@ -75,9 +48,36 @@
         "draws": 0
       },
       "blitz": {
-        "points": 174,
-        "wins": 19,
+        "points": 219,
+        "wins": 24,
         "draws": 1
+      },
+      "bullet": {
+        "points": 142,
+        "wins": 47,
+        "draws": 1
+      },
+      "rapid_points": 0,
+      "blitz_points": 219,
+      "bullet_points": 142
+    },
+    {
+      "username": "geniusmon",
+      "points": 258,
+      "wins": 28,
+      "draws": 2,
+      "games_counted": 52,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/152744557.496cf28a.200x200o.68445271d823.jpeg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 258,
+        "wins": 28,
+        "draws": 2
       },
       "bullet": {
         "points": 0,
@@ -85,25 +85,25 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 174,
+      "blitz_points": 258,
       "bullet_points": 0
     },
     {
-      "username": "thatoneguynoir",
-      "points": 147,
-      "wins": 13,
+      "username": "anandhcl123_njoy",
+      "points": 222,
+      "wins": 24,
       "draws": 0,
-      "games_counted": 21,
+      "games_counted": 38,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/395315817.2509ec40.200x200o.c7c51dfd93b5.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/5298467.0a3e46bc.200x200o.00f4239f372e.jpg",
       "rapid": {
-        "points": 75,
-        "wins": 5,
+        "points": 15,
+        "wins": 1,
         "draws": 0
       },
       "blitz": {
-        "points": 72,
-        "wins": 8,
+        "points": 207,
+        "wins": 23,
         "draws": 0
       },
       "bullet": {
@@ -111,8 +111,8 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 75,
-      "blitz_points": 72,
+      "rapid_points": 15,
+      "blitz_points": 207,
       "bullet_points": 0
     }
   ]

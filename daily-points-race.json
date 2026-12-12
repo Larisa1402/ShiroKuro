@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T19:33:55.024Z",
+  "generated_at": "2026-12-12T22:30:05.972Z",
   "window_start": "2026-12-12T00:00:00.000Z",
-  "window_end": "2026-12-12T19:33:14.810Z",
+  "window_end": "2026-12-12T22:29:25.307Z",
   "total_members_checked": 1061,
   "scoring": {
     "rapid": {
@@ -90,10 +90,10 @@
     },
     {
       "username": "adiplays123",
-      "points": 286,
-      "wins": 48,
-      "draws": 10,
-      "games_counted": 103,
+      "points": 352,
+      "wins": 55,
+      "draws": 11,
+      "games_counted": 118,
       "games_skipped_opponent_cap": 8,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
@@ -102,9 +102,9 @@
         "draws": 0
       },
       "blitz": {
-        "points": 198,
-        "wins": 21,
-        "draws": 3
+        "points": 264,
+        "wins": 28,
+        "draws": 4
       },
       "bullet": {
         "points": 88,
@@ -112,7 +112,7 @@
         "draws": 7
       },
       "rapid_points": 0,
-      "blitz_points": 198,
+      "blitz_points": 264,
       "bullet_points": 88
     }
   ]

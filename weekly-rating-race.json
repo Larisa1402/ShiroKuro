@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-12T01:57:34.638Z",
+  "updatedAt": "2026-12-12T04:47:58.941Z",
   "weekStartedAt": "2026-12-06T00:00:00.000Z",
   "weekEndsAt": "2026-12-13T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
@@ -14,16 +14,16 @@
       "username": "moxiem99",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/251642921.87480ae9.200x200o.d6663a0f0590.png",
       "profileUrl": "https://www.chess.com/member/MoxieM99",
-      "totalChange": 398,
+      "totalChange": 399,
       "rapidChange": 40,
       "blitzChange": 160,
-      "bulletChange": 198,
+      "bulletChange": 199,
       "rapidStartRating": 1865,
       "blitzStartRating": 1502,
       "bulletStartRating": 1702,
       "rapidCurrentRating": 1905,
       "blitzCurrentRating": 1662,
-      "bulletCurrentRating": 1900
+      "bulletCurrentRating": 1901
     },
     {
       "username": "harsh-123-yadav",
@@ -146,19 +146,19 @@
       "bulletCurrentRating": null
     },
     {
-      "username": "filsl_k",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/379175041.83042925.200x200o.23143fede2bf.jpg",
-      "profileUrl": "https://www.chess.com/member/Filsl_k",
-      "totalChange": 198,
-      "rapidChange": 11,
-      "blitzChange": 95,
-      "bulletChange": 92,
-      "rapidStartRating": 2305,
-      "blitzStartRating": 2270,
-      "bulletStartRating": 2427,
-      "rapidCurrentRating": 2316,
-      "blitzCurrentRating": 2365,
-      "bulletCurrentRating": 2519
+      "username": "mu8860",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/136305282.2bf627dc.200x200o.1e2063be7931.jpg",
+      "profileUrl": "https://www.chess.com/member/Mu8860",
+      "totalChange": 191,
+      "rapidChange": 29,
+      "blitzChange": 187,
+      "bulletChange": -25,
+      "rapidStartRating": 2052,
+      "blitzStartRating": 1896,
+      "bulletStartRating": 2028,
+      "rapidCurrentRating": 2081,
+      "blitzCurrentRating": 2083,
+      "bulletCurrentRating": 2003
     }
   ]
 }

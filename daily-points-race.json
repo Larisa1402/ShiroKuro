@@ -4,10 +4,10 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T22:26:06.171Z",
-  "window_start": "2026-12-11T00:00:00.000Z",
-  "window_end": "2026-12-11T22:25:28.111Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:58:00.549Z",
+  "window_start": "2026-12-12T00:00:00.000Z",
+  "window_end": "2026-12-12T07:57:23.386Z",
   "total_members_checked": 1062,
   "scoring": {
     "rapid": {
@@ -35,84 +35,84 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "sekaidee",
-      "points": 489,
-      "wins": 91,
-      "draws": 16,
-      "games_counted": 170,
+      "username": "anandhcl123_njoy",
+      "points": 180,
+      "wins": 20,
+      "draws": 0,
+      "games_counted": 33,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/301934091.e38e10ff.200x200o.67be7829be85.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/5298467.0a3e46bc.200x200o.00f4239f372e.jpg",
       "rapid": {
-        "points": 205,
-        "wins": 13,
-        "draws": 2
-      },
-      "blitz": {
-        "points": 54,
-        "wins": 6,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
-      "bullet": {
-        "points": 230,
-        "wins": 72,
-        "draws": 14
-      },
-      "rapid_points": 205,
-      "blitz_points": 54,
-      "bullet_points": 230
-    },
-    {
-      "username": "seswww",
-      "points": 389,
-      "wins": 34,
-      "draws": 3,
-      "games_counted": 64,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
-      "rapid": {
-        "points": 200,
-        "wins": 13,
-        "draws": 1
-      },
       "blitz": {
-        "points": 186,
+        "points": 180,
         "wins": 20,
-        "draws": 2
-      },
-      "bullet": {
-        "points": 3,
-        "wins": 1,
         "draws": 0
-      },
-      "rapid_points": 200,
-      "blitz_points": 186,
-      "bullet_points": 3
-    },
-    {
-      "username": "rifet1957",
-      "points": 378,
-      "wins": 39,
-      "draws": 5,
-      "games_counted": 107,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.3f0f636b.200x200o.5361cd86480a.jpg",
-      "rapid": {
-        "points": 30,
-        "wins": 2,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 348,
-        "wins": 37,
-        "draws": 5
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 30,
-      "blitz_points": 348,
+      "rapid_points": 0,
+      "blitz_points": 180,
+      "bullet_points": 0
+    },
+    {
+      "username": "pikachess2007",
+      "points": 174,
+      "wins": 19,
+      "draws": 1,
+      "games_counted": 23,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 174,
+        "wins": 19,
+        "draws": 1
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 174,
+      "bullet_points": 0
+    },
+    {
+      "username": "thatoneguynoir",
+      "points": 147,
+      "wins": 13,
+      "draws": 0,
+      "games_counted": 21,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/395315817.2509ec40.200x200o.c7c51dfd93b5.jpg",
+      "rapid": {
+        "points": 75,
+        "wins": 5,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 72,
+        "wins": 8,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 75,
+      "blitz_points": 72,
       "bullet_points": 0
     }
   ]

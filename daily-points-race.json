@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T19:32:22.668Z",
+  "generated_at": "2026-12-13T22:27:52.785Z",
   "window_start": "2026-12-13T00:00:00.000Z",
-  "window_end": "2026-12-13T19:31:43.175Z",
+  "window_end": "2026-12-13T22:27:12.469Z",
   "total_members_checked": 1062,
   "scoring": {
     "rapid": {
@@ -63,10 +63,10 @@
     },
     {
       "username": "mu8860",
-      "points": 248,
-      "wins": 21,
-      "draws": 5,
-      "games_counted": 32,
+      "points": 362,
+      "wins": 33,
+      "draws": 7,
+      "games_counted": 58,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
       "rapid": {
@@ -75,9 +75,9 @@
         "draws": 1
       },
       "blitz": {
-        "points": 138,
-        "wins": 14,
-        "draws": 4
+        "points": 252,
+        "wins": 26,
+        "draws": 6
       },
       "bullet": {
         "points": 0,
@@ -85,20 +85,20 @@
         "draws": 0
       },
       "rapid_points": 110,
-      "blitz_points": 138,
+      "blitz_points": 252,
       "bullet_points": 0
     },
     {
       "username": "trimitziosp7",
-      "points": 247,
-      "wins": 41,
+      "points": 295,
+      "wins": 53,
       "draws": 8,
-      "games_counted": 95,
+      "games_counted": 122,
       "games_skipped_opponent_cap": 20,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/36399258.7834e2ed.200x200o.ff7e27610f93.jpg",
       "rapid": {
-        "points": 60,
-        "wins": 4,
+        "points": 75,
+        "wins": 5,
         "draws": 0
       },
       "blitz": {
@@ -107,13 +107,13 @@
         "draws": 4
       },
       "bullet": {
-        "points": 85,
-        "wins": 27,
+        "points": 118,
+        "wins": 38,
         "draws": 4
       },
-      "rapid_points": 60,
+      "rapid_points": 75,
       "blitz_points": 102,
-      "bullet_points": 85
+      "bullet_points": 118
     }
   ]
 }

@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T10:43:55.558Z",
+  "generated_at": "2026-12-13T13:45:48.422Z",
   "window_start": "2026-12-13T00:00:00.000Z",
-  "window_end": "2026-12-13T10:43:16.902Z",
-  "total_members_checked": 1059,
+  "window_end": "2026-12-13T13:45:09.201Z",
+  "total_members_checked": 1062,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,15 +36,15 @@
   "players": [
     {
       "username": "iraqi_player_unknown",
-      "points": 199,
-      "wins": 13,
+      "points": 214,
+      "wins": 14,
       "draws": 2,
-      "games_counted": 32,
+      "games_counted": 35,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/504131751.9732c5ed.200x200o.6f16445cdcfa.png",
       "rapid": {
-        "points": 190,
-        "wins": 12,
+        "points": 205,
+        "wins": 13,
         "draws": 2
       },
       "blitz": {
@@ -57,7 +57,7 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 190,
+      "rapid_points": 205,
       "blitz_points": 9,
       "bullet_points": 0
     },

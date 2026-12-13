@@ -4,11 +4,11 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T22:30:05.972Z",
-  "window_start": "2026-12-12T00:00:00.000Z",
-  "window_end": "2026-12-12T22:29:25.307Z",
-  "total_members_checked": 1061,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:20:52.704Z",
+  "window_start": "2026-12-13T00:00:00.000Z",
+  "window_end": "2026-12-13T08:20:12.679Z",
+  "total_members_checked": 1059,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,85 +35,85 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "pikachess2007",
-      "points": 609,
-      "wins": 134,
-      "draws": 11,
-      "games_counted": 188,
-      "games_skipped_opponent_cap": 22,
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "username": "iraqi_player_unknown",
+      "points": 184,
+      "wins": 12,
+      "draws": 2,
+      "games_counted": 29,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/504131751.9732c5ed.200x200o.6f16445cdcfa.png",
       "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 294,
-        "wins": 32,
+        "points": 175,
+        "wins": 11,
         "draws": 2
       },
-      "bullet": {
-        "points": 315,
-        "wins": 102,
-        "draws": 9
-      },
-      "rapid_points": 0,
-      "blitz_points": 294,
-      "bullet_points": 315
-    },
-    {
-      "username": "rifet1957",
-      "points": 432,
-      "wins": 46,
-      "draws": 6,
-      "games_counted": 101,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/334274221.c1a2b427.200x200o.ed848929663a.png",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
       "blitz": {
-        "points": 432,
-        "wins": 46,
-        "draws": 6
+        "points": 9,
+        "wins": 1,
+        "draws": 0
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 0,
-      "blitz_points": 432,
+      "rapid_points": 175,
+      "blitz_points": 9,
       "bullet_points": 0
     },
     {
-      "username": "adiplays123",
-      "points": 352,
-      "wins": 55,
-      "draws": 11,
-      "games_counted": 118,
-      "games_skipped_opponent_cap": 8,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
+      "username": "mackadat",
+      "points": 174,
+      "wins": 18,
+      "draws": 4,
+      "games_counted": 39,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/315346735.a69c3dbe.200x200o.a86576699d00.png",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 264,
-        "wins": 28,
+        "points": 174,
+        "wins": 18,
         "draws": 4
       },
       "bullet": {
-        "points": 88,
-        "wins": 27,
-        "draws": 7
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 264,
-      "bullet_points": 88
+      "blitz_points": 174,
+      "bullet_points": 0
+    },
+    {
+      "username": "milesmoraleslimitless2099",
+      "points": 165,
+      "wins": 18,
+      "draws": 1,
+      "games_counted": 43,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/521706867.ebb1e1e0.200x200o.554954744e15.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 165,
+        "wins": 18,
+        "draws": 1
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 165,
+      "bullet_points": 0
     }
   ]
 }

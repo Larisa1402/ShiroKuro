@@ -4,10 +4,10 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T22:27:52.785Z",
-  "window_start": "2026-12-13T00:00:00.000Z",
-  "window_end": "2026-12-13T22:27:12.469Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:50:19.418Z",
+  "window_start": "2026-12-14T00:00:00.000Z",
+  "window_end": "2026-12-14T08:49:42.327Z",
   "total_members_checked": 1062,
   "scoring": {
     "rapid": {
@@ -35,85 +35,85 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "pikachess2007",
-      "points": 435,
-      "wins": 44,
+      "username": "destroyernur",
+      "points": 134,
+      "wins": 9,
       "draws": 1,
-      "games_counted": 64,
+      "games_counted": 18,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/632457808.beb43504.200x200o.1341d0d44f07.png",
       "rapid": {
-        "points": 90,
-        "wins": 6,
-        "draws": 0
+        "points": 125,
+        "wins": 8,
+        "draws": 1
       },
       "blitz": {
-        "points": 345,
-        "wins": 38,
-        "draws": 1
+        "points": 9,
+        "wins": 1,
+        "draws": 0
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 90,
-      "blitz_points": 345,
+      "rapid_points": 125,
+      "blitz_points": 9,
       "bullet_points": 0
     },
     {
-      "username": "mu8860",
-      "points": 362,
-      "wins": 33,
-      "draws": 7,
-      "games_counted": 58,
+      "username": "simp1234563",
+      "points": 120,
+      "wins": 7,
+      "draws": 3,
+      "games_counted": 25,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/357856349.d805a2e5.200x200o.96cdb058fc2e.png",
       "rapid": {
-        "points": 110,
+        "points": 120,
         "wins": 7,
-        "draws": 1
+        "draws": 3
       },
       "blitz": {
-        "points": 252,
-        "wins": 26,
-        "draws": 6
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 110,
-      "blitz_points": 252,
+      "rapid_points": 120,
+      "blitz_points": 0,
       "bullet_points": 0
     },
     {
-      "username": "trimitziosp7",
-      "points": 295,
-      "wins": 53,
-      "draws": 8,
-      "games_counted": 122,
-      "games_skipped_opponent_cap": 20,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/36399258.7834e2ed.200x200o.ff7e27610f93.jpg",
+      "username": "taiwaneseturtlerepublic",
+      "points": 115,
+      "wins": 7,
+      "draws": 2,
+      "games_counted": 13,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/474956600.e6747697.200x200o.ff9bce528627.jpg",
       "rapid": {
-        "points": 75,
-        "wins": 5,
-        "draws": 0
+        "points": 115,
+        "wins": 7,
+        "draws": 2
       },
       "blitz": {
-        "points": 102,
-        "wins": 10,
-        "draws": 4
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
       "bullet": {
-        "points": 118,
-        "wins": 38,
-        "draws": 4
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
-      "rapid_points": 75,
-      "blitz_points": 102,
-      "bullet_points": 118
+      "rapid_points": 115,
+      "blitz_points": 0,
+      "bullet_points": 0
     }
   ]
 }

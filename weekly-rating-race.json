@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-14T02:01:43.107Z",
+  "updatedAt": "2026-12-14T05:04:27.447Z",
   "weekStartedAt": "2026-12-13T00:00:00.000Z",
   "weekEndsAt": "2026-12-20T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 1049,
-  "failedMembers": 13,
-  "eligibleMembers": 791,
+  "checkedMembers": 1046,
+  "failedMembers": 16,
+  "eligibleMembers": 792,
   "players": [
     {
       "username": "pikachess2007",
@@ -41,19 +41,19 @@
       "bulletCurrentRating": 202
     },
     {
-      "username": "bird_witty",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/494673211.1979f710.200x200o.057911d90984.jpg",
-      "profileUrl": "https://www.chess.com/member/bird_witty",
-      "totalChange": 95,
-      "rapidChange": 1,
-      "blitzChange": 0,
-      "bulletChange": 94,
-      "rapidStartRating": 1047,
-      "blitzStartRating": 373,
-      "bulletStartRating": 537,
-      "rapidCurrentRating": 1048,
-      "blitzCurrentRating": 373,
-      "bulletCurrentRating": 631
+      "username": "gavrielozzie",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/512322421.89b01870.200x200o.9d4381120075.png",
+      "profileUrl": "https://www.chess.com/member/GavrielOzzie",
+      "totalChange": 92,
+      "rapidChange": 2,
+      "blitzChange": 56,
+      "bulletChange": 34,
+      "rapidStartRating": 976,
+      "blitzStartRating": 639,
+      "bulletStartRating": 760,
+      "rapidCurrentRating": 978,
+      "blitzCurrentRating": 695,
+      "bulletCurrentRating": 794
     },
     {
       "username": "dretal",
@@ -131,6 +131,21 @@
       "bulletCurrentRating": 2451
     },
     {
+      "username": "hinata_2012-2012",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/570008268.46a62259.200x200o.0f186297cd61.png",
+      "profileUrl": "https://www.chess.com/member/Hinata_2012-2012",
+      "totalChange": 63,
+      "rapidChange": 8,
+      "blitzChange": 0,
+      "bulletChange": 55,
+      "rapidStartRating": 652,
+      "blitzStartRating": 444,
+      "bulletStartRating": 626,
+      "rapidCurrentRating": 660,
+      "blitzCurrentRating": 444,
+      "bulletCurrentRating": 681
+    },
+    {
       "username": "ken_laneki",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/514143407.93164335.200x200o.490576f8b9c8.jpg",
       "profileUrl": "https://www.chess.com/member/Ken_laneki",
@@ -144,21 +159,6 @@
       "rapidCurrentRating": null,
       "blitzCurrentRating": 1106,
       "bulletCurrentRating": 1401
-    },
-    {
-      "username": "kuramaball",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/501538355.c48488d9.200x200o.e4a22ab42723.jpg",
-      "profileUrl": "https://www.chess.com/member/Kuramaball",
-      "totalChange": 60,
-      "rapidChange": 0,
-      "blitzChange": 60,
-      "bulletChange": 0,
-      "rapidStartRating": 1061,
-      "blitzStartRating": 706,
-      "bulletStartRating": 332,
-      "rapidCurrentRating": 1061,
-      "blitzCurrentRating": 766,
-      "bulletCurrentRating": 332
     }
   ]
 }

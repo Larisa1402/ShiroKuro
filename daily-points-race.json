@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T16:56:37.375Z",
+  "generated_at": "2026-12-14T19:43:43.935Z",
   "window_start": "2026-12-14T00:00:00.000Z",
-  "window_end": "2026-12-14T16:56:03.254Z",
-  "total_members_checked": 1062,
+  "window_end": "2026-12-14T19:43:04.244Z",
+  "total_members_checked": 1063,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,11 +36,11 @@
   "players": [
     {
       "username": "penguinchocolate",
-      "points": 310,
-      "wins": 42,
-      "draws": 2,
-      "games_counted": 59,
-      "games_skipped_opponent_cap": 0,
+      "points": 598,
+      "wins": 77,
+      "draws": 5,
+      "games_counted": 117,
+      "games_skipped_opponent_cap": 4,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.24f4c858.200x200o.814a86edc9ef.png",
       "rapid": {
         "points": 30,
@@ -48,18 +48,18 @@
         "draws": 0
       },
       "blitz": {
-        "points": 237,
-        "wins": 26,
+        "points": 507,
+        "wins": 56,
         "draws": 1
       },
       "bullet": {
-        "points": 43,
-        "wins": 14,
-        "draws": 1
+        "points": 61,
+        "wins": 19,
+        "draws": 4
       },
       "rapid_points": 30,
-      "blitz_points": 237,
-      "bullet_points": 43
+      "blitz_points": 507,
+      "bullet_points": 61
     },
     {
       "username": "destroyernur",
@@ -89,31 +89,31 @@
       "bullet_points": 0
     },
     {
-      "username": "adiplays123",
-      "points": 188,
-      "wins": 28,
-      "draws": 2,
-      "games_counted": 59,
+      "username": "hinata_2012-2012",
+      "points": 193,
+      "wins": 42,
+      "draws": 7,
+      "games_counted": 80,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/570008268.46a62259.200x200o.0f186297cd61.png",
       "rapid": {
-        "points": 80,
-        "wins": 5,
-        "draws": 1
+        "points": 75,
+        "wins": 4,
+        "draws": 3
       },
       "blitz": {
-        "points": 57,
-        "wins": 6,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 51,
-        "wins": 17,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
-      "rapid_points": 80,
-      "blitz_points": 57,
-      "bullet_points": 51
+      "bullet": {
+        "points": 118,
+        "wins": 38,
+        "draws": 4
+      },
+      "rapid_points": 75,
+      "blitz_points": 0,
+      "bullet_points": 118
     }
   ]
 }

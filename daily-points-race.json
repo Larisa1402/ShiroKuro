@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T11:14:47.485Z",
+  "generated_at": "2026-12-14T14:13:18.178Z",
   "window_start": "2026-12-14T00:00:00.000Z",
-  "window_end": "2026-12-14T11:14:08.182Z",
-  "total_members_checked": 1062,
+  "window_end": "2026-12-14T14:12:41.038Z",
+  "total_members_checked": 1060,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,38 +35,38 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "simp1234563",
-      "points": 135,
-      "wins": 8,
-      "draws": 3,
-      "games_counted": 26,
+      "username": "adiplays123",
+      "points": 188,
+      "wins": 28,
+      "draws": 2,
+      "games_counted": 59,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/357856349.d805a2e5.200x200o.96cdb058fc2e.png",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
-        "points": 135,
-        "wins": 8,
-        "draws": 3
+        "points": 80,
+        "wins": 5,
+        "draws": 1
       },
       "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 57,
+        "wins": 6,
+        "draws": 1
       },
       "bullet": {
-        "points": 0,
-        "wins": 0,
+        "points": 51,
+        "wins": 17,
         "draws": 0
       },
-      "rapid_points": 135,
-      "blitz_points": 0,
-      "bullet_points": 0
+      "rapid_points": 80,
+      "blitz_points": 57,
+      "bullet_points": 51
     },
     {
       "username": "destroyernur",
-      "points": 134,
-      "wins": 9,
+      "points": 170,
+      "wins": 13,
       "draws": 1,
-      "games_counted": 18,
+      "games_counted": 27,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/632457808.beb43504.200x200o.1341d0d44f07.png",
       "rapid": {
@@ -75,8 +75,8 @@
         "draws": 1
       },
       "blitz": {
-        "points": 9,
-        "wins": 1,
+        "points": 45,
+        "wins": 5,
         "draws": 0
       },
       "bullet": {
@@ -85,34 +85,34 @@
         "draws": 0
       },
       "rapid_points": 125,
-      "blitz_points": 9,
+      "blitz_points": 45,
       "bullet_points": 0
     },
     {
-      "username": "ahmdsaid111",
-      "points": 132,
-      "wins": 14,
+      "username": "taiwaneseturtlerepublic",
+      "points": 160,
+      "wins": 10,
       "draws": 2,
-      "games_counted": 34,
+      "games_counted": 17,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/29310220.c3b201bf.200x200o.2ec018e1a5cd.gif",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/474956600.e6747697.200x200o.ff9bce528627.jpg",
       "rapid": {
+        "points": 160,
+        "wins": 10,
+        "draws": 2
+      },
+      "blitz": {
         "points": 0,
         "wins": 0,
         "draws": 0
-      },
-      "blitz": {
-        "points": 132,
-        "wins": 14,
-        "draws": 2
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 0,
-      "blitz_points": 132,
+      "rapid_points": 160,
+      "blitz_points": 0,
       "bullet_points": 0
     }
   ]

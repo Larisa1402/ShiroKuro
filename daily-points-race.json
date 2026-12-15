@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T08:19:09.817Z",
+  "generated_at": "2026-12-15T10:59:09.580Z",
   "window_start": "2026-12-15T00:00:00.000Z",
-  "window_end": "2026-12-15T08:18:28.654Z",
-  "total_members_checked": 1063,
+  "window_end": "2026-12-15T10:58:29.164Z",
+  "total_members_checked": 1064,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "seswww",
-      "points": 228,
-      "wins": 27,
+      "points": 249,
+      "wins": 30,
       "draws": 3,
-      "games_counted": 55,
+      "games_counted": 65,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
@@ -48,31 +48,31 @@
         "draws": 0
       },
       "blitz": {
-        "points": 198,
-        "wins": 21,
+        "points": 216,
+        "wins": 23,
         "draws": 3
       },
       "bullet": {
-        "points": 15,
-        "wins": 5,
+        "points": 18,
+        "wins": 6,
         "draws": 0
       },
       "rapid_points": 15,
-      "blitz_points": 198,
-      "bullet_points": 15
+      "blitz_points": 216,
+      "bullet_points": 18
     },
     {
       "username": "aadiptasaha_t20",
-      "points": 175,
-      "wins": 11,
-      "draws": 2,
-      "games_counted": 26,
+      "points": 240,
+      "wins": 15,
+      "draws": 3,
+      "games_counted": 35,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/625016390.89be1f21.200x200o.03c6bf5037cb.jpg",
       "rapid": {
-        "points": 175,
-        "wins": 11,
-        "draws": 2
+        "points": 240,
+        "wins": 15,
+        "draws": 3
       },
       "blitz": {
         "points": 0,
@@ -84,26 +84,26 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 175,
+      "rapid_points": 240,
       "blitz_points": 0,
       "bullet_points": 0
     },
     {
-      "username": "kdi7340",
-      "points": 102,
-      "wins": 8,
+      "username": "demented_destruction",
+      "points": 210,
+      "wins": 14,
       "draws": 0,
-      "games_counted": 13,
+      "games_counted": 28,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/455547300.0e1e7094.200x200o.27a345bb4742.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/458610094.fe9adbad.200x200o.ff270c3e6bd5.jpg",
       "rapid": {
-        "points": 75,
-        "wins": 5,
+        "points": 210,
+        "wins": 14,
         "draws": 0
       },
       "blitz": {
-        "points": 27,
-        "wins": 3,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "bullet": {
@@ -111,8 +111,8 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 75,
-      "blitz_points": 27,
+      "rapid_points": 210,
+      "blitz_points": 0,
       "bullet_points": 0
     }
   ]

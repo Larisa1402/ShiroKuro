@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-17T09:58:07.620Z",
+  "updatedAt": "2026-12-17T17:56:43.477Z",
   "weekStartedAt": "2026-12-13T00:00:00.000Z",
   "weekEndsAt": "2026-12-20T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 1068,
-  "failedMembers": 2,
+  "checkedMembers": 1060,
+  "failedMembers": 10,
   "eligibleMembers": 799,
   "players": [
     {
@@ -41,34 +41,19 @@
       "bulletCurrentRating": 1727
     },
     {
-      "username": "zz_omc-khai-pham-no1_zz",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
-      "profileUrl": "https://www.chess.com/member/zz_OMC-Khai-Pham-No1_zz",
-      "totalChange": 208,
-      "rapidChange": 0,
-      "blitzChange": 22,
-      "bulletChange": 186,
-      "rapidStartRating": 2500,
-      "blitzStartRating": 2327,
-      "bulletStartRating": 2120,
-      "rapidCurrentRating": 2500,
-      "blitzCurrentRating": 2349,
-      "bulletCurrentRating": 2306
-    },
-    {
       "username": "hiyoulittle",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/374985519.8a134427.200x200o.1755afd8147b.png",
       "profileUrl": "https://www.chess.com/member/hiyoulittle",
-      "totalChange": 198,
+      "totalChange": 207,
       "rapidChange": 0,
       "blitzChange": 14,
-      "bulletChange": 184,
+      "bulletChange": 193,
       "rapidStartRating": 1009,
       "blitzStartRating": 963,
       "bulletStartRating": 920,
       "rapidCurrentRating": 1009,
       "blitzCurrentRating": 977,
-      "bulletCurrentRating": 1104
+      "bulletCurrentRating": 1113
     },
     {
       "username": "hinata_2012-2012",
@@ -116,6 +101,21 @@
       "bulletCurrentRating": null
     },
     {
+      "username": "zz_omc-khai-pham-no1_zz",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
+      "profileUrl": "https://www.chess.com/member/zz_OMC-Khai-Pham-No1_zz",
+      "totalChange": 133,
+      "rapidChange": 0,
+      "blitzChange": -53,
+      "bulletChange": 186,
+      "rapidStartRating": 2500,
+      "blitzStartRating": 2327,
+      "bulletStartRating": 2120,
+      "rapidCurrentRating": 2500,
+      "blitzCurrentRating": 2274,
+      "bulletCurrentRating": 2306
+    },
+    {
       "username": "filsl_k",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/379175041.83042925.200x200o.23143fede2bf.jpg",
       "profileUrl": "https://www.chess.com/member/Filsl_k",
@@ -131,34 +131,34 @@
       "bulletCurrentRating": 2461
     },
     {
+      "username": "jessicaslidale",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/146045165.42c16352.200x200o.52fcd24cba33.jpg",
+      "profileUrl": "https://www.chess.com/member/JessicaSlidale",
+      "totalChange": 120,
+      "rapidChange": 0,
+      "blitzChange": 54,
+      "bulletChange": 66,
+      "rapidStartRating": 2154,
+      "blitzStartRating": 2074,
+      "bulletStartRating": 2024,
+      "rapidCurrentRating": 2154,
+      "blitzCurrentRating": 2128,
+      "bulletCurrentRating": 2090
+    },
+    {
       "username": "alone_kirthi",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/523198185.8cb7e0ca.200x200o.c23e14732609.jpg",
       "profileUrl": "https://www.chess.com/member/ALONE_KIRTHI",
-      "totalChange": 122,
-      "rapidChange": 122,
+      "totalChange": 106,
+      "rapidChange": 106,
       "blitzChange": null,
       "bulletChange": 0,
       "rapidStartRating": 369,
       "blitzStartRating": null,
       "bulletStartRating": 196,
-      "rapidCurrentRating": 491,
+      "rapidCurrentRating": 475,
       "blitzCurrentRating": null,
       "bulletCurrentRating": 196
-    },
-    {
-      "username": "gavrielozzie",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/512322421.89b01870.200x200o.9d4381120075.png",
-      "profileUrl": "https://www.chess.com/member/GavrielOzzie",
-      "totalChange": 108,
-      "rapidChange": 2,
-      "blitzChange": 63,
-      "bulletChange": 43,
-      "rapidStartRating": 976,
-      "blitzStartRating": 639,
-      "bulletStartRating": 760,
-      "rapidCurrentRating": 978,
-      "blitzCurrentRating": 702,
-      "bulletCurrentRating": 803
     }
   ]
 }

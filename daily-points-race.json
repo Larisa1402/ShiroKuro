@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:18:52.570Z",
+  "generated_at": "2026-12-17T20:01:29.677Z",
   "window_start": "2026-12-17T00:00:00.000Z",
-  "window_end": "2026-12-17T13:18:13.072Z",
+  "window_end": "2026-12-17T19:46:49.481Z",
   "total_members_checked": 1070,
   "scoring": {
     "rapid": {
@@ -35,38 +35,11 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "penguinchocolate",
-      "points": 273,
-      "wins": 35,
-      "draws": 0,
-      "games_counted": 41,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.24f4c858.200x200o.814a86edc9ef.png",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 252,
-        "wins": 28,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 21,
-        "wins": 7,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 252,
-      "bullet_points": 21
-    },
-    {
       "username": "adiplays123",
-      "points": 232,
-      "wins": 30,
-      "draws": 2,
-      "games_counted": 67,
+      "points": 445,
+      "wins": 98,
+      "draws": 11,
+      "games_counted": 221,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
@@ -80,13 +53,40 @@
         "draws": 0
       },
       "bullet": {
-        "points": 57,
-        "wins": 19,
-        "draws": 0
+        "points": 270,
+        "wins": 87,
+        "draws": 9
       },
       "rapid_points": 175,
       "blitz_points": 0,
-      "bullet_points": 57
+      "bullet_points": 270
+    },
+    {
+      "username": "penguinchocolate",
+      "points": 312,
+      "wins": 44,
+      "draws": 0,
+      "games_counted": 58,
+      "games_skipped_opponent_cap": 3,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.24f4c858.200x200o.814a86edc9ef.png",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 270,
+        "wins": 30,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 42,
+        "wins": 14,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 270,
+      "bullet_points": 42
     },
     {
       "username": "ayman_fighter64",

@@ -2,13 +2,13 @@
   "ready": true,
   "status": "ready",
   "club": "shirokuro",
-  "mode": "winner",
-  "title": "Yesterday's Champion",
-  "date": "2026-12-17",
-  "generated_at": "2026-12-18T00:43:02.563Z",
-  "window_start": "2026-12-17T00:00:00.000Z",
-  "window_end": "2026-12-18T00:00:00.000Z",
-  "total_members_checked": 1070,
+  "mode": "race",
+  "title": "Today's Points Race",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T19:49:20.532Z",
+  "window_start": "2026-12-18T00:00:00.000Z",
+  "window_end": "2026-12-18T19:48:40.539Z",
+  "total_members_checked": 1071,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -32,88 +32,88 @@
     "minimum_half_moves": 10,
     "maximum_games_per_opponent": 15
   },
-  "note": "Final podium is shown until 06:00 UTC.",
+  "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "adiplays123",
-      "points": 551,
-      "wins": 133,
-      "draws": 12,
-      "games_counted": 282,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
-      "rapid": {
-        "points": 175,
-        "wins": 11,
-        "draws": 2
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 376,
-        "wins": 122,
-        "draws": 10
-      },
-      "rapid_points": 175,
-      "blitz_points": 0,
-      "bullet_points": 376
-    },
-    {
-      "username": "ayman_fighter64",
-      "points": 480,
-      "wins": 52,
-      "draws": 4,
-      "games_counted": 91,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/633471936.a42f8788.200x200o.a5f0484c0e8e.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 480,
-        "wins": 52,
-        "draws": 4
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 480,
-      "bullet_points": 0
-    },
-    {
       "username": "penguinchocolate",
-      "points": 447,
-      "wins": 65,
-      "draws": 0,
-      "games_counted": 89,
-      "games_skipped_opponent_cap": 3,
+      "points": 534,
+      "wins": 77,
+      "draws": 3,
+      "games_counted": 86,
+      "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.24f4c858.200x200o.814a86edc9ef.png",
       "rapid": {
+        "points": 15,
+        "wins": 1,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 432,
+        "wins": 48,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 87,
+        "wins": 28,
+        "draws": 3
+      },
+      "rapid_points": 15,
+      "blitz_points": 432,
+      "bullet_points": 87
+    },
+    {
+      "username": "vel0city_chess",
+      "points": 309,
+      "wins": 100,
+      "draws": 9,
+      "games_counted": 193,
+      "games_skipped_opponent_cap": 2,
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 378,
-        "wins": 42,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "bullet": {
-        "points": 69,
-        "wins": 23,
+        "points": 309,
+        "wins": 100,
+        "draws": 9
+      },
+      "rapid_points": 0,
+      "blitz_points": 0,
+      "bullet_points": 309
+    },
+    {
+      "username": "sanyalchess1996",
+      "points": 303,
+      "wins": 63,
+      "draws": 0,
+      "games_counted": 66,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/307956995.f40a1cd1.200x200o.d0bc4fd14678.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 171,
+        "wins": 19,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 132,
+        "wins": 44,
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 378,
-      "bullet_points": 69
+      "blitz_points": 171,
+      "bullet_points": 132
     }
   ]
 }

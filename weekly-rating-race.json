@@ -1,28 +1,28 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-19T09:20:11.207Z",
+  "updatedAt": "2026-12-19T17:09:37.088Z",
   "weekStartedAt": "2026-12-13T00:00:00.000Z",
   "weekEndsAt": "2026-12-20T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 1067,
-  "failedMembers": 4,
+  "checkedMembers": 1068,
+  "failedMembers": 3,
   "eligibleMembers": 801,
   "players": [
     {
       "username": "pikachess2007",
       "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
       "profileUrl": "https://www.chess.com/member/Pikachess2007",
-      "totalChange": 313,
+      "totalChange": 312,
       "rapidChange": null,
-      "blitzChange": 241,
+      "blitzChange": 240,
       "bulletChange": 72,
       "rapidStartRating": null,
       "blitzStartRating": 2062,
       "bulletStartRating": 2231,
       "rapidCurrentRating": null,
-      "blitzCurrentRating": 2303,
+      "blitzCurrentRating": 2302,
       "bulletCurrentRating": 2303
     },
     {
@@ -41,6 +41,21 @@
       "bulletCurrentRating": 704
     },
     {
+      "username": "hiyoulittle",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/374985519.8a134427.200x200o.1755afd8147b.png",
+      "profileUrl": "https://www.chess.com/member/hiyoulittle",
+      "totalChange": 223,
+      "rapidChange": 1,
+      "blitzChange": 7,
+      "bulletChange": 215,
+      "rapidStartRating": 1009,
+      "blitzStartRating": 963,
+      "bulletStartRating": 920,
+      "rapidCurrentRating": 1010,
+      "blitzCurrentRating": 970,
+      "bulletCurrentRating": 1135
+    },
+    {
       "username": "cutewithoutthe-e",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/186762465.b1bd1875.200x200o.fce5243017e5.png",
       "profileUrl": "https://www.chess.com/member/CuteWithoutThe-E",
@@ -56,19 +71,19 @@
       "bulletCurrentRating": 1727
     },
     {
-      "username": "hiyoulittle",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/374985519.8a134427.200x200o.1755afd8147b.png",
-      "profileUrl": "https://www.chess.com/member/hiyoulittle",
-      "totalChange": 206,
-      "rapidChange": 0,
-      "blitzChange": 7,
-      "bulletChange": 199,
-      "rapidStartRating": 1009,
-      "blitzStartRating": 963,
-      "bulletStartRating": 920,
-      "rapidCurrentRating": 1009,
-      "blitzCurrentRating": 970,
-      "bulletCurrentRating": 1119
+      "username": "magnusgoat8",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/572185446.7ae3852c.200x200o.a12eb502b85f.jpg",
+      "profileUrl": "https://www.chess.com/member/magnusgoat8",
+      "totalChange": 203,
+      "rapidChange": 1,
+      "blitzChange": 0,
+      "bulletChange": 202,
+      "rapidStartRating": 691,
+      "blitzStartRating": 687,
+      "bulletStartRating": 922,
+      "rapidCurrentRating": 692,
+      "blitzCurrentRating": 687,
+      "bulletCurrentRating": 1124
     },
     {
       "username": "ultimatid_10",
@@ -86,19 +101,34 @@
       "bulletCurrentRating": null
     },
     {
-      "username": "magnusgoat8",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/572185446.7ae3852c.200x200o.a12eb502b85f.jpg",
-      "profileUrl": "https://www.chess.com/member/magnusgoat8",
+      "username": "myself_dodge",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/495219739.29de5ed9.200x200o.f031a220a69f.png",
+      "profileUrl": "https://www.chess.com/member/myself_dodge",
+      "totalChange": 199,
+      "rapidChange": 61,
+      "blitzChange": 35,
+      "bulletChange": 103,
+      "rapidStartRating": 1225,
+      "blitzStartRating": 1229,
+      "bulletStartRating": 1198,
+      "rapidCurrentRating": 1286,
+      "blitzCurrentRating": 1264,
+      "bulletCurrentRating": 1301
+    },
+    {
+      "username": "alone_kirthi",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/523198185.8cb7e0ca.200x200o.c23e14732609.jpg",
+      "profileUrl": "https://www.chess.com/member/ALONE_KIRTHI",
       "totalChange": 186,
-      "rapidChange": 1,
-      "blitzChange": 0,
-      "bulletChange": 185,
-      "rapidStartRating": 691,
-      "blitzStartRating": 687,
-      "bulletStartRating": 922,
-      "rapidCurrentRating": 692,
-      "blitzCurrentRating": 687,
-      "bulletCurrentRating": 1107
+      "rapidChange": 186,
+      "blitzChange": null,
+      "bulletChange": 0,
+      "rapidStartRating": 369,
+      "blitzStartRating": null,
+      "bulletStartRating": 196,
+      "rapidCurrentRating": 555,
+      "blitzCurrentRating": null,
+      "bulletCurrentRating": 196
     },
     {
       "username": "rhovar",
@@ -129,36 +159,6 @@
       "rapidCurrentRating": 1871,
       "blitzCurrentRating": 1882,
       "bulletCurrentRating": 1840
-    },
-    {
-      "username": "kdi7340",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/455547300.0e1e7094.200x200o.27a345bb4742.jpg",
-      "profileUrl": "https://www.chess.com/member/kdi7340",
-      "totalChange": 141,
-      "rapidChange": 46,
-      "blitzChange": 102,
-      "bulletChange": -7,
-      "rapidStartRating": 1114,
-      "blitzStartRating": 706,
-      "bulletStartRating": 659,
-      "rapidCurrentRating": 1160,
-      "blitzCurrentRating": 808,
-      "bulletCurrentRating": 652
-    },
-    {
-      "username": "myself_dodge",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/495219739.29de5ed9.200x200o.f031a220a69f.png",
-      "profileUrl": "https://www.chess.com/member/myself_dodge",
-      "totalChange": 140,
-      "rapidChange": 61,
-      "blitzChange": 27,
-      "bulletChange": 52,
-      "rapidStartRating": 1225,
-      "blitzStartRating": 1229,
-      "bulletStartRating": 1198,
-      "rapidCurrentRating": 1286,
-      "blitzCurrentRating": 1256,
-      "bulletCurrentRating": 1250
     }
   ]
 }

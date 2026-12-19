@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T19:10:10.765Z",
+  "generated_at": "2026-12-19T23:55:18.212Z",
   "window_start": "2026-12-19T00:00:00.000Z",
-  "window_end": "2026-12-19T19:08:24.982Z",
-  "total_members_checked": 1070,
+  "window_end": "2026-12-19T23:54:22.714Z",
+  "total_members_checked": 1071,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -34,6 +34,33 @@
   },
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
+    {
+      "username": "mattisan2011",
+      "points": 403,
+      "wins": 128,
+      "draws": 19,
+      "games_counted": 259,
+      "games_skipped_opponent_cap": 33,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 403,
+        "wins": 128,
+        "draws": 19
+      },
+      "rapid_points": 0,
+      "blitz_points": 0,
+      "bullet_points": 403
+    },
     {
       "username": "penguinchocolate",
       "points": 381,
@@ -62,58 +89,31 @@
       "bullet_points": 54
     },
     {
-      "username": "adiplays123",
-      "points": 316,
-      "wins": 27,
-      "draws": 9,
-      "games_counted": 54,
+      "username": "colinkatoa",
+      "points": 321,
+      "wins": 34,
+      "draws": 5,
+      "games_counted": 95,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/495458459.788c60a5.200x200o.1ff2704f08b4.png",
       "rapid": {
-        "points": 150,
-        "wins": 9,
-        "draws": 3
-      },
-      "blitz": {
-        "points": 159,
-        "wins": 16,
-        "draws": 5
-      },
-      "bullet": {
-        "points": 7,
-        "wins": 2,
-        "draws": 1
-      },
-      "rapid_points": 150,
-      "blitz_points": 159,
-      "bullet_points": 7
-    },
-    {
-      "username": "aadiptasaha_t20",
-      "points": 304,
-      "wins": 35,
-      "draws": 3,
-      "games_counted": 70,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/625016390.a53acbc4.200x200o.d837cb2b454b.jpg",
-      "rapid": {
-        "points": 245,
-        "wins": 16,
-        "draws": 1
-      },
-      "blitz": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "bullet": {
-        "points": 59,
-        "wins": 19,
-        "draws": 2
+      "blitz": {
+        "points": 321,
+        "wins": 34,
+        "draws": 5
       },
-      "rapid_points": 245,
-      "blitz_points": 0,
-      "bullet_points": 59
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 321,
+      "bullet_points": 0
     }
   ]
 }

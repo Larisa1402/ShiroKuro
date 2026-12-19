@@ -4,10 +4,10 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T19:49:20.532Z",
-  "window_start": "2026-12-18T00:00:00.000Z",
-  "window_end": "2026-12-18T19:48:40.539Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:23:25.066Z",
+  "window_start": "2026-12-19T00:00:00.000Z",
+  "window_end": "2026-12-19T12:22:39.526Z",
   "total_members_checked": 1071,
   "scoring": {
     "rapid": {
@@ -36,84 +36,84 @@
   "players": [
     {
       "username": "penguinchocolate",
-      "points": 534,
-      "wins": 77,
-      "draws": 3,
-      "games_counted": 86,
-      "games_skipped_opponent_cap": 0,
+      "points": 372,
+      "wins": 51,
+      "draws": 1,
+      "games_counted": 63,
+      "games_skipped_opponent_cap": 6,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.24f4c858.200x200o.814a86edc9ef.png",
       "rapid": {
-        "points": 15,
-        "wins": 1,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 432,
-        "wins": 48,
-        "draws": 0
+        "points": 327,
+        "wins": 36,
+        "draws": 1
       },
       "bullet": {
-        "points": 87,
-        "wins": 28,
+        "points": 45,
+        "wins": 15,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 327,
+      "bullet_points": 45
+    },
+    {
+      "username": "adiplays123",
+      "points": 292,
+      "wins": 25,
+      "draws": 9,
+      "games_counted": 51,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
+      "rapid": {
+        "points": 135,
+        "wins": 8,
         "draws": 3
       },
-      "rapid_points": 15,
-      "blitz_points": 432,
-      "bullet_points": 87
-    },
-    {
-      "username": "vel0city_chess",
-      "points": 309,
-      "wins": 100,
-      "draws": 9,
-      "games_counted": 193,
-      "games_skipped_opponent_cap": 2,
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
       "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 150,
+        "wins": 15,
+        "draws": 5
       },
       "bullet": {
-        "points": 309,
-        "wins": 100,
-        "draws": 9
+        "points": 7,
+        "wins": 2,
+        "draws": 1
       },
-      "rapid_points": 0,
-      "blitz_points": 0,
-      "bullet_points": 309
+      "rapid_points": 135,
+      "blitz_points": 150,
+      "bullet_points": 7
     },
     {
-      "username": "sanyalchess1996",
-      "points": 303,
-      "wins": 63,
-      "draws": 0,
-      "games_counted": 66,
+      "username": "aadiptasaha_t20",
+      "points": 184,
+      "wins": 27,
+      "draws": 3,
+      "games_counted": 58,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/307956995.f40a1cd1.200x200o.d0bc4fd14678.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/625016390.a53acbc4.200x200o.d837cb2b454b.jpg",
       "rapid": {
+        "points": 125,
+        "wins": 8,
+        "draws": 1
+      },
+      "blitz": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "blitz": {
-        "points": 171,
-        "wins": 19,
-        "draws": 0
-      },
       "bullet": {
-        "points": 132,
-        "wins": 44,
-        "draws": 0
+        "points": 59,
+        "wins": 19,
+        "draws": 2
       },
-      "rapid_points": 0,
-      "blitz_points": 171,
-      "bullet_points": 132
+      "rapid_points": 125,
+      "blitz_points": 0,
+      "bullet_points": 59
     }
   ]
 }

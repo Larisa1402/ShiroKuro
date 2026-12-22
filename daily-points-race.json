@@ -2,13 +2,13 @@
   "ready": true,
   "status": "ready",
   "club": "shirokuro",
-  "mode": "race",
-  "title": "Today's Points Race",
+  "mode": "winner",
+  "title": "Yesterday's Champion",
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T15:38:19.978Z",
+  "generated_at": "2026-12-22T00:44:52.698Z",
   "window_start": "2026-12-21T00:00:00.000Z",
-  "window_end": "2026-12-21T15:37:46.021Z",
-  "total_members_checked": 1073,
+  "window_end": "2026-12-22T00:00:00.000Z",
+  "total_members_checked": 1076,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -32,19 +32,19 @@
     "minimum_half_moves": 10,
     "maximum_games_per_opponent": 15
   },
-  "note": "Live race updates every 3 hours after 06:00 UTC.",
+  "note": "Final podium is shown until 06:00 UTC.",
   "players": [
     {
-      "username": "vel0city_chess",
-      "points": 285,
-      "wins": 90,
-      "draws": 15,
-      "games_counted": 191,
-      "games_skipped_opponent_cap": 1,
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "username": "shadow_forest01",
+      "points": 457,
+      "wins": 130,
+      "draws": 19,
+      "games_counted": 237,
+      "games_skipped_opponent_cap": 17,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 60,
+        "wins": 4,
         "draws": 0
       },
       "blitz": {
@@ -53,31 +53,31 @@
         "draws": 0
       },
       "bullet": {
-        "points": 285,
-        "wins": 90,
-        "draws": 15
+        "points": 397,
+        "wins": 126,
+        "draws": 19
       },
-      "rapid_points": 0,
+      "rapid_points": 60,
       "blitz_points": 0,
-      "bullet_points": 285
+      "bullet_points": 397
     },
     {
-      "username": "zz_omc-khai-pham-no1_zz",
-      "points": 243,
-      "wins": 26,
-      "draws": 3,
-      "games_counted": 52,
+      "username": "nazzist-g",
+      "points": 411,
+      "wins": 44,
+      "draws": 5,
+      "games_counted": 97,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/658380282.7a03a181.200x200o.e864fa60a09c.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 243,
-        "wins": 26,
-        "draws": 3
+        "points": 411,
+        "wins": 44,
+        "draws": 5
       },
       "bullet": {
         "points": 0,
@@ -85,35 +85,35 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 243,
+      "blitz_points": 411,
       "bullet_points": 0
     },
     {
-      "username": "errandss",
-      "points": 217,
-      "wins": 33,
-      "draws": 2,
-      "games_counted": 51,
+      "username": "adiplays123",
+      "points": 388,
+      "wins": 53,
+      "draws": 5,
+      "games_counted": 104,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/649241972.5c46851d.200x200o.43a4554a3d03.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
-        "points": 45,
-        "wins": 3,
-        "draws": 0
+        "points": 190,
+        "wins": 12,
+        "draws": 2
       },
       "blitz": {
-        "points": 120,
-        "wins": 13,
-        "draws": 1
+        "points": 108,
+        "wins": 12,
+        "draws": 0
       },
       "bullet": {
-        "points": 52,
-        "wins": 17,
-        "draws": 1
+        "points": 90,
+        "wins": 29,
+        "draws": 3
       },
-      "rapid_points": 45,
-      "blitz_points": 120,
-      "bullet_points": 52
+      "rapid_points": 190,
+      "blitz_points": 108,
+      "bullet_points": 90
     }
   ]
 }

@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:14:22.966Z",
+  "generated_at": "2026-12-22T20:53:25.263Z",
   "window_start": "2026-12-22T00:00:00.000Z",
-  "window_end": "2026-12-22T14:13:20.949Z",
+  "window_end": "2026-12-22T20:52:48.335Z",
   "total_members_checked": 1078,
   "scoring": {
     "rapid": {
@@ -35,11 +35,38 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
+      "username": "mattisan2011",
+      "points": 373,
+      "wins": 122,
+      "draws": 7,
+      "games_counted": 194,
+      "games_skipped_opponent_cap": 1,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 373,
+        "wins": 122,
+        "draws": 7
+      },
+      "rapid_points": 0,
+      "blitz_points": 0,
+      "bullet_points": 373
+    },
+    {
       "username": "vel0city_chess",
-      "points": 246,
-      "wins": 77,
+      "points": 360,
+      "wins": 97,
       "draws": 15,
-      "games_counted": 143,
+      "games_counted": 172,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
       "rapid": {
@@ -48,72 +75,45 @@
         "draws": 0
       },
       "blitz": {
-        "points": 0,
-        "wins": 0,
+        "points": 81,
+        "wins": 9,
         "draws": 0
       },
       "bullet": {
-        "points": 246,
-        "wins": 77,
+        "points": 279,
+        "wins": 88,
         "draws": 15
       },
       "rapid_points": 0,
-      "blitz_points": 0,
-      "bullet_points": 246
+      "blitz_points": 81,
+      "bullet_points": 279
     },
     {
-      "username": "ayman_fighter64",
-      "points": 240,
-      "wins": 28,
-      "draws": 0,
-      "games_counted": 59,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/633471936.a42f8788.200x200o.a5f0484c0e8e.jpg",
+      "username": "xxelproxx2nd",
+      "points": 318,
+      "wins": 80,
+      "draws": 10,
+      "games_counted": 126,
+      "games_skipped_opponent_cap": 38,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/395703051.2aafcdfe.200x200o.3baf4b56a131.jpg",
       "rapid": {
-        "points": 120,
-        "wins": 8,
+        "points": 15,
+        "wins": 1,
         "draws": 0
       },
       "blitz": {
-        "points": 90,
-        "wins": 10,
-        "draws": 0
+        "points": 84,
+        "wins": 9,
+        "draws": 1
       },
       "bullet": {
-        "points": 30,
-        "wins": 10,
-        "draws": 0
+        "points": 219,
+        "wins": 70,
+        "draws": 9
       },
-      "rapid_points": 120,
-      "blitz_points": 90,
-      "bullet_points": 30
-    },
-    {
-      "username": "kuramaball",
-      "points": 234,
-      "wins": 26,
-      "draws": 0,
-      "games_counted": 44,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/501538355.c48488d9.200x200o.e4a22ab42723.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 234,
-        "wins": 26,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 234,
-      "bullet_points": 0
+      "rapid_points": 15,
+      "blitz_points": 84,
+      "bullet_points": 219
     }
   ]
 }

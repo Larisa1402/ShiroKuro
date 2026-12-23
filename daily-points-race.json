@@ -2,13 +2,13 @@
   "ready": true,
   "status": "ready",
   "club": "shirokuro",
-  "mode": "winner",
-  "title": "Yesterday's Champion",
-  "date": "2026-12-22",
-  "generated_at": "2026-12-23T01:28:07.891Z",
-  "window_start": "2026-12-22T00:00:00.000Z",
-  "window_end": "2026-12-23T00:00:00.000Z",
-  "total_members_checked": 1078,
+  "mode": "race",
+  "title": "Today's Points Race",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T13:57:19.644Z",
+  "window_start": "2026-12-23T00:00:00.000Z",
+  "window_end": "2026-12-23T13:56:45.152Z",
+  "total_members_checked": 1080,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -32,88 +32,88 @@
     "minimum_half_moves": 10,
     "maximum_games_per_opponent": 15
   },
-  "note": "Final podium is shown until 06:00 UTC.",
+  "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "xxelproxx2nd",
-      "points": 454,
-      "wins": 122,
-      "draws": 16,
-      "games_counted": 188,
-      "games_skipped_opponent_cap": 58,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/395703051.2aafcdfe.200x200o.3baf4b56a131.jpg",
-      "rapid": {
-        "points": 20,
-        "wins": 1,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 84,
-        "wins": 9,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 350,
-        "wins": 112,
-        "draws": 14
-      },
-      "rapid_points": 20,
-      "blitz_points": 84,
-      "bullet_points": 350
-    },
-    {
-      "username": "mattisan2011",
-      "points": 448,
-      "wins": 146,
-      "draws": 10,
-      "games_counted": 239,
-      "games_skipped_opponent_cap": 1,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 448,
-        "wins": 146,
-        "draws": 10
-      },
-      "rapid_points": 0,
-      "blitz_points": 0,
-      "bullet_points": 448
-    },
-    {
-      "username": "milesmoraleslimitless2099",
-      "points": 361,
-      "wins": 38,
-      "draws": 5,
-      "games_counted": 84,
+      "username": "zz_omc-khai-pham-no1_zz",
+      "points": 318,
+      "wins": 34,
+      "draws": 4,
+      "games_counted": 59,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/521706867.ebb1e1e0.200x200o.554954744e15.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
       "rapid": {
-        "points": 30,
-        "wins": 2,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 327,
-        "wins": 35,
+        "points": 318,
+        "wins": 34,
         "draws": 4
       },
       "bullet": {
-        "points": 4,
-        "wins": 1,
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 318,
+      "bullet_points": 0
+    },
+    {
+      "username": "nazzist-g",
+      "points": 237,
+      "wins": 26,
+      "draws": 1,
+      "games_counted": 42,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/658380282.7a03a181.200x200o.e864fa60a09c.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 237,
+        "wins": 26,
         "draws": 1
       },
-      "rapid_points": 30,
-      "blitz_points": 327,
-      "bullet_points": 4
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 237,
+      "bullet_points": 0
+    },
+    {
+      "username": "cinnam0nr0ll42",
+      "points": 230,
+      "wins": 15,
+      "draws": 1,
+      "games_counted": 26,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/434921747.c02faffe.200x200o.8ee0ccf2c817.jpg",
+      "rapid": {
+        "points": 230,
+        "wins": 15,
+        "draws": 1
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 230,
+      "blitz_points": 0,
+      "bullet_points": 0
     }
   ]
 }

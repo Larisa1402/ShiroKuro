@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T13:57:19.644Z",
+  "generated_at": "2026-12-23T20:45:23.452Z",
   "window_start": "2026-12-23T00:00:00.000Z",
-  "window_end": "2026-12-23T13:56:45.152Z",
-  "total_members_checked": 1080,
+  "window_end": "2026-12-23T20:44:48.361Z",
+  "total_members_checked": 1081,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,38 +35,11 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "zz_omc-khai-pham-no1_zz",
-      "points": 318,
-      "wins": 34,
-      "draws": 4,
-      "games_counted": 59,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 318,
-        "wins": 34,
-        "draws": 4
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 318,
-      "bullet_points": 0
-    },
-    {
       "username": "nazzist-g",
-      "points": 237,
-      "wins": 26,
-      "draws": 1,
-      "games_counted": 42,
+      "points": 429,
+      "wins": 47,
+      "draws": 2,
+      "games_counted": 89,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/658380282.7a03a181.200x200o.e864fa60a09c.jpg",
       "rapid": {
@@ -75,9 +48,9 @@
         "draws": 0
       },
       "blitz": {
-        "points": 237,
-        "wins": 26,
-        "draws": 1
+        "points": 429,
+        "wins": 47,
+        "draws": 2
       },
       "bullet": {
         "points": 0,
@@ -85,34 +58,61 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 237,
+      "blitz_points": 429,
       "bullet_points": 0
     },
     {
-      "username": "cinnam0nr0ll42",
-      "points": 230,
-      "wins": 15,
-      "draws": 1,
-      "games_counted": 26,
+      "username": "adiplays123",
+      "points": 413,
+      "wins": 38,
+      "draws": 9,
+      "games_counted": 82,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/434921747.c02faffe.200x200o.8ee0ccf2c817.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
-        "points": 230,
-        "wins": 15,
-        "draws": 1
+        "points": 170,
+        "wins": 10,
+        "draws": 4
       },
       "blitz": {
+        "points": 231,
+        "wins": 25,
+        "draws": 2
+      },
+      "bullet": {
+        "points": 12,
+        "wins": 3,
+        "draws": 3
+      },
+      "rapid_points": 170,
+      "blitz_points": 231,
+      "bullet_points": 12
+    },
+    {
+      "username": "zz_omc-khai-pham-no1_zz",
+      "points": 372,
+      "wins": 39,
+      "draws": 7,
+      "games_counted": 72,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
+      "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
+      },
+      "blitz": {
+        "points": 372,
+        "wins": 39,
+        "draws": 7
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 230,
-      "blitz_points": 0,
+      "rapid_points": 0,
+      "blitz_points": 372,
       "bullet_points": 0
     }
   ]

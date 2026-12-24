@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-23T19:03:33.315Z",
+  "updatedAt": "2026-12-24T01:30:34.723Z",
   "weekStartedAt": "2026-12-20T00:00:00.000Z",
   "weekEndsAt": "2026-12-27T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 1071,
-  "failedMembers": 10,
-  "eligibleMembers": 801,
+  "checkedMembers": 1079,
+  "failedMembers": 1,
+  "eligibleMembers": 800,
   "players": [
     {
       "username": "zz_omc-khai-pham-no1_zz",
@@ -29,31 +29,46 @@
       "username": "ryoikitenkei",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/391568403.0a3d70a2.200x200o.fea565565832.jpg",
       "profileUrl": "https://www.chess.com/member/RyoikiTenkei",
-      "totalChange": 167,
+      "totalChange": 197,
       "rapidChange": 38,
       "blitzChange": 199,
-      "bulletChange": -70,
+      "bulletChange": -40,
       "rapidStartRating": 1156,
       "blitzStartRating": 698,
       "bulletStartRating": 1502,
       "rapidCurrentRating": 1194,
       "blitzCurrentRating": 897,
-      "bulletCurrentRating": 1432
+      "bulletCurrentRating": 1462
     },
     {
       "username": "moxiem99",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/251642921.3167bdff.200x200o.41ab89979625.png",
       "profileUrl": "https://www.chess.com/member/MoxieM99",
-      "totalChange": 159,
+      "totalChange": 169,
       "rapidChange": 24,
       "blitzChange": 53,
-      "bulletChange": 82,
+      "bulletChange": 92,
       "rapidStartRating": 1917,
       "blitzStartRating": 1747,
       "bulletStartRating": 1926,
       "rapidCurrentRating": 1941,
       "blitzCurrentRating": 1800,
-      "bulletCurrentRating": 2008
+      "bulletCurrentRating": 2018
+    },
+    {
+      "username": "alexander2304",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/77907420.06b38e83.200x200o.b18c10ee186c.gif",
+      "profileUrl": "https://www.chess.com/member/Alexander2304",
+      "totalChange": 144,
+      "rapidChange": 0,
+      "blitzChange": 90,
+      "bulletChange": 54,
+      "rapidStartRating": 1255,
+      "blitzStartRating": 1006,
+      "bulletStartRating": 945,
+      "rapidCurrentRating": 1255,
+      "blitzCurrentRating": 1096,
+      "bulletCurrentRating": 999
     },
     {
       "username": "beck-incheck",
@@ -116,6 +131,21 @@
       "bulletCurrentRating": 2566
     },
     {
+      "username": "atm622",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/30014686.04338bf4.200x200o.d833aa63f3f5.jpeg",
+      "profileUrl": "https://www.chess.com/member/ATM622",
+      "totalChange": 117,
+      "rapidChange": 0,
+      "blitzChange": 0,
+      "bulletChange": 117,
+      "rapidStartRating": 2519,
+      "blitzStartRating": 2778,
+      "bulletStartRating": 2793,
+      "rapidCurrentRating": 2519,
+      "blitzCurrentRating": 2778,
+      "bulletCurrentRating": 2910
+    },
+    {
       "username": "amgsmilebear",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/337068333.9d3d1acb.200x200o.7ba142f77c9c.jpg",
       "profileUrl": "https://www.chess.com/member/AMGsmilebear",
@@ -129,36 +159,6 @@
       "rapidCurrentRating": 966,
       "blitzCurrentRating": 553,
       "bulletCurrentRating": 450
-    },
-    {
-      "username": "pandachess20",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/509856297.a4960a4f.200x200o.8c92e41cbefd.jpg",
-      "profileUrl": "https://www.chess.com/member/PandaChess20",
-      "totalChange": 116,
-      "rapidChange": 33,
-      "blitzChange": 68,
-      "bulletChange": 15,
-      "rapidStartRating": 1425,
-      "blitzStartRating": 1216,
-      "bulletStartRating": 1020,
-      "rapidCurrentRating": 1458,
-      "blitzCurrentRating": 1284,
-      "bulletCurrentRating": 1035
-    },
-    {
-      "username": "magnusgoat8",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/572185446.7ae3852c.200x200o.a12eb502b85f.jpg",
-      "profileUrl": "https://www.chess.com/member/magnusgoat8",
-      "totalChange": 114,
-      "rapidChange": 86,
-      "blitzChange": 0,
-      "bulletChange": 28,
-      "rapidStartRating": 692,
-      "blitzStartRating": 687,
-      "bulletStartRating": 1201,
-      "rapidCurrentRating": 778,
-      "blitzCurrentRating": 687,
-      "bulletCurrentRating": 1229
     }
   ]
 }

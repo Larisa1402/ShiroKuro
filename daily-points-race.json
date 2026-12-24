@@ -4,11 +4,11 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T20:45:23.452Z",
-  "window_start": "2026-12-23T00:00:00.000Z",
-  "window_end": "2026-12-23T20:44:48.361Z",
-  "total_members_checked": 1081,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:00:09.058Z",
+  "window_start": "2026-12-24T00:00:00.000Z",
+  "window_end": "2026-12-24T13:59:34.523Z",
+  "total_members_checked": 1079,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,85 +35,85 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "nazzist-g",
-      "points": 429,
-      "wins": 47,
-      "draws": 2,
-      "games_counted": 89,
+      "username": "seswww",
+      "points": 447,
+      "wins": 40,
+      "draws": 3,
+      "games_counted": 82,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/658380282.7a03a181.200x200o.e864fa60a09c.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
-        "points": 0,
-        "wins": 0,
+        "points": 195,
+        "wins": 13,
         "draws": 0
       },
       "blitz": {
-        "points": 429,
-        "wins": 47,
-        "draws": 2
+        "points": 252,
+        "wins": 27,
+        "draws": 3
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 0,
-      "blitz_points": 429,
+      "rapid_points": 195,
+      "blitz_points": 252,
       "bullet_points": 0
     },
     {
       "username": "adiplays123",
-      "points": 413,
-      "wins": 38,
-      "draws": 9,
-      "games_counted": 82,
+      "points": 309,
+      "wins": 32,
+      "draws": 7,
+      "games_counted": 78,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
-        "points": 170,
-        "wins": 10,
-        "draws": 4
-      },
-      "blitz": {
-        "points": 231,
-        "wins": 25,
+        "points": 220,
+        "wins": 14,
         "draws": 2
       },
-      "bullet": {
-        "points": 12,
-        "wins": 3,
-        "draws": 3
+      "blitz": {
+        "points": 45,
+        "wins": 5,
+        "draws": 0
       },
-      "rapid_points": 170,
-      "blitz_points": 231,
-      "bullet_points": 12
+      "bullet": {
+        "points": 44,
+        "wins": 13,
+        "draws": 5
+      },
+      "rapid_points": 220,
+      "blitz_points": 45,
+      "bullet_points": 44
     },
     {
-      "username": "zz_omc-khai-pham-no1_zz",
-      "points": 372,
-      "wins": 39,
-      "draws": 7,
-      "games_counted": 72,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
+      "username": "misterjj1681",
+      "points": 261,
+      "wins": 85,
+      "draws": 6,
+      "games_counted": 135,
+      "games_skipped_opponent_cap": 2,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/449476112.f97964d8.200x200o.8a5e59f7c6c2.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 372,
-        "wins": 39,
-        "draws": 7
-      },
-      "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
+      "bullet": {
+        "points": 261,
+        "wins": 85,
+        "draws": 6
+      },
       "rapid_points": 0,
-      "blitz_points": 372,
-      "bullet_points": 0
+      "blitz_points": 0,
+      "bullet_points": 261
     }
   ]
 }

@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T13:57:59.800Z",
+  "generated_at": "2026-12-25T20:36:37.746Z",
   "window_start": "2026-12-25T00:00:00.000Z",
-  "window_end": "2026-12-25T13:57:22.424Z",
-  "total_members_checked": 1078,
+  "window_end": "2026-12-25T20:36:03.621Z",
+  "total_members_checked": 1077,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "zz_omc-khai-pham-no1_zz",
-      "points": 231,
-      "wins": 25,
-      "draws": 2,
-      "games_counted": 62,
+      "points": 357,
+      "wins": 38,
+      "draws": 5,
+      "games_counted": 87,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
       "rapid": {
@@ -48,9 +48,9 @@
         "draws": 0
       },
       "blitz": {
-        "points": 231,
-        "wins": 25,
-        "draws": 2
+        "points": 357,
+        "wins": 38,
+        "draws": 5
       },
       "bullet": {
         "points": 0,
@@ -58,62 +58,62 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 231,
+      "blitz_points": 357,
       "bullet_points": 0
     },
     {
-      "username": "aadiptasaha_t20",
-      "points": 225,
-      "wins": 15,
-      "draws": 0,
-      "games_counted": 25,
+      "username": "adiplays123",
+      "points": 357,
+      "wins": 38,
+      "draws": 3,
+      "games_counted": 59,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/625016390.a53acbc4.200x200o.d837cb2b454b.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/227604431.a803933e.200x200o.3226af7e77ab.jpg",
       "rapid": {
-        "points": 225,
-        "wins": 15,
+        "points": 75,
+        "wins": 5,
         "draws": 0
       },
       "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 225,
-      "blitz_points": 0,
-      "bullet_points": 0
-    },
-    {
-      "username": "infinite_space_2013",
-      "points": 195,
-      "wins": 12,
-      "draws": 3,
-      "games_counted": 26,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/368770389.78e04a66.200x200o.b5643106158f.png",
-      "rapid": {
-        "points": 195,
-        "wins": 12,
+        "points": 270,
+        "wins": 29,
         "draws": 3
       },
+      "bullet": {
+        "points": 12,
+        "wins": 4,
+        "draws": 0
+      },
+      "rapid_points": 75,
+      "blitz_points": 270,
+      "bullet_points": 12
+    },
+    {
+      "username": "ryoikitenkei",
+      "points": 344,
+      "wins": 110,
+      "draws": 14,
+      "games_counted": 202,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/391568403.0a3d70a2.200x200o.fea565565832.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
       "blitz": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 344,
+        "wins": 110,
+        "draws": 14
       },
-      "rapid_points": 195,
+      "rapid_points": 0,
       "blitz_points": 0,
-      "bullet_points": 0
+      "bullet_points": 344
     }
   ]
 }

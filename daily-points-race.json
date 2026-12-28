@@ -4,11 +4,11 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T19:51:21.515Z",
-  "window_start": "2026-12-27T00:00:00.000Z",
-  "window_end": "2026-12-27T19:50:46.327Z",
-  "total_members_checked": 1080,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T16:52:17.293Z",
+  "window_start": "2026-12-28T00:00:00.000Z",
+  "window_end": "2026-12-28T16:51:13.018Z",
+  "total_members_checked": 1078,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,85 +35,85 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "karandasari",
-      "points": 469,
-      "wins": 63,
+      "username": "vel0city_chess",
+      "points": 285,
+      "wins": 27,
       "draws": 2,
-      "games_counted": 133,
+      "games_counted": 42,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/363045461.f0bf1607.200x200o.25e387e06c0d.jpg",
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
       "rapid": {
-        "points": 135,
-        "wins": 9,
+        "points": 90,
+        "wins": 6,
         "draws": 0
       },
       "blitz": {
-        "points": 255,
-        "wins": 28,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 79,
-        "wins": 26,
-        "draws": 1
-      },
-      "rapid_points": 135,
-      "blitz_points": 255,
-      "bullet_points": 79
-    },
-    {
-      "username": "penguinchocolate",
-      "points": 442,
-      "wins": 60,
-      "draws": 6,
-      "games_counted": 87,
-      "games_skipped_opponent_cap": 48,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262064553.24f4c858.200x200o.814a86edc9ef.png",
-      "rapid": {
-        "points": 30,
-        "wins": 2,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 348,
-        "wins": 38,
+        "points": 195,
+        "wins": 21,
         "draws": 2
       },
       "bullet": {
-        "points": 64,
-        "wins": 20,
-        "draws": 4
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
-      "rapid_points": 30,
-      "blitz_points": 348,
-      "bullet_points": 64
+      "rapid_points": 90,
+      "blitz_points": 195,
+      "bullet_points": 0
     },
     {
-      "username": "seswww",
-      "points": 440,
-      "wins": 44,
-      "draws": 8,
-      "games_counted": 96,
+      "username": "nazzist-g",
+      "points": 230,
+      "wins": 31,
+      "draws": 5,
+      "games_counted": 67,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/658380282.7a03a181.200x200o.e864fa60a09c.jpg",
       "rapid": {
-        "points": 80,
-        "wins": 5,
+        "points": 120,
+        "wins": 8,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 54,
+        "wins": 6,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 56,
+        "wins": 17,
+        "draws": 5
+      },
+      "rapid_points": 120,
+      "blitz_points": 54,
+      "bullet_points": 56
+    },
+    {
+      "username": "dretal",
+      "points": 211,
+      "wins": 28,
+      "draws": 7,
+      "games_counted": 54,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/188110185.11fc6b49.200x200o.c7a8b9314a6f.png",
+      "rapid": {
+        "points": 95,
+        "wins": 6,
         "draws": 1
       },
       "blitz": {
-        "points": 354,
-        "wins": 37,
-        "draws": 7
+        "points": 66,
+        "wins": 7,
+        "draws": 1
       },
       "bullet": {
-        "points": 6,
-        "wins": 2,
-        "draws": 0
+        "points": 50,
+        "wins": 15,
+        "draws": 5
       },
-      "rapid_points": 80,
-      "blitz_points": 354,
-      "bullet_points": 6
+      "rapid_points": 95,
+      "blitz_points": 66,
+      "bullet_points": 50
     }
   ]
 }

@@ -2,12 +2,12 @@
   "ready": true,
   "status": "ready",
   "club": "shirokuro",
-  "mode": "race",
-  "title": "Today's Points Race",
+  "mode": "winner",
+  "title": "Yesterday's Champion",
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T16:52:17.293Z",
+  "generated_at": "2026-12-29T02:03:10.972Z",
   "window_start": "2026-12-28T00:00:00.000Z",
-  "window_end": "2026-12-28T16:51:13.018Z",
+  "window_end": "2026-12-29T00:00:00.000Z",
   "total_members_checked": 1078,
   "scoring": {
     "rapid": {
@@ -32,8 +32,35 @@
     "minimum_half_moves": 10,
     "maximum_games_per_opponent": 15
   },
-  "note": "Live race updates every 3 hours after 06:00 UTC.",
+  "note": "Final podium is shown until 06:00 UTC.",
   "players": [
+    {
+      "username": "nazzist-g",
+      "points": 323,
+      "wins": 41,
+      "draws": 6,
+      "games_counted": 95,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/658380282.7a03a181.200x200o.e864fa60a09c.jpg",
+      "rapid": {
+        "points": 120,
+        "wins": 8,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 147,
+        "wins": 16,
+        "draws": 1
+      },
+      "bullet": {
+        "points": 56,
+        "wins": 17,
+        "draws": 5
+      },
+      "rapid_points": 120,
+      "blitz_points": 147,
+      "bullet_points": 56
+    },
     {
       "username": "vel0city_chess",
       "points": 285,
@@ -62,58 +89,31 @@
       "bullet_points": 0
     },
     {
-      "username": "nazzist-g",
-      "points": 230,
-      "wins": 31,
-      "draws": 5,
-      "games_counted": 67,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/658380282.7a03a181.200x200o.e864fa60a09c.jpg",
+      "username": "scion_4",
+      "points": 276,
+      "wins": 58,
+      "draws": 4,
+      "games_counted": 94,
+      "games_skipped_opponent_cap": 13,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/463730486.d5368d12.200x200o.d94e71c50a35.png",
       "rapid": {
-        "points": 120,
-        "wins": 8,
+        "points": 30,
+        "wins": 2,
         "draws": 0
       },
       "blitz": {
-        "points": 54,
-        "wins": 6,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 56,
-        "wins": 17,
-        "draws": 5
-      },
-      "rapid_points": 120,
-      "blitz_points": 54,
-      "bullet_points": 56
-    },
-    {
-      "username": "dretal",
-      "points": 211,
-      "wins": 28,
-      "draws": 7,
-      "games_counted": 54,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/188110185.11fc6b49.200x200o.c7a8b9314a6f.png",
-      "rapid": {
-        "points": 95,
-        "wins": 6,
-        "draws": 1
-      },
-      "blitz": {
-        "points": 66,
-        "wins": 7,
+        "points": 111,
+        "wins": 12,
         "draws": 1
       },
       "bullet": {
-        "points": 50,
-        "wins": 15,
-        "draws": 5
+        "points": 135,
+        "wins": 44,
+        "draws": 3
       },
-      "rapid_points": 95,
-      "blitz_points": 66,
-      "bullet_points": 50
+      "rapid_points": 30,
+      "blitz_points": 111,
+      "bullet_points": 135
     }
   ]
 }

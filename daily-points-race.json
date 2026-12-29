@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:13:56.511Z",
+  "generated_at": "2026-12-29T21:56:42.678Z",
   "window_start": "2026-12-29T00:00:00.000Z",
-  "window_end": "2026-12-29T15:08:28.902Z",
+  "window_end": "2026-12-29T21:51:07.397Z",
   "total_members_checked": 1078,
   "scoring": {
     "rapid": {
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "seswww",
-      "points": 348,
-      "wins": 44,
-      "draws": 4,
-      "games_counted": 89,
+      "points": 474,
+      "wins": 57,
+      "draws": 7,
+      "games_counted": 117,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "rapid": {
@@ -48,9 +48,9 @@
         "draws": 0
       },
       "blitz": {
-        "points": 300,
-        "wins": 32,
-        "draws": 4
+        "points": 426,
+        "wins": 45,
+        "draws": 7
       },
       "bullet": {
         "points": 33,
@@ -58,62 +58,62 @@
         "draws": 0
       },
       "rapid_points": 15,
-      "blitz_points": 300,
+      "blitz_points": 426,
       "bullet_points": 33
     },
     {
-      "username": "shadow_forest01",
-      "points": 264,
-      "wins": 81,
-      "draws": 9,
-      "games_counted": 138,
-      "games_skipped_opponent_cap": 2,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
+      "username": "mattisan2011",
+      "points": 402,
+      "wins": 49,
+      "draws": 5,
+      "games_counted": 82,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 18,
-        "wins": 2,
-        "draws": 0
+        "points": 375,
+        "wins": 40,
+        "draws": 5
       },
       "bullet": {
-        "points": 246,
-        "wins": 79,
-        "draws": 9
+        "points": 27,
+        "wins": 9,
+        "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 18,
-      "bullet_points": 246
+      "blitz_points": 375,
+      "bullet_points": 27
     },
     {
-      "username": "canidatemaster",
-      "points": 205,
-      "wins": 13,
-      "draws": 2,
-      "games_counted": 24,
+      "username": "sekaidee",
+      "points": 274,
+      "wins": 80,
+      "draws": 12,
+      "games_counted": 144,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/301934091.e38e10ff.200x200o.67be7829be85.jpg",
       "rapid": {
-        "points": 205,
-        "wins": 13,
-        "draws": 2
+        "points": 0,
+        "wins": 0,
+        "draws": 0
       },
       "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 33,
+        "wins": 3,
+        "draws": 2
       },
       "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
+        "points": 241,
+        "wins": 77,
+        "draws": 10
       },
-      "rapid_points": 205,
-      "blitz_points": 0,
-      "bullet_points": 0
+      "rapid_points": 0,
+      "blitz_points": 33,
+      "bullet_points": 241
     }
   ]
 }

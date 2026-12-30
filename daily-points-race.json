@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T14:35:24.673Z",
+  "generated_at": "2026-12-30T21:35:23.802Z",
   "window_start": "2026-12-30T00:00:00.000Z",
-  "window_end": "2026-12-30T14:28:01.594Z",
+  "window_end": "2026-12-30T21:28:03.312Z",
   "total_members_checked": 1077,
   "scoring": {
     "rapid": {
@@ -36,10 +36,10 @@
   "players": [
     {
       "username": "shadow_forest01",
-      "points": 381,
-      "wins": 115,
-      "draws": 18,
-      "games_counted": 217,
+      "points": 441,
+      "wins": 130,
+      "draws": 19,
+      "games_counted": 250,
       "games_skipped_opponent_cap": 6,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
       "rapid": {
@@ -48,18 +48,18 @@
         "draws": 0
       },
       "blitz": {
-        "points": 27,
-        "wins": 3,
-        "draws": 0
+        "points": 48,
+        "wins": 5,
+        "draws": 1
       },
       "bullet": {
-        "points": 354,
-        "wins": 112,
+        "points": 393,
+        "wins": 125,
         "draws": 18
       },
       "rapid_points": 0,
-      "blitz_points": 27,
-      "bullet_points": 354
+      "blitz_points": 48,
+      "bullet_points": 393
     },
     {
       "username": "rabi007007",
@@ -90,15 +90,15 @@
     },
     {
       "username": "thatoneguynoir",
-      "points": 188,
-      "wins": 13,
+      "points": 293,
+      "wins": 20,
       "draws": 1,
-      "games_counted": 18,
+      "games_counted": 32,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/395315817.2509ec40.200x200o.c7c51dfd93b5.jpg",
       "rapid": {
-        "points": 170,
-        "wins": 11,
+        "points": 275,
+        "wins": 18,
         "draws": 1
       },
       "blitz": {
@@ -111,7 +111,7 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 170,
+      "rapid_points": 275,
       "blitz_points": 18,
       "bullet_points": 0
     }

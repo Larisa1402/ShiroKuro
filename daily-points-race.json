@@ -4,11 +4,11 @@
   "club": "shirokuro",
   "mode": "race",
   "title": "Today's Points Race",
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T21:35:23.802Z",
-  "window_start": "2026-12-30T00:00:00.000Z",
-  "window_end": "2026-12-30T21:28:03.312Z",
-  "total_members_checked": 1077,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:46:24.613Z",
+  "window_start": "2026-12-31T00:00:00.000Z",
+  "window_end": "2026-12-31T14:39:39.601Z",
+  "total_members_checked": 1079,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,71 +35,17 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "shadow_forest01",
-      "points": 441,
-      "wins": 130,
-      "draws": 19,
-      "games_counted": 250,
-      "games_skipped_opponent_cap": 6,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/464803040.5a54c5d9.200x200o.6a7caacfb6f2.jpg",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 48,
-        "wins": 5,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 393,
-        "wins": 125,
-        "draws": 18
-      },
-      "rapid_points": 0,
-      "blitz_points": 48,
-      "bullet_points": 393
-    },
-    {
-      "username": "rabi007007",
-      "points": 315,
-      "wins": 20,
-      "draws": 3,
-      "games_counted": 36,
+      "username": "bright3nd",
+      "points": 213,
+      "wins": 15,
+      "draws": 0,
+      "games_counted": 17,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/289023697.a2dafba1.200x200o.064ebc8549b2.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/446981044.0588b022.200x200o.41e7aed8d84a.jpg",
       "rapid": {
-        "points": 315,
-        "wins": 20,
-        "draws": 3
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
+        "points": 195,
+        "wins": 13,
         "draws": 0
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 315,
-      "blitz_points": 0,
-      "bullet_points": 0
-    },
-    {
-      "username": "thatoneguynoir",
-      "points": 293,
-      "wins": 20,
-      "draws": 1,
-      "games_counted": 32,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/395315817.2509ec40.200x200o.c7c51dfd93b5.jpg",
-      "rapid": {
-        "points": 275,
-        "wins": 18,
-        "draws": 1
       },
       "blitz": {
         "points": 18,
@@ -111,8 +57,62 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 275,
+      "rapid_points": 195,
       "blitz_points": 18,
+      "bullet_points": 0
+    },
+    {
+      "username": "yo-dawood",
+      "points": 183,
+      "wins": 21,
+      "draws": 2,
+      "games_counted": 47,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/425849081.b0d06b01.200x200o.8d12a1ac0ff2.png",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 177,
+        "wins": 19,
+        "draws": 2
+      },
+      "bullet": {
+        "points": 6,
+        "wins": 2,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 177,
+      "bullet_points": 6
+    },
+    {
+      "username": "zz_omc-khai-pham-no1_zz",
+      "points": 183,
+      "wins": 20,
+      "draws": 1,
+      "games_counted": 43,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 183,
+        "wins": 20,
+        "draws": 1
+      },
+      "bullet": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 183,
       "bullet_points": 0
     }
   ]

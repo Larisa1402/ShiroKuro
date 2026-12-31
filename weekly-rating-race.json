@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-30T23:41:16.811Z",
+  "updatedAt": "2026-12-31T06:35:38.727Z",
   "weekStartedAt": "2026-12-27T00:00:00.000Z",
   "weekEndsAt": "2027-01-03T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 1076,
-  "failedMembers": 2,
+  "checkedMembers": 1077,
+  "failedMembers": 1,
   "eligibleMembers": 797,
   "players": [
     {
@@ -89,16 +89,16 @@
       "username": "seswww",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/322087521.6fa47298.200x200o.440bac118683.jpg",
       "profileUrl": "https://www.chess.com/member/seswww",
-      "totalChange": 183,
-      "rapidChange": 50,
-      "blitzChange": -45,
-      "bulletChange": 178,
+      "totalChange": 162,
+      "rapidChange": 98,
+      "blitzChange": -122,
+      "bulletChange": 186,
       "rapidStartRating": 783,
       "blitzStartRating": 703,
       "bulletStartRating": 399,
-      "rapidCurrentRating": 833,
-      "blitzCurrentRating": 658,
-      "bulletCurrentRating": 577
+      "rapidCurrentRating": 881,
+      "blitzCurrentRating": 581,
+      "bulletCurrentRating": 585
     },
     {
       "username": "dretal",
@@ -146,19 +146,19 @@
       "bulletCurrentRating": 893
     },
     {
-      "username": "wblundermyqueen",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/532873063.ff8654b4.200x200o.4190ad33c45b.png",
-      "profileUrl": "https://www.chess.com/member/wBlundermyqueen",
-      "totalChange": 137,
-      "rapidChange": -14,
-      "blitzChange": null,
-      "bulletChange": 151,
-      "rapidStartRating": 769,
-      "blitzStartRating": null,
-      "bulletStartRating": 1073,
-      "rapidCurrentRating": 755,
-      "blitzCurrentRating": null,
-      "bulletCurrentRating": 1224
+      "username": "trimitziosp7",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/36399258.7834e2ed.200x200o.ff7e27610f93.jpg",
+      "profileUrl": "https://www.chess.com/member/TrimitziosP7",
+      "totalChange": 144,
+      "rapidChange": 30,
+      "blitzChange": 31,
+      "bulletChange": 83,
+      "rapidStartRating": 2509,
+      "blitzStartRating": 3055,
+      "bulletStartRating": 2948,
+      "rapidCurrentRating": 2539,
+      "blitzCurrentRating": 3086,
+      "bulletCurrentRating": 3031
     }
   ]
 }

@@ -5,10 +5,10 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T14:46:24.613Z",
+  "generated_at": "2026-12-31T21:34:10.653Z",
   "window_start": "2026-12-31T00:00:00.000Z",
-  "window_end": "2026-12-31T14:39:39.601Z",
-  "total_members_checked": 1079,
+  "window_end": "2026-12-31T21:25:43.135Z",
+  "total_members_checked": 1080,
   "scoring": {
     "rapid": {
       "win": 15,
@@ -35,38 +35,65 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "bright3nd",
-      "points": 213,
-      "wins": 15,
-      "draws": 0,
-      "games_counted": 17,
+      "username": "mattisan2011",
+      "points": 360,
+      "wins": 43,
+      "draws": 5,
+      "games_counted": 69,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/446981044.0588b022.200x200o.41e7aed8d84a.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
       "rapid": {
-        "points": 195,
-        "wins": 13,
+        "points": 0,
+        "wins": 0,
         "draws": 0
       },
       "blitz": {
-        "points": 18,
-        "wins": 2,
+        "points": 339,
+        "wins": 36,
+        "draws": 5
+      },
+      "bullet": {
+        "points": 21,
+        "wins": 7,
         "draws": 0
+      },
+      "rapid_points": 0,
+      "blitz_points": 339,
+      "bullet_points": 21
+    },
+    {
+      "username": "talented_vasee_18",
+      "points": 285,
+      "wins": 31,
+      "draws": 2,
+      "games_counted": 45,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/417947819.459564a7.200x200o.1d28a3e979f7.jpg",
+      "rapid": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 285,
+        "wins": 31,
+        "draws": 2
       },
       "bullet": {
         "points": 0,
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 195,
-      "blitz_points": 18,
+      "rapid_points": 0,
+      "blitz_points": 285,
       "bullet_points": 0
     },
     {
       "username": "yo-dawood",
-      "points": 183,
-      "wins": 21,
+      "points": 228,
+      "wins": 26,
       "draws": 2,
-      "games_counted": 47,
+      "games_counted": 62,
       "games_skipped_opponent_cap": 0,
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/425849081.b0d06b01.200x200o.8d12a1ac0ff2.png",
       "rapid": {
@@ -75,8 +102,8 @@
         "draws": 0
       },
       "blitz": {
-        "points": 177,
-        "wins": 19,
+        "points": 222,
+        "wins": 24,
         "draws": 2
       },
       "bullet": {
@@ -85,35 +112,8 @@
         "draws": 0
       },
       "rapid_points": 0,
-      "blitz_points": 177,
+      "blitz_points": 222,
       "bullet_points": 6
-    },
-    {
-      "username": "zz_omc-khai-pham-no1_zz",
-      "points": 183,
-      "wins": 20,
-      "draws": 1,
-      "games_counted": 43,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/118868506.504613da.200x200o.d4ea4bec81f7.png",
-      "rapid": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 183,
-        "wins": 20,
-        "draws": 1
-      },
-      "bullet": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "rapid_points": 0,
-      "blitz_points": 183,
-      "bullet_points": 0
     }
   ]
 }

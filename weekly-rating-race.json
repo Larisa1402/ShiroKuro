@@ -1,29 +1,44 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-31T23:40:39.111Z",
+  "updatedAt": "2027-01-01T07:04:11.796Z",
   "weekStartedAt": "2026-12-27T00:00:00.000Z",
   "weekEndsAt": "2027-01-03T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
   "checkedMembers": 1068,
-  "failedMembers": 12,
-  "eligibleMembers": 796,
+  "failedMembers": 13,
+  "eligibleMembers": 797,
   "players": [
     {
       "username": "mattisan2011",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
       "profileUrl": "https://www.chess.com/member/mattisan2011",
-      "totalChange": 319,
+      "totalChange": 325,
       "rapidChange": 0,
-      "blitzChange": 156,
+      "blitzChange": 162,
       "bulletChange": 163,
       "rapidStartRating": 2496,
       "blitzStartRating": 2697,
       "bulletStartRating": 2861,
       "rapidCurrentRating": 2496,
-      "blitzCurrentRating": 2853,
+      "blitzCurrentRating": 2859,
       "bulletCurrentRating": 3024
+    },
+    {
+      "username": "ryoikitenkei",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/391568403.0a3d70a2.200x200o.fea565565832.jpg",
+      "profileUrl": "https://www.chess.com/member/RyoikiTenkei",
+      "totalChange": 275,
+      "rapidChange": 8,
+      "blitzChange": 128,
+      "bulletChange": 139,
+      "rapidStartRating": 1192,
+      "blitzStartRating": 944,
+      "bulletStartRating": 1715,
+      "rapidCurrentRating": 1200,
+      "blitzCurrentRating": 1072,
+      "bulletCurrentRating": 1854
     },
     {
       "username": "agastyathane",
@@ -41,6 +56,21 @@
       "bulletCurrentRating": 1018
     },
     {
+      "username": "bralwre",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/388512907.b86272c8.200x200o.21a4bab14078.jpg",
+      "profileUrl": "https://www.chess.com/member/bralwre",
+      "totalChange": 243,
+      "rapidChange": 24,
+      "blitzChange": 190,
+      "bulletChange": 29,
+      "rapidStartRating": 983,
+      "blitzStartRating": 621,
+      "bulletStartRating": 1036,
+      "rapidCurrentRating": 1007,
+      "blitzCurrentRating": 811,
+      "bulletCurrentRating": 1065
+    },
+    {
       "username": "jewel_ablaze",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/364349873.dfb43fa7.200x200o.d6a9a926f4fb.jpg",
       "profileUrl": "https://www.chess.com/member/Jewel_Ablaze",
@@ -54,21 +84,6 @@
       "rapidCurrentRating": 317,
       "blitzCurrentRating": 355,
       "bulletCurrentRating": 258
-    },
-    {
-      "username": "ryoikitenkei",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/391568403.0a3d70a2.200x200o.fea565565832.jpg",
-      "profileUrl": "https://www.chess.com/member/RyoikiTenkei",
-      "totalChange": 227,
-      "rapidChange": 8,
-      "blitzChange": 120,
-      "bulletChange": 99,
-      "rapidStartRating": 1192,
-      "blitzStartRating": 944,
-      "bulletStartRating": 1715,
-      "rapidCurrentRating": 1200,
-      "blitzCurrentRating": 1064,
-      "bulletCurrentRating": 1814
     },
     {
       "username": "tuviiaxd",
@@ -116,6 +131,21 @@
       "bulletCurrentRating": 1505
     },
     {
+      "username": "luis_sfg",
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "profileUrl": "https://www.chess.com/member/luis_sfg",
+      "totalChange": 179,
+      "rapidChange": 0,
+      "blitzChange": 85,
+      "bulletChange": 94,
+      "rapidStartRating": 1245,
+      "blitzStartRating": 816,
+      "bulletStartRating": 1013,
+      "rapidCurrentRating": 1245,
+      "blitzCurrentRating": 901,
+      "bulletCurrentRating": 1107
+    },
+    {
       "username": "adidaskr",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/428691547.32a55476.200x200o.c6adf6b430d9.jpg",
       "profileUrl": "https://www.chess.com/member/AdidasKR",
@@ -129,36 +159,6 @@
       "rapidCurrentRating": 925,
       "blitzCurrentRating": 897,
       "bulletCurrentRating": 934
-    },
-    {
-      "username": "yoderbium",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/361142597.b3b88447.200x200o.a967760cabc1.jpg",
-      "profileUrl": "https://www.chess.com/member/Yoderbium",
-      "totalChange": 157,
-      "rapidChange": 157,
-      "blitzChange": null,
-      "bulletChange": 0,
-      "rapidStartRating": 1341,
-      "blitzStartRating": null,
-      "bulletStartRating": 836,
-      "rapidCurrentRating": 1498,
-      "blitzCurrentRating": null,
-      "bulletCurrentRating": 836
-    },
-    {
-      "username": "luis_sfg",
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
-      "profileUrl": "https://www.chess.com/member/luis_sfg",
-      "totalChange": 155,
-      "rapidChange": 0,
-      "blitzChange": 61,
-      "bulletChange": 94,
-      "rapidStartRating": 1245,
-      "blitzStartRating": 816,
-      "bulletStartRating": 1013,
-      "rapidCurrentRating": 1245,
-      "blitzCurrentRating": 877,
-      "bulletCurrentRating": 1107
     }
   ]
 }

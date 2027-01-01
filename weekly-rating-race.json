@@ -1,30 +1,15 @@
 {
   "status": "ready",
-  "updatedAt": "2027-01-01T17:31:02.708Z",
+  "updatedAt": "2027-01-01T23:46:50.587Z",
   "weekStartedAt": "2026-12-27T00:00:00.000Z",
   "weekEndsAt": "2027-01-03T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 1015,
-  "failedMembers": 66,
+  "checkedMembers": 1046,
+  "failedMembers": 35,
   "eligibleMembers": 798,
   "players": [
-    {
-      "username": "mattisan2011",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
-      "profileUrl": "https://www.chess.com/member/mattisan2011",
-      "totalChange": 296,
-      "rapidChange": 0,
-      "blitzChange": 133,
-      "bulletChange": 163,
-      "rapidStartRating": 2496,
-      "blitzStartRating": 2697,
-      "bulletStartRating": 2861,
-      "rapidCurrentRating": 2496,
-      "blitzCurrentRating": 2830,
-      "bulletCurrentRating": 3024
-    },
     {
       "username": "ryoikitenkei",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/391568403.0a3d70a2.200x200o.fea565565832.jpg",
@@ -86,6 +71,21 @@
       "bulletCurrentRating": 258
     },
     {
+      "username": "sekaidee",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/301934091.e38e10ff.200x200o.67be7829be85.jpg",
+      "profileUrl": "https://www.chess.com/member/Sekaidee",
+      "totalChange": 208,
+      "rapidChange": 0,
+      "blitzChange": 40,
+      "bulletChange": 168,
+      "rapidStartRating": 1504,
+      "blitzStartRating": 1314,
+      "bulletStartRating": 1337,
+      "rapidCurrentRating": 1504,
+      "blitzCurrentRating": 1354,
+      "bulletCurrentRating": 1505
+    },
+    {
       "username": "tuviiaxd",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/482789565.6e26d728.200x200o.52d1ebbe543d.jpg",
       "profileUrl": "https://www.chess.com/member/TuviiaXD",
@@ -116,19 +116,19 @@
       "bulletCurrentRating": null
     },
     {
-      "username": "sekaidee",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/301934091.e38e10ff.200x200o.67be7829be85.jpg",
-      "profileUrl": "https://www.chess.com/member/Sekaidee",
-      "totalChange": 186,
+      "username": "mattisan2011",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/64450570.44fe0206.200x200o.337cbba9caaa.jpg",
+      "profileUrl": "https://www.chess.com/member/mattisan2011",
+      "totalChange": 192,
       "rapidChange": 0,
-      "blitzChange": 18,
-      "bulletChange": 168,
-      "rapidStartRating": 1504,
-      "blitzStartRating": 1314,
-      "bulletStartRating": 1337,
-      "rapidCurrentRating": 1504,
-      "blitzCurrentRating": 1332,
-      "bulletCurrentRating": 1505
+      "blitzChange": 133,
+      "bulletChange": 59,
+      "rapidStartRating": 2496,
+      "blitzStartRating": 2697,
+      "bulletStartRating": 2861,
+      "rapidCurrentRating": 2496,
+      "blitzCurrentRating": 2830,
+      "bulletCurrentRating": 2920
     },
     {
       "username": "luis_sfg",
@@ -146,19 +146,19 @@
       "bulletCurrentRating": 1107
     },
     {
-      "username": "dretal",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/188110185.11fc6b49.200x200o.c7a8b9314a6f.png",
-      "profileUrl": "https://www.chess.com/member/DrEtal",
-      "totalChange": 173,
-      "rapidChange": 23,
-      "blitzChange": 16,
-      "bulletChange": 134,
-      "rapidStartRating": 2156,
-      "blitzStartRating": 2249,
-      "bulletStartRating": 2476,
-      "rapidCurrentRating": 2179,
-      "blitzCurrentRating": 2265,
-      "bulletCurrentRating": 2610
+      "username": "alone_kirthi",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/523198185.8cb7e0ca.200x200o.c23e14732609.jpg",
+      "profileUrl": "https://www.chess.com/member/ALONE_KIRTHI",
+      "totalChange": 172,
+      "rapidChange": 19,
+      "blitzChange": 123,
+      "bulletChange": 30,
+      "rapidStartRating": 733,
+      "blitzStartRating": 382,
+      "bulletStartRating": 166,
+      "rapidCurrentRating": 752,
+      "blitzCurrentRating": 505,
+      "bulletCurrentRating": 196
     }
   ]
 }

@@ -5,9 +5,9 @@
   "mode": "race",
   "title": "Today's Points Race",
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:10:34.941Z",
+  "generated_at": "2027-01-01T21:50:03.341Z",
   "window_start": "2027-01-01T00:00:00.000Z",
-  "window_end": "2027-01-01T15:03:22.675Z",
+  "window_end": "2027-01-01T21:42:35.449Z",
   "total_members_checked": 1081,
   "scoring": {
     "rapid": {
@@ -35,17 +35,17 @@
   "note": "Live race updates every 3 hours after 06:00 UTC.",
   "players": [
     {
-      "username": "julianv201",
-      "points": 115,
-      "wins": 7,
-      "draws": 2,
-      "games_counted": 12,
+      "username": "piyalievan12345678910",
+      "points": 180,
+      "wins": 12,
+      "draws": 0,
+      "games_counted": 14,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/526567579.aa6bf910.200x200o.5b97712d282f.png",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/443869523.29254469.200x200o.58bdd4b69dd1.jpg",
       "rapid": {
-        "points": 115,
-        "wins": 7,
-        "draws": 2
+        "points": 180,
+        "wins": 12,
+        "draws": 0
       },
       "blitz": {
         "points": 0,
@@ -57,45 +57,18 @@
         "wins": 0,
         "draws": 0
       },
-      "rapid_points": 115,
+      "rapid_points": 180,
       "blitz_points": 0,
       "bullet_points": 0
     },
     {
-      "username": "aishik2014",
-      "points": 108,
-      "wins": 8,
+      "username": "asidddddd",
+      "points": 159,
+      "wins": 53,
       "draws": 0,
-      "games_counted": 10,
+      "games_counted": 119,
       "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/71743420.e4ab25aa.200x200o.f59655a28036.png",
-      "rapid": {
-        "points": 105,
-        "wins": 7,
-        "draws": 0
-      },
-      "blitz": {
-        "points": 0,
-        "wins": 0,
-        "draws": 0
-      },
-      "bullet": {
-        "points": 3,
-        "wins": 1,
-        "draws": 0
-      },
-      "rapid_points": 105,
-      "blitz_points": 0,
-      "bullet_points": 3
-    },
-    {
-      "username": "morsalin-239",
-      "points": 104,
-      "wins": 33,
-      "draws": 5,
-      "games_counted": 55,
-      "games_skipped_opponent_cap": 0,
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/452937420.d164fdb1.200x200o.fe9d7f079a5a.jpg",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/405841989.e9f5ddaa.200x200o.e65b718a94e0.jpg",
       "rapid": {
         "points": 0,
         "wins": 0,
@@ -107,13 +80,40 @@
         "draws": 0
       },
       "bullet": {
-        "points": 104,
-        "wins": 33,
-        "draws": 5
+        "points": 159,
+        "wins": 53,
+        "draws": 0
       },
       "rapid_points": 0,
       "blitz_points": 0,
-      "bullet_points": 104
+      "bullet_points": 159
+    },
+    {
+      "username": "aishik2014",
+      "points": 156,
+      "wins": 16,
+      "draws": 0,
+      "games_counted": 21,
+      "games_skipped_opponent_cap": 0,
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/71743420.e4ab25aa.200x200o.f59655a28036.png",
+      "rapid": {
+        "points": 135,
+        "wins": 9,
+        "draws": 0
+      },
+      "blitz": {
+        "points": 0,
+        "wins": 0,
+        "draws": 0
+      },
+      "bullet": {
+        "points": 21,
+        "wins": 7,
+        "draws": 0
+      },
+      "rapid_points": 135,
+      "blitz_points": 0,
+      "bullet_points": 21
     }
   ]
 }
